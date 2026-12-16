@@ -82,3 +82,18 @@ export const route53resolverQuotas = {
 } as const;
 
 export type Route53resolverQuotaCode = keyof typeof route53resolverQuotas;
+
+export const route53resolverQuotaCodesByName = {
+  "Associations between resolver rules and VPCs per AWS Region": "L-94E19253",
+  "DNS Firewall rules groups per Region": "L-02CC8B74",
+  "Domain lists per account": "L-9FA3C0A4",
+  "Domains in a file imported from S3": "L-1B2BDF0A",
+  "Domains per account": "L-740A4B31",
+  "IP addresses per resolver endpoint": "L-D2FE9758",
+  "Maximum number of resolver endpoints per AWS Region": "L-4A669CC0",
+  "Resolver rule associations to a Route 53 Profile.": "L-8B4B9B75",
+  "Resolver rules per AWS Region": "L-51D8A1FB",
+  "Rules in a DNS Firewall rule group": "L-F763F4D9",
+} as const;
+
+export type Route53resolverQuotaName = keyof typeof route53resolverQuotaCodesByName;

@@ -18,3 +18,10 @@ export const elasticfilesystemQuotas = {
 } as const;
 
 export type ElasticfilesystemQuotaCode = keyof typeof elasticfilesystemQuotas;
+
+export const elasticfilesystemQuotaCodesByName = {
+  "File systems per account": "L-848C634D",
+  "Maximum read IOPS per file system with Elastic throughput": "L-B34D07B4",
+} as const;
+
+export type ElasticfilesystemQuotaName = keyof typeof elasticfilesystemQuotaCodesByName;

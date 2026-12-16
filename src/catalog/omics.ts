@@ -210,3 +210,34 @@ export const omicsQuotas = {
 } as const;
 
 export type OmicsQuotaCode = keyof typeof omicsQuotas;
+
+export const omicsQuotaCodesByName = {
+  "Analytics - Maximum annotation stores": "L-01A419C5",
+  "Analytics - Maximum concurrent variant or annotation store import jobs": "L-876AD0A2",
+  "Analytics - Maximum files per variant store import job": "L-22E12079",
+  "Analytics - Maximum shares per annotation store": "L-E787EB79",
+  "Analytics - Maximum shares per variant store": "L-242998FB",
+  "Analytics - Maximum size of each file in a variant import job": "L-13B00733",
+  "Analytics - Maximum size of each file in an annotation import job": "L-B94B38A2",
+  "Analytics - Maximum variant stores": "L-899DA104",
+  "Analytics - Maximum versions per annotation store": "L-186D3DEB",
+  "Configurations - Maximum configurations": "L-D91CDC5E",
+  "Storage - Maximum concurrent read set activation jobs": "L-911E26A1",
+  "Storage - Maximum concurrent sequence and reference store export jobs": "L-473E274D",
+  "Storage - Maximum concurrent sequence or reference store import jobs": "L-F57A8D18",
+  "Storage - Maximum read sets per sequence store": "L-BE766427",
+  "Storage - Maximum references per reference store": "L-F34A3FC2",
+  "Storage - Maximum sequence stores": "L-BFFBB2FD",
+  "Workflows - Maximum active GPUs": "L-AFB19B96",
+  "Workflows - Maximum concurrent active runs using dynamic run storage": "L-BE38079A",
+  "Workflows - Maximum concurrent active runs using static run storage": "L-A30FD31B",
+  "Workflows - Maximum concurrent tasks per run": "L-25504C8C",
+  "Workflows - Maximum run duration": "L-7B9E5416",
+  "Workflows - Maximum runs (active or inactive)": "L-C9679DBC",
+  "Workflows - Maximum shares per workflow": "L-4E5B34A1",
+  "Workflows - Maximum static run storage capacity per run": "L-35CE76C9",
+  "Workflows - Maximum workflows": "L-7CAE62CF",
+  "Workflows - Transactions per second (TPS) for the StartRun operation": "L-24A3B174",
+} as const;
+
+export type OmicsQuotaName = keyof typeof omicsQuotaCodesByName;

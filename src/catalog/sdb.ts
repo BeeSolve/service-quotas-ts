@@ -18,3 +18,10 @@ export const sdbQuotas = {
 } as const;
 
 export type SdbQuotaCode = keyof typeof sdbQuotas;
+
+export const sdbQuotaCodesByName = {
+  "Attribute count per domain": "L-E1EE132B",
+  "Total Domains": "L-7C4A3D89",
+} as const;
+
+export type SdbQuotaName = keyof typeof sdbQuotaCodesByName;

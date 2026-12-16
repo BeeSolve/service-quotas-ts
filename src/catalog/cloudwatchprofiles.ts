@@ -74,3 +74,17 @@ export const cloudwatchprofilesQuotas = {
 } as const;
 
 export type CloudwatchprofilesQuotaCode = keyof typeof cloudwatchprofilesQuotas;
+
+export const cloudwatchprofilesQuotaCodesByName = {
+  "Rate of GetProfileDiff requests": "L-C2451A9C",
+  "Rate of GetProfileLabelNames requests": "L-3E650043",
+  "Rate of GetProfileLabelValues requests": "L-3ABA75C1",
+  "Rate of GetProfileSeries requests": "L-A2AE7ACB",
+  "Rate of GetProfileTypes requests": "L-E459C002",
+  "Rate of PutOtelProfiles requests": "L-BBBAF726",
+  "Rate of SelectProfileHeatmap requests": "L-F5247840",
+  "Rate of SelectProfileMergeStacktraces requests": "L-5D83B497",
+  "Rate of SelectProfileSeries requests": "L-F78D421D",
+} as const;
+
+export type CloudwatchprofilesQuotaName = keyof typeof cloudwatchprofilesQuotaCodesByName;

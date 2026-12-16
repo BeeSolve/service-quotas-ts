@@ -58,3 +58,15 @@ export const kafkaQuotas = {
 } as const;
 
 export type KafkaQuotaCode = keyof typeof kafkaQuotas;
+
+export const kafkaQuotaCodesByName = {
+  "Number of brokers per account": "L-EDD31C36",
+  "Number of brokers per cluster": "L-FAB9E493",
+  "Number of brokers per KRaft cluster": "L-03FD6822",
+  "Number of configurations per account": "L-B2FDE22A",
+  "Number of data channels per cluster": "L-9B45E609",
+  "Number of replicators per account": "L-8F940D28",
+  "Number of revisions per configuration": "L-36D29E8C",
+} as const;
+
+export type KafkaQuotaName = keyof typeof kafkaQuotaCodesByName;

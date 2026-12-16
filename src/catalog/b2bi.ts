@@ -34,3 +34,12 @@ export const b2biQuotas = {
 } as const;
 
 export type B2biQuotaCode = keyof typeof b2biQuotas;
+
+export const b2biQuotaCodesByName = {
+  "Capabilities": "L-19B5E505",
+  "Partnerships": "L-CD5D2786",
+  "Profiles": "L-05F6A9EF",
+  "Transformers": "L-E15C983E",
+} as const;
+
+export type B2biQuotaName = keyof typeof b2biQuotaCodesByName;

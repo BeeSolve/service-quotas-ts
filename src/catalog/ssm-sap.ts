@@ -26,3 +26,11 @@ export const ssmSapQuotas = {
 } as const;
 
 export type SsmSapQuotaCode = keyof typeof ssmSapQuotas;
+
+export const ssmSapQuotaCodesByName = {
+  "Components per SAP application": "L-458E2EE3",
+  "Databases per component": "L-5B34AA09",
+  "SAP applications per Region in account": "L-C8103580",
+} as const;
+
+export type SsmSapQuotaName = keyof typeof ssmSapQuotaCodesByName;

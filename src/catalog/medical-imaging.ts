@@ -58,3 +58,15 @@ export const medicalImagingQuotas = {
 } as const;
 
 export type MedicalImagingQuotaCode = keyof typeof medicalImagingQuotas;
+
+export const medicalImagingQuotaCodesByName = {
+  "Maximum concurrent CopyImageSet requests per data store": "L-0D1B2633",
+  "Maximum concurrent DeleteImageSet requests per data store": "L-2020885D",
+  "Maximum concurrent import jobs per data store": "L-23763099",
+  "Maximum concurrent UpdateImageSetMetadata requests per data store": "L-8588E9BF",
+  "Maximum data stores": "L-8829B870",
+  "Maximum number of files in a DICOM import job": "L-685AAB3A",
+  "Maximum number of ImageFrames allowed to be copied per CopyImageSet request": "L-164416ED",
+} as const;
+
+export type MedicalImagingQuotaName = keyof typeof medicalImagingQuotaCodesByName;

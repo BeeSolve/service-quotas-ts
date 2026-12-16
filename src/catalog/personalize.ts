@@ -106,3 +106,21 @@ export const personalizeQuotas = {
 } as const;
 
 export type PersonalizeQuotaCode = keyof typeof personalizeQuotas;
+
+export const personalizeQuotaCodesByName = {
+  "Active campaigns per dataset group": "L-052ECD67",
+  "Active dataset groups": "L-14011066",
+  "Active filters per dataset group": "L-B9CFBC8B",
+  "Active solutions per dataset group": "L-D9DD83B7",
+  "Amount of data per incremental import.": "L-C5A4FD57",
+  "Maximum number of action interactions per event type per user considered by a filter.": "L-C71694DA",
+  "Maximum number of interactions per event type per user considered by a filter.": "L-A8FE1453",
+  "Number of interactions for model training": "L-A6A4AB70",
+  "Pending data deletion jobs per dataset group": "L-A11DBE93",
+  "Pending or In Progress batch inference jobs": "L-69B72005",
+  "Pending or In Progress solution versions": "L-9C16B368",
+  "Rate of PutActionInteractions requests per dataset group": "L-F1119DA2",
+  "Rate of PutEvents requests per dataset group": "L-8047B3A8",
+} as const;
+
+export type PersonalizeQuotaName = keyof typeof personalizeQuotaCodesByName;

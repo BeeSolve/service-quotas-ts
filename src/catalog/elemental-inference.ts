@@ -18,3 +18,10 @@ export const elementalInferenceQuotas = {
 } as const;
 
 export type ElementalInferenceQuotaCode = keyof typeof elementalInferenceQuotas;
+
+export const elementalInferenceQuotaCodesByName = {
+  "Active feeds per account": "L-EB1E4A1B",
+  "Total dictionaries per account": "L-6FCCF60B",
+} as const;
+
+export type ElementalInferenceQuotaName = keyof typeof elementalInferenceQuotaCodesByName;

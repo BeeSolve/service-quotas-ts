@@ -130,3 +130,24 @@ export const athenaQuotas = {
 } as const;
 
 export type AthenaQuotaCode = keyof typeof athenaQuotas;
+
+export const athenaQuotaCodesByName = {
+  "Active DDL queries": "L-3CE0BBA0",
+  "Active DML queries": "L-FC5F6546",
+  "Athena Queued Tasks": "L-D66AE652",
+  "DML query timeout": "L-E80DC288",
+  "On-demand DPUs per account": "L-E20AD6B8",
+  "Replenishment rate of BatchGetNamedQuery API calls": "L-076245C0",
+  "Replenishment rate of BatchGetQueryExecution API calls": "L-52EFA794",
+  "Replenishment rate of CreateNamedQuery API calls": "L-76AFE6F2",
+  "Replenishment rate of DeleteNamedQuery API calls": "L-41075247",
+  "Replenishment rate of GetNamedQuery API calls": "L-D0D8C912",
+  "Replenishment rate of GetQueryExecution API calls": "L-9D86AA19",
+  "Replenishment rate of GetQueryResults API calls": "L-07F4444F",
+  "Replenishment rate of ListNamedQueries API calls": "L-82E47245",
+  "Replenishment rate of ListQueryExecutions API calls": "L-70FD91F7",
+  "Replenishment rate of StartQueryExecution API calls": "L-4FF11DD3",
+  "Replenishment rate of StopQueryExecution API calls": "L-EFB619E3",
+} as const;
+
+export type AthenaQuotaName = keyof typeof athenaQuotaCodesByName;

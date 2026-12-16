@@ -26,3 +26,11 @@ export const networkmonitorQuotas = {
 } as const;
 
 export type NetworkmonitorQuotaCode = keyof typeof networkmonitorQuotas;
+
+export const networkmonitorQuotaCodesByName = {
+  "Number of monitors per account per AWS region": "L-A4298AB9",
+  "Number of probes per monitor": "L-F192A8D6",
+  "Number of probes per subnet for each monitor": "L-A8FA6DFE",
+} as const;
+
+export type NetworkmonitorQuotaName = keyof typeof networkmonitorQuotaCodesByName;

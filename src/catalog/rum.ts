@@ -18,3 +18,10 @@ export const rumQuotas = {
 } as const;
 
 export type RumQuotaCode = keyof typeof rumQuotas;
+
+export const rumQuotaCodesByName = {
+  "RUM AppMonitors": "L-3FB7EA17",
+  "RUM Events per second per AWS Account": "L-35851224",
+} as const;
+
+export type RumQuotaName = keyof typeof rumQuotaCodesByName;

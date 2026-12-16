@@ -34,3 +34,12 @@ export const launchwizardQuotas = {
 } as const;
 
 export type LaunchwizardQuotaCode = keyof typeof launchwizardQuotas;
+
+export const launchwizardQuotaCodesByName = {
+  "Active deployments": "L-E64920AC",
+  "Deployments": "L-067B0AC5",
+  "In-Progress Deployments": "L-0DE2E185",
+  "Settings Set": "L-B644EE89",
+} as const;
+
+export type LaunchwizardQuotaName = keyof typeof launchwizardQuotaCodesByName;

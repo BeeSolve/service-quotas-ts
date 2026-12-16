@@ -90,3 +90,19 @@ export const mediatailorQuotas = {
 } as const;
 
 export type MediatailorQuotaCode = keyof typeof mediatailorQuotas;
+
+export const mediatailorQuotaCodesByName = {
+  "Ad Insertion Requests": "L-32FBC51C",
+  "Channel Manifest Requests": "L-C13EFDBD",
+  "Channel outputs": "L-3BCD6A29",
+  "Channels per account": "L-29DF1B92",
+  "Live Sources": "L-7A79D9CE",
+  "Manifest Requests": "L-B9D43015",
+  "Package configurations": "L-0F7265C4",
+  "Programs Per Channel": "L-7946CFE6",
+  "Segment Delivery Configurations Per Source": "L-680CE323",
+  "Source Locations": "L-2290981E",
+  "VOD Sources": "L-A32E8357",
+} as const;
+
+export type MediatailorQuotaName = keyof typeof mediatailorQuotaCodesByName;

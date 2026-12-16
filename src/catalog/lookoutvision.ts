@@ -74,3 +74,17 @@ export const lookoutvisionQuotas = {
 } as const;
 
 export type LookoutvisionQuotaCode = keyof typeof lookoutvisionQuotas;
+
+export const lookoutvisionQuotaCodesByName = {
+  "Maximum number of API requests per second, excluding DetectAnomalies": "L-6C6DBBAE",
+  "Maximum number of concurrent model packaging jobs": "L-A2F581AB",
+  "Maximum number of concurrent training jobs": "L-2489F742",
+  "Maximum number of concurrent trial detection tasks": "L-5863F741",
+  "Maximum number of DetectAnomalies API requests per second": "L-9A58AC7A",
+  "Maximum number of inference units per started model": "L-84E8C9F8",
+  "Maximum number of models per project": "L-1B1011CA",
+  "Maximum number of projects": "L-64685F61",
+  "Maximum number of running models": "L-82DA2ABD",
+} as const;
+
+export type LookoutvisionQuotaName = keyof typeof lookoutvisionQuotaCodesByName;

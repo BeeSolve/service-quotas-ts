@@ -154,3 +154,27 @@ export const partnercentralAccountQuotas = {
 } as const;
 
 export type PartnercentralAccountQuotaCode = keyof typeof partnercentralAccountQuotas;
+
+export const partnercentralAccountQuotaCodesByName = {
+  "Active connections per account in AWS catalog": "L-746CBB72",
+  "Active connections per account in Sandbox catalog": "L-5D14AB22",
+  "Attachments per business plan in AWS catalog": "L-9A5FB501",
+  "Attachments per business plan in Sandbox catalog": "L-9F1ACF04",
+  "Email domains per partner in AWS catalog": "L-375426FD",
+  "Email domains per partner in Sandbox catalog": "L-63D76429",
+  "Items per business plan in AWS catalog": "L-B9EA6879",
+  "Items per business plan in Sandbox catalog": "L-D7FB7C82",
+  "Open connection invitations per account in AWS catalog": "L-92DC1E7C",
+  "Open connection invitations per account in Sandbox catalog": "L-947DDC8A",
+  "Rate of business plans per account per year in AWS catalog": "L-BE75CE02",
+  "Rate of business plans per account per year in Sandbox catalog": "L-94AB73C5",
+  "Rate of connection invitations per account in AWS catalog": "L-97E8F5B6",
+  "Rate of connection invitations per account in Sandbox catalog": "L-75240931",
+  "Rate of email verification codes per email address in AWS catalog": "L-5BE91AF6",
+  "Rate of profile update tasks per account in AWS catalog": "L-57AA846E",
+  "Rate of profile update tasks per account in Sandbox catalog": "L-6E428031",
+  "Rate of profile visibility updates per account in AWS catalog": "L-82C81C8F",
+  "Rate of profile visibility updates per account in Sandbox catalog": "L-0804AD7D",
+} as const;
+
+export type PartnercentralAccountQuotaName = keyof typeof partnercentralAccountQuotaCodesByName;

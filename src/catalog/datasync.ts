@@ -26,3 +26,11 @@ export const datasyncQuotas = {
 } as const;
 
 export type DatasyncQuotaCode = keyof typeof datasyncQuotas;
+
+export const datasyncQuotaCodesByName = {
+  "Files per task": "L-DF42D66D",
+  "Tasks": "L-74E04279",
+  "Throughput per task": "L-1FEC79AD",
+} as const;
+
+export type DatasyncQuotaName = keyof typeof datasyncQuotaCodesByName;

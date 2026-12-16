@@ -186,3 +186,31 @@ export const fmsQuotas = {
 } as const;
 
 export type FmsQuotaCode = keyof typeof fmsQuotas;
+
+export const fmsQuotaCodesByName = {
+  "Accounts per Firewall Manager admin": "L-450C679C",
+  "Amazon VPC instances in scope of a common security group policy": "L-25F99602",
+  "Applications per application list": "L-0745D646",
+  "Audit security groups per security group content audit policy": "L-3BC4947E",
+  "Custom managed application lists for rules that allow all traffic": "L-3DCEAE01",
+  "Custom managed application lists in any content audit security group policy setting": "L-49265FF2",
+  "Custom managed application lists per account": "L-0E131699",
+  "Custom managed protocol lists in any content audit security group policy setting": "L-4E3D82C8",
+  "Custom managed protocol lists per account": "L-C6CF2DBB",
+  "Explicitly included or excluded accounts per policy per Region": "L-98694ACE",
+  "Firewall Manager policies per organization per Region": "L-0B28E140",
+  "Inbound/outbound rules per network ACL policy": "L-7AB3A351",
+  "IPV4 CIDRs for a Network Firewall policy": "L-F4032167",
+  "Organizational units in scope per policy per Region": "L-C80E7B9E",
+  "Partner rule groups per AWS WAF policy": "L-1608788B",
+  "Primary security groups per common security group policy": "L-72AC804F",
+  "Protocols per protocol list": "L-742188BD",
+  "Resource sets per Firewall Manager admin account": "L-573ADF04",
+  "Resources per resource set": "L-3F3557EB",
+  "Route 53 Resolver DNS Firewall rule groups per DNS Firewall policy": "L-DE1D154D",
+  "Rule groups per AWS WAF policy": "L-CA0A307F",
+  "Stateful rule group capacity per Network Firewall policy": "L-5AB0AC42",
+  "Tags to include or exclude resources per policy": "L-07FCB28B",
+} as const;
+
+export type FmsQuotaName = keyof typeof fmsQuotaCodesByName;

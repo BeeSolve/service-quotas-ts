@@ -10,3 +10,9 @@ export const arcRegionSwitchQuotas = {
 } as const;
 
 export type ArcRegionSwitchQuotaCode = keyof typeof arcRegionSwitchQuotas;
+
+export const arcRegionSwitchQuotaCodesByName = {
+  "Plans per AWS account": "L-74C86563",
+} as const;
+
+export type ArcRegionSwitchQuotaName = keyof typeof arcRegionSwitchQuotaCodesByName;

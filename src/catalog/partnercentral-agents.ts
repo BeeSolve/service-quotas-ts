@@ -18,3 +18,10 @@ export const partnercentralAgentsQuotas = {
 } as const;
 
 export type PartnercentralAgentsQuotaCode = keyof typeof partnercentralAgentsQuotas;
+
+export const partnercentralAgentsQuotaCodesByName = {
+  "Burst rate of Partner Central Agents requests": "L-68A576CA",
+  "Rate of Partner Central Agents requests": "L-AB785D48",
+} as const;
+
+export type PartnercentralAgentsQuotaName = keyof typeof partnercentralAgentsQuotaCodesByName;

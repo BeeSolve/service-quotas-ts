@@ -10,3 +10,9 @@ export const daxQuotas = {
 } as const;
 
 export type DaxQuotaCode = keyof typeof daxQuotas;
+
+export const daxQuotaCodesByName = {
+  "Total number of nodes": "L-AB139030",
+} as const;
+
+export type DaxQuotaName = keyof typeof daxQuotaCodesByName;

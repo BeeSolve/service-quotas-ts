@@ -82,3 +82,18 @@ export const ecrQuotas = {
 } as const;
 
 export type EcrQuotaCode = keyof typeof ecrQuotas;
+
+export const ecrQuotaCodesByName = {
+  "Images per repository": "L-03A36CE1",
+  "Rate of BatchCheckLayerAvailability requests": "L-B9173138",
+  "Rate of BatchGetImage requests": "L-16E70933",
+  "Rate of CompleteLayerUpload requests": "L-44194860",
+  "Rate of GetAuthorizationToken requests": "L-55A41110",
+  "Rate of GetDownloadUrlForLayer requests": "L-A60A366D",
+  "Rate of InitiateLayerUpload requests": "L-95B28F8D",
+  "Rate of PutImage requests": "L-AD52DFB2",
+  "Rate of UploadLayerPart requests": "L-A1670B10",
+  "Registered repositories": "L-CFEB8E8D",
+} as const;
+
+export type EcrQuotaName = keyof typeof ecrQuotaCodesByName;

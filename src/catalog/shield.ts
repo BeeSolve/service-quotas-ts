@@ -42,3 +42,13 @@ export const shieldQuotas = {
 } as const;
 
 export type ShieldQuotaCode = keyof typeof shieldQuotas;
+
+export const shieldQuotaCodesByName = {
+  "Amazon Route 53 hosted zone protections": "L-DC974CBB",
+  "AWS Global Accelerator accelerator protections": "L-E3D64430",
+  "CloudFront distribution protections": "L-DA881E16",
+  "Elastic IP address protections": "L-0BACF966",
+  "Elastic Load Balancing load balancer protections": "L-BBD47253",
+} as const;
+
+export type ShieldQuotaName = keyof typeof shieldQuotaCodesByName;

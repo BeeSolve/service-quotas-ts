@@ -146,3 +146,26 @@ export const novaActQuotas = {
 } as const;
 
 export type NovaActQuotaCode = keyof typeof novaActQuotas;
+
+export const novaActQuotaCodesByName = {
+  "Act Timeout in Hours": "L-3834B742",
+  "Rate of CreateAct Requests": "L-DE78A231",
+  "Rate of CreateSession Requests": "L-8B859A94",
+  "Rate of CreateWorkflowDefinition Requests": "L-C7E07E25",
+  "Rate of CreateWorkflowRun Requests": "L-EE5640C0",
+  "Rate of DeleteWorkflowDefinition Requests": "L-3C890487",
+  "Rate of DeleteWorkflowRun Requests": "L-D36E19A0",
+  "Rate of GetWorkflowDefinition Requests": "L-644676A7",
+  "Rate of GetWorkflowRun Requests": "L-38FF6CF8",
+  "Rate of InvokeActStep Requests": "L-9B0484BE",
+  "Rate of ListActs Requests": "L-D7C9EE9A",
+  "Rate of ListModels Requests": "L-BFC30E10",
+  "Rate of ListSessions Requests": "L-DC8DBF19",
+  "Rate of ListWorkflowDefinitions Requests": "L-27CD1780",
+  "Rate of ListWorkflowRuns Requests": "L-857DF28B",
+  "Rate of UpdateAct Requests": "L-B325EA8F",
+  "Rate of UpdateWorkflowRun Requests": "L-786A8102",
+  "Workflow Definitions": "L-7C34060C",
+} as const;
+
+export type NovaActQuotaName = keyof typeof novaActQuotaCodesByName;

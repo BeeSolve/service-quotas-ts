@@ -34,3 +34,12 @@ export const dsqlQuotas = {
 } as const;
 
 export type DsqlQuotaCode = keyof typeof dsqlQuotas;
+
+export const dsqlQuotaCodesByName = {
+  "Cluster size": "L-9A50E9F1",
+  "Connections per cluster": "L-AA07A0EE",
+  "Multi-Region clusters": "L-DCF93F11",
+  "Single-Region clusters": "L-B3A4E51E",
+} as const;
+
+export type DsqlQuotaName = keyof typeof dsqlQuotaCodesByName;

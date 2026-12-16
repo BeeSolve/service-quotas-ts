@@ -26,3 +26,11 @@ export const kinesisanalyticsQuotas = {
 } as const;
 
 export type KinesisanalyticsQuotaCode = keyof typeof kinesisanalyticsQuotas;
+
+export const kinesisanalyticsQuotaCodesByName = {
+  "Apache Flink Kinesis Processing Units (KPUs)": "L-3A88E041",
+  "Application count": "L-3729A2EF",
+  "SQL Kinesis Processing Units (KPUs)": "L-90BEDB9D",
+} as const;
+
+export type KinesisanalyticsQuotaName = keyof typeof kinesisanalyticsQuotaCodesByName;

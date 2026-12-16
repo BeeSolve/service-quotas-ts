@@ -42,3 +42,13 @@ export const apprunnerQuotas = {
 } as const;
 
 export type ApprunnerQuotaCode = keyof typeof apprunnerQuotas;
+
+export const apprunnerQuotaCodesByName = {
+  "Auto scaling configurations": "L-1D8C5BDD",
+  "Connections": "L-1BDBAAB6",
+  "Observability configurations": "L-A0B46A0C",
+  "Services": "L-69F96A0C",
+  "VPC connectors": "L-F7ADEB8C",
+} as const;
+
+export type ApprunnerQuotaName = keyof typeof apprunnerQuotaCodesByName;

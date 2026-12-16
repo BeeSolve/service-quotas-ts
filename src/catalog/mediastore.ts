@@ -58,3 +58,15 @@ export const mediastoreQuotas = {
 } as const;
 
 export type MediastoreQuotaCode = keyof typeof mediastoreQuotas;
+
+export const mediastoreQuotaCodesByName = {
+  "Rate of DeleteObject API requests": "L-2FCDD326",
+  "Rate of DescribeObject API requests": "L-8038710B",
+  "Rate of GetObject API requests for standard upload availability": "L-DB1D877F",
+  "Rate of GetObject API requests for streaming upload availability": "L-FA6DBE33",
+  "Rate of ListItems API requests": "L-97AEAA6B",
+  "Rate of PutObject API requests for chunked transfer encoding (also known as streaming upload availability)": "L-CAF2EF73",
+  "Rate of PutObject API requests for standard upload availability": "L-CA39FABB",
+} as const;
+
+export type MediastoreQuotaName = keyof typeof mediastoreQuotaCodesByName;

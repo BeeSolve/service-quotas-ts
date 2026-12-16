@@ -138,3 +138,25 @@ export const transferQuotas = {
 } as const;
 
 export type TransferQuotaCode = keyof typeof transferQuotas;
+
+export const transferQuotaCodesByName = {
+  "Agreements per account": "L-C08739CA",
+  "AS2 connectors per account": "L-547461C3",
+  "Certificates per account": "L-C0FDC60E",
+  "Maximum logical directory mappings entries": "L-2F6B27A1",
+  "Maximum number of AD Groups for access": "L-843894CE",
+  "Maximum web app units per web app": "L-B51E8407",
+  "Maximum web apps per account": "L-7E767654",
+  "Number of Service Managed users per server": "L-101C3D29",
+  "Profiles per account": "L-858EB316",
+  "Rate of StartFileTransfer files per AS2 connector": "L-E5F10FFD",
+  "Rate of StartFileTransfer files per SFTP connector": "L-57D537DE",
+  "Rate of StartRemoteDelete files per SFTP connector": "L-CFAB221D",
+  "Rate of StartRemoteMove files per SFTP connector": "L-4963D6B7",
+  "Servers per account": "L-6E386A05",
+  "SFTP connectors per account": "L-D0C40802",
+  "SSH keys per Service Managed user": "L-90797EDA",
+  "Workflows per account": "L-8A2575E3",
+} as const;
+
+export type TransferQuotaName = keyof typeof transferQuotaCodesByName;

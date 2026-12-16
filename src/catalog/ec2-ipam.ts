@@ -90,3 +90,19 @@ export const ec2IpamQuotas = {
 } as const;
 
 export type Ec2IpamQuotaCode = keyof typeof ec2IpamQuotas;
+
+export const ec2IpamQuotaCodesByName = {
+  "Allocations per IPAM pool": "L-BE3D23C2",
+  "CIDRs per IPAM pool": "L-0BC051D6",
+  "Internet Registry Associations per IPAM": "L-BB69F419",
+  "IPAM pool depth": "L-047C0565",
+  "Max IPv4 Contig Blocks": "L-E9C7F47C",
+  "Max IPv6 Contig Blocks": "L-50203861",
+  "Organizational unit exclusions per resource discovery": "L-CD416D24",
+  "Pools per IPAM scope": "L-7319AFC3",
+  "Prefix List Resolvers per IPAM": "L-853116AC",
+  "Resource discovery associations per IPAM": "L-037D1B6C",
+  "Scopes per IPAM": "L-F493CFD2",
+} as const;
+
+export type Ec2IpamQuotaName = keyof typeof ec2IpamQuotaCodesByName;

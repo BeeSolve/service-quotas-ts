@@ -10,3 +10,9 @@ export const pcsQuotas = {
 } as const;
 
 export type PcsQuotaCode = keyof typeof pcsQuotas;
+
+export const pcsQuotaCodesByName = {
+  "Clusters": "L-0ADE95E3",
+} as const;
+
+export type PcsQuotaName = keyof typeof pcsQuotaCodesByName;

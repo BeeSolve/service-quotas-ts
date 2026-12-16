@@ -82,3 +82,18 @@ export const eksQuotas = {
 } as const;
 
 export type EksQuotaCode = keyof typeof eksQuotas;
+
+export const eksQuotaCodesByName = {
+  "Clusters": "L-1194D53C",
+  "EKS Anywhere Enterprise Subscriptions": "L-EA277FDC",
+  "Fargate profiles per cluster": "L-33415657",
+  "Label pairs per Fargate profile selector": "L-23414FF3",
+  "Managed node groups per cluster": "L-6D54EA21",
+  "Nodes per managed node group": "L-BD136A63",
+  "Registered clusters": "L-FDFA5F81",
+  "Remote node networks per cluster": "L-5C12D558",
+  "Remote pod networks per cluster": "L-6AFFD1D8",
+  "Selectors per Fargate profile": "L-D78D8AF8",
+} as const;
+
+export type EksQuotaName = keyof typeof eksQuotaCodesByName;

@@ -154,3 +154,27 @@ export const signerQuotas = {
 } as const;
 
 export type SignerQuotaCode = keyof typeof signerQuotas;
+
+export const signerQuotaCodesByName = {
+  "Rate of AddProfilePermission requests": "L-9A9396FB",
+  "Rate of CancelSigningProfile requests": "L-4E20C20E",
+  "Rate of DescribeSigningJob requests": "L-F86FBF89",
+  "Rate of GetRevocationStatus requests": "L-7068EEE0",
+  "Rate of GetSigningPlatform requests": "L-E9957E95",
+  "Rate of GetSigningProfile requests": "L-C2AF6AB8",
+  "Rate of ListProfilePermissions requests": "L-34D2D11C",
+  "Rate of ListSigningJobs requests": "L-5DB503D1",
+  "Rate of ListSigningPlatforms requests": "L-E1BE245B",
+  "Rate of ListSigningProfiles requests": "L-A99B6F73",
+  "Rate of ListTagsForResource requests": "L-4F2A443B",
+  "Rate of PutSigningProfile requests": "L-FE97337F",
+  "Rate of RemoveProfilePermission requests": "L-FEE4A855",
+  "Rate of RevokeSignature requests": "L-107F88F0",
+  "Rate of RevokeSigningProfile requests": "L-EBC45F16",
+  "Rate of SignPayload requests": "L-C934DC82",
+  "Rate of StartSigningJob requests": "L-6291E160",
+  "Rate of TagResource requests": "L-7E38DDAF",
+  "Rate of UntagResource requests": "L-47E1077B",
+} as const;
+
+export type SignerQuotaName = keyof typeof signerQuotaCodesByName;

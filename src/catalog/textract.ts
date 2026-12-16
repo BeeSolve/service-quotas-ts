@@ -162,3 +162,28 @@ export const textractQuotas = {
 } as const;
 
 export type TextractQuotaCode = keyof typeof textractQuotas;
+
+export const textractQuotaCodesByName = {
+  "AnalyzeDocument throttle limit in transactions per second": "L-B83AD6FF",
+  "AnalyzeExpense throttle limit in transactions per second": "L-80A81B07",
+  "AnalyzeID throttle limit in transactions per second": "L-7C2E8C8C",
+  "Async DocumentAnalysis throttle limit for max number of concurrent jobs": "L-5CF3B0DF",
+  "Async DocumentTextDetection throttle limit for max number of concurrent jobs": "L-5B33D1C3",
+  "Async ExpenseAnalysis throttle limit for max number of concurrent jobs": "L-25F2C897",
+  "Async LendingAnalysis throttle limit for max number of concurrent jobs": "L-CFEC0789",
+  "CreateAdapter throttle limit for max number of adapters per account": "L-C9EC1D79",
+  "CreateAdapterVersion throttle limit for max number of in-progress adapter versions per account": "L-E6985921",
+  "CreateAdapterVersion throttle limit for max number of new successful adapter versions per month": "L-90151521",
+  "DetectDocumentText throttle limit in transactions per second": "L-75788A8B",
+  "GetDocumentAnalysis throttle limit in transactions per second": "L-9ACAE5E4",
+  "GetDocumentTextDetection throttle limit in transactions per second": "L-94C8FE3F",
+  "GetExpenseAnalysis throttle limit in transactions per second": "L-FA2C35B5",
+  "GetLendingAnalysis throttle limit in transactions per second": "L-78993479",
+  "GetLendingAnalysisSummary throttle limit in transactions per second": "L-4CDADAE4",
+  "StartDocumentAnalysis throttle limit in transactions per second": "L-5E3A5D59",
+  "StartDocumentTextDetection throttle limit in transactions per second": "L-AE9E2453",
+  "StartExpenseAnalysis throttle limit in transactions per second": "L-E31D91C2",
+  "StartLendingAnalysis throttle limit in transactions per second": "L-FF9CE2BA",
+} as const;
+
+export type TextractQuotaName = keyof typeof textractQuotaCodesByName;

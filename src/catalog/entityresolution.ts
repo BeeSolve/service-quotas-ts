@@ -90,3 +90,19 @@ export const entityresolutionQuotas = {
 } as const;
 
 export type EntityresolutionQuotaCode = keyof typeof entityresolutionQuotas;
+
+export const entityresolutionQuotaCodesByName = {
+  "ID mapping workflows": "L-C5A3094C",
+  "ID namespaces": "L-FBA1B7BB",
+  "Matching workflows": "L-60DAF647",
+  "Rate of GenerateMatchId API requests": "L-B2BB98E6",
+  "Rate of GetMatchId API requests": "L-1E6F8596",
+  "Records per machine learning-based matching workflow": "L-6CABAEA7",
+  "Records per provider ID mapping workflow": "L-973E8499",
+  "Records per provider service-based matching workflow": "L-D806D7C1",
+  "Records per rule-based ID mapping workflow": "L-6FC653B7",
+  "Records per rule-based matching workflow": "L-C5007B10",
+  "Schema mappings": "L-00E43259",
+} as const;
+
+export type EntityresolutionQuotaName = keyof typeof entityresolutionQuotaCodesByName;

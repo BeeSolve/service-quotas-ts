@@ -34,3 +34,12 @@ export const dsQuotas = {
 } as const;
 
 export type DsQuotaCode = keyof typeof dsQuotas;
+
+export const dsQuotaCodesByName = {
+  "AD Connector directories": "L-092080C3",
+  "AWS Managed Microsoft AD directories": "L-EF86B739",
+  "AWS Managed Microsoft AD domain controllers": "L-25146888",
+  "Simple AD directories": "L-5B5620DE",
+} as const;
+
+export type DsQuotaName = keyof typeof dsQuotaCodesByName;

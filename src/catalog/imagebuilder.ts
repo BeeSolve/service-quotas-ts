@@ -186,3 +186,31 @@ export const imagebuilderQuotas = {
 } as const;
 
 export type ImagebuilderQuotaCode = keyof typeof imagebuilderQuotas;
+
+export const imagebuilderQuotaCodesByName = {
+  "Component parameter length": "L-10D22E0D",
+  "Component size": "L-D5DC1FB3",
+  "Components": "L-9B183655",
+  "Components per image recipe": "L-59EC76F6",
+  "Concurrent AMI copies per distribution configuration": "L-69312229",
+  "Concurrent builds": "L-BA4D191B",
+  "Concurrent resource state update": "L-5E848392",
+  "Container recipes": "L-28A502FD",
+  "Distribution configurations": "L-2BAA05D8",
+  "Docker template size": "L-84F5AB81",
+  "Image pipelines": "L-7A0E01E3",
+  "Image recipes": "L-1DF98342",
+  "Image workflow parameter": "L-A26B27A7",
+  "Image workflow size": "L-22EAF8F8",
+  "Image workflows": "L-0DF2752F",
+  "Image workflows per image": "L-31E5726E",
+  "Infrastructure configurations": "L-D9EF98D9",
+  "Launch templates modified per distribution configuration Region": "L-D5665818",
+  "Lifecycle policies": "L-6105A4EE",
+  "Parameters per component": "L-A58CFBED",
+  "Parameters per image workflow": "L-E49825CC",
+  "SSM Parameters updated per distribution configuration Region": "L-B588F8CA",
+  "Steps per image workflow": "L-D9E1BB3C",
+} as const;
+
+export type ImagebuilderQuotaName = keyof typeof imagebuilderQuotaCodesByName;

@@ -18,3 +18,10 @@ export const snowballQuotas = {
 } as const;
 
 export type SnowballQuotaCode = keyof typeof snowballQuotas;
+
+export const snowballQuotaCodesByName = {
+  "Snowball Edge devices": "L-B6883B9F",
+  "Snowcone devices": "L-9F53AA61",
+} as const;
+
+export type SnowballQuotaName = keyof typeof snowballQuotaCodesByName;

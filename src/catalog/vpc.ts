@@ -234,3 +234,37 @@ export const vpcQuotas = {
 } as const;
 
 export type VpcQuotaCode = keyof typeof vpcQuotas;
+
+export const vpcQuotaCodesByName = {
+  "Active VPC peering connections per VPC": "L-7E9ECCDB",
+  "Egress-only internet gateways per Region": "L-45FE3B85",
+  "Elastic IP address quota per NAT gateway": "L-5F53652F",
+  "Gateway VPC endpoints per Region": "L-1B52E74A",
+  "Inbound or outbound rules per security group": "L-0EA8095F",
+  "Interface VPC endpoints per VPC": "L-29B6F2EB",
+  "Internet gateways per Region": "L-A4707A72",
+  "IPv4 CIDR blocks per VPC": "L-83CA0A9D",
+  "IPv6 CIDR blocks per VPC": "L-085A6257",
+  "NAT gateways per Availability Zone": "L-FE5A380F",
+  "Network ACLs per VPC": "L-B4A6D682",
+  "Network Address Usage": "L-BB24F6E5",
+  "Network interfaces per Region": "L-DF5E4CA3",
+  "Outstanding VPC peering connection requests": "L-DC9F7029",
+  "Participant accounts per VPC": "L-2C462E13",
+  "Peered Network Address Usage": "L-CD17FD4B",
+  "Private IP address quota per NAT gateway": "L-DFA99DE7",
+  "Regional NAT gateways per VPC": "L-12E49864",
+  "Route tables per VPC": "L-589F43AA",
+  "Routes per route table": "L-93826ACB",
+  "Rules per network ACL": "L-2AEEBF1A",
+  "Security groups per network interface": "L-2AFB9258",
+  "Subnets per VPC": "L-407747CB",
+  "Subnets that can be shared with an account": "L-44499CD2",
+  "VPC associations per security group": "L-A272D574",
+  "VPC endpoints of type 'resource' per VPC": "L-CA6CC422",
+  "VPC endpoints of type 'service network' per VPC": "L-3B4E38D2",
+  "VPC security groups per Region": "L-E79EC296",
+  "VPCs per Region": "L-F678F1CE",
+} as const;
+
+export type VpcQuotaName = keyof typeof vpcQuotaCodesByName;

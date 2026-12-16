@@ -50,3 +50,14 @@ export const ivschatQuotas = {
 } as const;
 
 export type IvschatQuotaCode = keyof typeof ivschatQuotas;
+
+export const ivschatQuotaCodesByName = {
+  "Concurrent chat connections": "L-2D7A45DA",
+  "Logging Configurations": "L-F87B0F22",
+  "Rate of DeleteMessage requests": "L-766F0845",
+  "Rate of DisconnectUser requests": "L-0CF8D910",
+  "Rate of SendMessage requests": "L-B11841BF",
+  "Rooms": "L-85B84D18",
+} as const;
+
+export type IvschatQuotaName = keyof typeof ivschatQuotaCodesByName;

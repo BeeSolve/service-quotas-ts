@@ -114,3 +114,22 @@ export const eventsQuotas = {
 } as const;
 
 export type EventsQuotaCode = keyof typeof eventsQuotas;
+
+export const eventsQuotaCodesByName = {
+  "[EventsV2] Event Buses": "L-DF788473",
+  "[EventsV2] Event Sources": "L-D082A4F6",
+  "[EventsV2] Resource policy size per event bus": "L-5D1D13E3",
+  "[EventsV2] Subscribers per V2 Event Bus": "L-39263BDC",
+  "Api destinations": "L-FB1C3A6D",
+  "Connections": "L-595D6D42",
+  "Endpoints": "L-EAC9A2AC",
+  "Event bus policy size": "L-FC354966",
+  "Event buses": "L-658A4FD9",
+  "Event pattern size": "L-664C5505",
+  "Invocations throttle limit in transactions per second": "L-5540C5E3",
+  "Number of rules": "L-244521F2",
+  "PutEvents throttle limit in transactions per second": "L-9B653E91",
+  "Rate of invocations per API destination": "L-755FD01C",
+} as const;
+
+export type EventsQuotaName = keyof typeof eventsQuotaCodesByName;

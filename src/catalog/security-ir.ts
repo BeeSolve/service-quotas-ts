@@ -26,3 +26,11 @@ export const securityIrQuotas = {
 } as const;
 
 export type SecurityIrQuotaCode = keyof typeof securityIrQuotas;
+
+export const securityIrQuotaCodesByName = {
+  "Active self managed cases": "L-87F7FF63",
+  "Active service managed cases": "L-A44E2290",
+  "Service managed cases created in the last day": "L-5052B1EE",
+} as const;
+
+export type SecurityIrQuotaName = keyof typeof securityIrQuotaCodesByName;

@@ -90,3 +90,19 @@ export const servicecatalogQuotas = {
 } as const;
 
 export type ServicecatalogQuotaCode = keyof typeof servicecatalogQuotas;
+
+export const servicecatalogQuotaCodesByName = {
+  "Applications per attribute group": "L-223F4C54",
+  "Applications per region": "L-7C3CEC2B",
+  "Attribute groups per application": "L-C533FF9A",
+  "Attribute groups per region": "L-1639038A",
+  "Portfolios per region": "L-C6458716",
+  "Product versions per product": "L-A5846085",
+  "Products per portfolio": "L-AB79E48B",
+  "Products per region": "L-764CF6A1",
+  "Resources per application": "L-360CDF2E",
+  "Users, groups, and roles per portfolio": "L-E8959660",
+  "Users, groups, and roles per product": "L-3BC91705",
+} as const;
+
+export type ServicecatalogQuotaName = keyof typeof servicecatalogQuotaCodesByName;

@@ -58,3 +58,15 @@ export const aidevopsQuotas = {
 } as const;
 
 export type AidevopsQuotaCode = keyof typeof aidevopsQuotas;
+
+export const aidevopsQuotaCodesByName = {
+  "agent-spaces-per-account-per-region": "L-510AF4A9",
+  "aws-orgs-associations-per-agent-space": "L-0178C38B",
+  "aws-orgs-secondary-accounts-per-agent-space": "L-10E2D25F",
+  "concurrent-code-change-risk-analyses-per-agent-space": "L-4C5B12AA",
+  "concurrent-investigations-per-agent-space": "L-1553F789",
+  "concurrent-on-demand-invocations-per-agent-space": "L-3D8A06B8",
+  "concurrent-release-testing-per-agent-space": "L-A998D267",
+} as const;
+
+export type AidevopsQuotaName = keyof typeof aidevopsQuotaCodesByName;

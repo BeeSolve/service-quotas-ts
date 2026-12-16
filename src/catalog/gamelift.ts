@@ -146,3 +146,26 @@ export const gameliftQuotas = {
 } as const;
 
 export type GameliftQuotaCode = keyof typeof gameliftQuotas;
+
+export const gameliftQuotaCodesByName = {
+  "Aliases per region": "L-AED4A06A",
+  "Anywhere fleets per region": "L-593688D9",
+  "Builds per region": "L-90D24F1B",
+  "Compute per Anywhere fleet": "L-0536A98D",
+  "Custom locations per region": "L-C6F4238C",
+  "Game server groups per region": "L-8D885299",
+  "Game servers per game server group": "L-51AF299A",
+  "Game session queues per region": "L-22451070",
+  "Locations in a fleet per region": "L-55650DB7",
+  "Managed EC2 fleet EBS volume": "L-BFEEB817",
+  "Managed EC2 fleets per region": "L-FDDD1260",
+  "Matchmaking configurations per region": "L-73F6E300",
+  "Matchmaking rule sets per region": "L-8AE49BBD",
+  "Maximum NewGameSessionsPerCreator per fleet configuration": "L-3A43EF3C",
+  "Maximum PolicyPeriodInMinutes per fleet configuration": "L-9F9DE0B2",
+  "Player session timeout": "L-24BE0A39",
+  "Queue destinations per game session queue": "L-BB62CF1D",
+  "Scripts per region": "L-293B0017",
+} as const;
+
+export type GameliftQuotaName = keyof typeof gameliftQuotaCodesByName;

@@ -18,3 +18,10 @@ export const vmimportexportQuotas = {
 } as const;
 
 export type VmimportexportQuotaCode = keyof typeof vmimportexportQuotas;
+
+export const vmimportexportQuotaCodesByName = {
+  "Concurrent task limit for ImportImage, ImportSnapshot, and ExportImage": "L-66ABAAD5",
+  "Concurrent task limit for ImportInstance, ImportVolume, and CreateInstanceExportTask": "L-0994E50B",
+} as const;
+
+export type VmimportexportQuotaName = keyof typeof vmimportexportQuotaCodesByName;

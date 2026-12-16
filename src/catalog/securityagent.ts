@@ -26,3 +26,11 @@ export const securityagentQuotas = {
 } as const;
 
 export type SecurityagentQuotaCode = keyof typeof securityagentQuotas;
+
+export const securityagentQuotaCodesByName = {
+  "Concurrently Running Code Review Jobs": "L-EC8BA326",
+  "Concurrently Running Pentest Jobs": "L-5EB2D333",
+  "Concurrently Running Threat Model Jobs": "L-812A42D7",
+} as const;
+
+export type SecurityagentQuotaName = keyof typeof securityagentQuotaCodesByName;

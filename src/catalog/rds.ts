@@ -154,3 +154,27 @@ export const rdsQuotas = {
 } as const;
 
 export type RdsQuotaCode = keyof typeof rdsQuotas;
+
+export const rdsQuotaCodesByName = {
+  "Custom endpoints per DB cluster": "L-9372BAB3",
+  "Custom engine versions": "L-A399AC0B",
+  "DB cluster parameter groups": "L-E4C808A8",
+  "DB clusters": "L-952B80B8",
+  "DB instances": "L-7B6409FD",
+  "DB shard groups": "L-75AC651F",
+  "DB subnet groups": "L-48C6BF61",
+  "Event subscriptions": "L-A59F4C87",
+  "IAM roles per DB cluster": "L-E094F43D",
+  "IAM roles per DB instance": "L-DD2301CA",
+  "Manual DB cluster snapshots": "L-9B510759",
+  "Manual DB instance snapshots": "L-272F1212",
+  "Option groups": "L-9FA33840",
+  "Parameter groups": "L-DE55804A",
+  "Proxies": "L-D94C7EA3",
+  "Read replicas per primary": "L-5BC124EF",
+  "Reserved DB instances": "L-78E853F4",
+  "Security groups": "L-732153D0",
+  "Total storage for all DB instances": "L-7ADDB58A",
+} as const;
+
+export type RdsQuotaName = keyof typeof rdsQuotaCodesByName;

@@ -10,3 +10,9 @@ export const thinclientQuotas = {
 } as const;
 
 export type ThinclientQuotaCode = keyof typeof thinclientQuotas;
+
+export const thinclientQuotaCodesByName = {
+  "Number of Environments": "L-64C2BDF4",
+} as const;
+
+export type ThinclientQuotaName = keyof typeof thinclientQuotaCodesByName;

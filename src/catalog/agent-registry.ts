@@ -90,3 +90,19 @@ export const agentRegistryQuotas = {
 } as const;
 
 export type AgentRegistryQuotaCode = keyof typeof agentRegistryQuotas;
+
+export const agentRegistryQuotaCodesByName = {
+  "Associations per Publisher": "L-DD43EFB8",
+  "BatchGetDiscoverableRegistryRecord requests per second": "L-0CAE3C7F",
+  "InvokeRegistryMcp KEYWORD search requests per second": "L-7AB80D39",
+  "InvokeRegistryMcp requests per second": "L-7F384C37",
+  "ListDiscoverableRegistryRecords requests per second": "L-1538F37F",
+  "Publishers per account": "L-30EB644B",
+  "QuarantineRegisteredWorkload requests per second": "L-C39ACAB3",
+  "Registries per Account": "L-197AC8CB",
+  "SearchDiscoverableRegistryRecords KEYWORD requests per second": "L-181BC0B0",
+  "SearchDiscoverableRegistryRecords requests per second": "L-255B1802",
+  "UnquarantineRegisteredWorkload requests per second": "L-BDB6B2DC",
+} as const;
+
+export type AgentRegistryQuotaName = keyof typeof agentRegistryQuotaCodesByName;

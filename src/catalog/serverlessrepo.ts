@@ -10,3 +10,9 @@ export const serverlessrepoQuotas = {
 } as const;
 
 export type ServerlessrepoQuotaCode = keyof typeof serverlessrepoQuotas;
+
+export const serverlessrepoQuotaCodesByName = {
+  "Public applications": "L-38772E7B",
+} as const;
+
+export type ServerlessrepoQuotaName = keyof typeof serverlessrepoQuotaCodesByName;

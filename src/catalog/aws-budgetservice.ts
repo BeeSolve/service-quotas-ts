@@ -10,3 +10,9 @@ export const awsBudgetserviceQuotas = {
 } as const;
 
 export type AwsBudgetserviceQuotaCode = keyof typeof awsBudgetserviceQuotas;
+
+export const awsBudgetserviceQuotaCodesByName = {
+  "Total number of budgets using a custom billing view": "L-BFFBCC03",
+} as const;
+
+export type AwsBudgetserviceQuotaName = keyof typeof awsBudgetserviceQuotaCodesByName;

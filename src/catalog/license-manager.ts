@@ -58,3 +58,15 @@ export const licenseManagerQuotas = {
 } as const;
 
 export type LicenseManagerQuotaCode = keyof typeof licenseManagerQuotas;
+
+export const licenseManagerQuotaCodesByName = {
+  "License configuration associations per resource": "L-0B08C8C5",
+  "License configurations": "L-CDB75D7A",
+  "License conversion tasks per resource per day": "L-6FD36464",
+  "Number of instances aggregated per license asset group per account": "L-252E35E9",
+  "Number of instances aggregated per license asset group per organization": "L-30F617EC",
+  "Number of instances tracked per license asset group per account per region": "L-F6FC7130",
+  "Number of instances tracked per license asset group per organization per region": "L-46604BA1",
+} as const;
+
+export type LicenseManagerQuotaName = keyof typeof licenseManagerQuotaCodesByName;

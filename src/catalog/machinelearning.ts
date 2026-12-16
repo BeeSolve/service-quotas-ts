@@ -90,3 +90,19 @@ export const machinelearningQuotas = {
 } as const;
 
 export type MachinelearningQuotaCode = keyof typeof machinelearningQuotas;
+
+export const machinelearningQuotaCodesByName = {
+  "Batch prediction input records": "L-8914BECD",
+  "Batch prediction input size": "L-C02552ED",
+  "Classes for multiclass ML models": "L-281104EC",
+  "Observation size": "L-22D3562F",
+  "Rate of real-time prediction requests per endpoint": "L-F1FD3E15",
+  "Recipe complexity": "L-54CEDABA",
+  "Simultaneous jobs": "L-40E5546B",
+  "Total RAM for all real-time prediction endpoints": "L-A3DD8EAF",
+  "Total rate of all real-time prediction requests": "L-A7752C6C",
+  "Training data size": "L-C435D6DC",
+  "Variables per data file": "L-B08E80D3",
+} as const;
+
+export type MachinelearningQuotaName = keyof typeof machinelearningQuotaCodesByName;

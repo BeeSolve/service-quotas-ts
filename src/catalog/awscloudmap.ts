@@ -42,3 +42,13 @@ export const awscloudmapQuotas = {
 } as const;
 
 export type AwscloudmapQuotaCode = keyof typeof awscloudmapQuotas;
+
+export const awscloudmapQuotaCodesByName = {
+  "DiscoverInstances operation per account burst rate": "L-76CF203B",
+  "DiscoverInstances operation per account steady rate": "L-514A639A",
+  "DiscoverInstancesRevision operation per account rate": "L-0BA10AAE",
+  "Instances per namespace": "L-D95E8A57",
+  "Namespaces per Region": "L-0FE3F50E",
+} as const;
+
+export type AwscloudmapQuotaName = keyof typeof awscloudmapQuotaCodesByName;

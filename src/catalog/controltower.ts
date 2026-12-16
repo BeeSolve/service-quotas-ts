@@ -10,3 +10,9 @@ export const controltowerQuotas = {
 } as const;
 
 export type ControltowerQuotaCode = keyof typeof controltowerQuotas;
+
+export const controltowerQuotaCodesByName = {
+  "Concurrent account operations quota": "L-04D09B14",
+} as const;
+
+export type ControltowerQuotaName = keyof typeof controltowerQuotaCodesByName;

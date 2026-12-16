@@ -114,3 +114,22 @@ export const appsyncQuotas = {
 } as const;
 
 export type AppsyncQuotaCode = keyof typeof appsyncQuotas;
+
+export const appsyncQuotaCodesByName = {
+  "All APIs - Number of custom domain names": "L-51A37BC6",
+  "All APIs - Subscriptions per client connection": "L-AA33EB36",
+  "Event APIs - APIs per region": "L-D19E6EC4",
+  "Event APIs - Channel namespaces per API": "L-39784425",
+  "Event APIs - Rate of connections per API": "L-10498098",
+  "Event APIs - Rate of inbound events per API": "L-D91E563A",
+  "Event APIs - Rate of outbound messages per API": "L-F643C244",
+  "Event APIs - Rate of request tokens": "L-27770490",
+  "GraphQL APIs - APIs per region": "L-4DFA3D2F",
+  "GraphQL APIs - Rate of connections per API": "L-C01DB6E6",
+  "GraphQL APIs - Rate of inbound messages per API": "L-A1B022A0",
+  "GraphQL APIs - Rate of outbound messages per API": "L-5DE70651",
+  "GraphQL APIs - Rate of request tokens": "L-FC5E46D0",
+  "GraphQL APIs - Source API associations per Merged API": "L-3B7F188C",
+} as const;
+
+export type AppsyncQuotaName = keyof typeof appsyncQuotaCodesByName;

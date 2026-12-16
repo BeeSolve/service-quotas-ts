@@ -10,3 +10,9 @@ export const codeguruReviewerQuotas = {
 } as const;
 
 export type CodeguruReviewerQuotaCode = keyof typeof codeguruReviewerQuotas;
+
+export const codeguruReviewerQuotaCodesByName = {
+  "Allowed Code Reviews": "L-F5129FC6",
+} as const;
+
+export type CodeguruReviewerQuotaName = keyof typeof codeguruReviewerQuotaCodesByName;

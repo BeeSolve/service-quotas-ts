@@ -34,3 +34,12 @@ export const migrationhubstrategyQuotas = {
 } as const;
 
 export type MigrationhubstrategyQuotaCode = keyof typeof migrationhubstrategyQuotas;
+
+export const migrationhubstrategyQuotaCodesByName = {
+  "Active Assessment Maximum": "L-A80C6746",
+  "Active Import Maximum": "L-33C4B34A",
+  "Assessment Maximum": "L-7571197D",
+  "Maximum Server per Assessment": "L-649F667C",
+} as const;
+
+export type MigrationhubstrategyQuotaName = keyof typeof migrationhubstrategyQuotaCodesByName;

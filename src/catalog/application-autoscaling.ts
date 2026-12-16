@@ -114,3 +114,22 @@ export const applicationAutoscalingQuotas = {
 } as const;
 
 export type ApplicationAutoscalingQuotaCode = keyof typeof applicationAutoscalingQuotas;
+
+export const applicationAutoscalingQuotaCodesByName = {
+  "Scalable targets for Amazon ElastiCache": "L-60E4E5E2",
+  "Scalable targets for Amazon Keyspaces": "L-799ACCDF",
+  "Scalable targets for Amazon MSK": "L-1A11EB4B",
+  "Scalable targets for AppStream": "L-8998F403",
+  "Scalable targets for Comprehend": "L-17D5F681",
+  "Scalable targets for custom resources": "L-4A11ECEB",
+  "Scalable targets for DynamoDB": "L-A1D42901",
+  "Scalable targets for EC2": "L-297D9EC9",
+  "Scalable targets for ECS": "L-782A3EE2",
+  "Scalable targets for EMR": "L-D75CA9D2",
+  "Scalable targets for Lambda": "L-A2AD6458",
+  "Scalable targets for RDS": "L-800F6F7B",
+  "Scalable targets for SageMaker": "L-1AAF0700",
+  "Step adjustments per step scaling policy": "L-9C25247C",
+} as const;
+
+export type ApplicationAutoscalingQuotaName = keyof typeof applicationAutoscalingQuotaCodesByName;

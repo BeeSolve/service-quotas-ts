@@ -90,3 +90,19 @@ export const redshiftQuotas = {
 } as const;
 
 export type RedshiftQuotaCode = keyof typeof redshiftQuotas;
+
+export const redshiftQuotaCodesByName = {
+  "Allowed string value size per ION or JSON file when using AWS Glue Data Catalog": "L-D236BDB3",
+  "Column limit for external tables with pseudocolumns when using AWS Glue Data Catalog": "L-8AFA7F04",
+  "DC2 nodes in a cluster": "L-84537943",
+  "Event subscriptions": "L-2B30DCFE",
+  "Nodes": "L-F9D462EE",
+  "RA3 nodes in a cluster": "L-93AC8AE6",
+  "Reserved nodes": "L-58C8C0E8",
+  "Security groups": "L-890444C0",
+  "Snapshots": "L-2E428669",
+  "Subnet groups": "L-BE12F428",
+  "Subnets in a subnet group": "L-6C6B6042",
+} as const;
+
+export type RedshiftQuotaName = keyof typeof redshiftQuotaCodesByName;

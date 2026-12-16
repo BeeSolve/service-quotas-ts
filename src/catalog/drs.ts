@@ -18,3 +18,10 @@ export const drsQuotas = {
 } as const;
 
 export type DrsQuotaCode = keyof typeof drsQuotas;
+
+export const drsQuotaCodesByName = {
+  "Max number of source networks per AWS account": "L-4B0323BD",
+  "Max Total source servers Per AWS Account": "L-E28BE5E0",
+} as const;
+
+export type DrsQuotaName = keyof typeof drsQuotaCodesByName;

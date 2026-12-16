@@ -122,3 +122,23 @@ export const smsVoiceQuotas = {
 } as const;
 
 export type SmsVoiceQuotaCode = keyof typeof smsVoiceQuotas;
+
+export const smsVoiceQuotaCodesByName = {
+  "ConfigurationSets": "L-9A0E302E",
+  "MediaMessageMonthlySpend": "L-DEA21975",
+  "NotifyConfigurations": "L-7CF5ECAE",
+  "NotifyMonthlySpend": "L-D8A5B44B",
+  "OptOutLists": "L-1306C1EF",
+  "PhoneNumbers": "L-C62B0C80",
+  "Pools": "L-1A498A50",
+  "ProtectConfigurations": "L-95ACE848",
+  "RcsAgents": "L-AE02F3F6",
+  "RcsMessageMonthlySpend": "L-588597DC",
+  "RegistrationAttachments": "L-7988B946",
+  "Registrations": "L-BE964C91",
+  "SenderIds": "L-D6967A02",
+  "TextMessageMonthlySpend": "L-2325465C",
+  "VoiceMessageMonthlySpend": "L-FDAE1CE0",
+} as const;
+
+export type SmsVoiceQuotaName = keyof typeof smsVoiceQuotaCodesByName;

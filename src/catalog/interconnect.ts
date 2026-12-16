@@ -34,3 +34,12 @@ export const interconnectQuotas = {
 } as const;
 
 export type InterconnectQuotaCode = keyof typeof interconnectQuotas;
+
+export const interconnectQuotaCodesByName = {
+  "Interconnect Maximum Created Connections": "L-00139C4D",
+  "Interconnect Outstanding Requested Connections": "L-29F85628",
+  "Last Mile Connections Per Provider": "L-14D2B214",
+  "Multicloud Connections Per Provider": "L-7B96960D",
+} as const;
+
+export type InterconnectQuotaName = keyof typeof interconnectQuotaCodesByName;

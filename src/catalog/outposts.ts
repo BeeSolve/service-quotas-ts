@@ -18,3 +18,10 @@ export const outpostsQuotas = {
 } as const;
 
 export type OutpostsQuotaCode = keyof typeof outpostsQuotas;
+
+export const outpostsQuotaCodesByName = {
+  "Outpost sites": "L-3D389D34",
+  "Outposts per site": "L-0B277C74",
+} as const;
+
+export type OutpostsQuotaName = keyof typeof outpostsQuotaCodesByName;

@@ -186,3 +186,31 @@ export const kendraQuotas = {
 } as const;
 
 export type KendraQuotaCode = keyof typeof kendraQuotas;
+
+export const kendraQuotaCodesByName = {
+  "Characters in query text": "L-7107C1BC",
+  "Collapsed results to expand": "L-25C6FEE8",
+  "Data sources (enterprise edition)": "L-91D7F3F0",
+  "Developer edition indexes": "L-51C776DF",
+  "Enterprise edition indexes": "L-4704867A",
+  "Expanded results per collapsed result item": "L-90A916B2",
+  "FAQs": "L-522F5A9C",
+  "Featured documents per featured results set": "L-2BF8365C",
+  "Featured results sets per index": "L-22D37218",
+  "File size": "L-C108EA1B",
+  "Ingestion attributes string list size": "L-5D790B76",
+  "Items in a query suggestions block list": "L-DCB3B6C6",
+  "Query attributes user group list size": "L-78CBE960",
+  "Query capacity units": "L-332A3A1A",
+  "Query suggestions block list file size": "L-4FC16EE5",
+  "Query suggestions max additional response attributes in API": "L-31DA7514",
+  "Query suggestions max suggestable attributes in API": "L-27DC8932",
+  "Query suggestions returned in API": "L-4E1777B8",
+  "Sort configurations": "L-543AB3EE",
+  "Spell correction query suggestions": "L-740FA277",
+  "Storage capacity units": "L-E8A56FA5",
+  "Synonym rules per thesaurus": "L-6BFC06E7",
+  "Thesaurus file size": "L-C0EA1398",
+} as const;
+
+export type KendraQuotaName = keyof typeof kendraQuotaCodesByName;

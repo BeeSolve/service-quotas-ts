@@ -18,3 +18,10 @@ export const autoscalingQuotas = {
 } as const;
 
 export type AutoscalingQuotaCode = keyof typeof autoscalingQuotas;
+
+export const autoscalingQuotaCodesByName = {
+  "Auto Scaling groups per region": "L-CDE20ADC",
+  "Launch configurations per region": "L-6B80B8FA",
+} as const;
+
+export type AutoscalingQuotaName = keyof typeof autoscalingQuotaCodesByName;

@@ -242,3 +242,38 @@ export const verifiedpermissionsQuotas = {
 } as const;
 
 export type VerifiedpermissionsQuotaCode = keyof typeof verifiedpermissionsQuotas;
+
+export const verifiedpermissionsQuotaCodesByName = {
+  "BatchGetPolicy requests per second per Region per policy store": "L-DE99D97D",
+  "BatchIsAuthorized requests per second per Region per policy store": "L-9DB5CAA4",
+  "BatchIsAuthorizedWithToken requests per second per Region per policy store": "L-1FC83DB7",
+  "CreateIdentitySource requests per second per Region per policy store": "L-6DD21905",
+  "CreatePolicy requests per second per Region per policy store": "L-9647C866",
+  "CreatePolicyStoreAlias requests per second per Region per policy store": "L-7CE71035",
+  "CreatePolicyTemplate requests per second per Region per policy store": "L-8D5CB09F",
+  "DeleteIdentitySource requests per second per Region per policy store": "L-38A7DE67",
+  "DeletePolicy requests per second per Region per policy store": "L-F81CF58F",
+  "DeletePolicyStoreAlias requests per second per Region per policy store": "L-5EB73F6C",
+  "DeletePolicyTemplate requests per second per Region per policy store": "L-5CA93A13",
+  "GetIdentitySource requests per second per Region per policy store": "L-5A76F227",
+  "GetPolicy requests per second per Region per policy store": "L-C9736881",
+  "GetPolicyStore requests per second per Region per account": "L-E1924570",
+  "GetPolicyStoreAlias requests per second per Region per policy store": "L-B45950D5",
+  "GetPolicyTemplate requests per second per Region per policy store": "L-D82415D2",
+  "GetSchema requests per second per Region per policy store": "L-B49B9779",
+  "IsAuthorized requests per second per Region per policy store": "L-771544C7",
+  "IsAuthorizedWithToken requests per second per Region per policy store": "L-645D3857",
+  "ListIdentitySources requests per second per Region per policy store": "L-8E2326FF",
+  "ListPolicies requests per second per Region per policy store": "L-4E0E8AFD",
+  "ListPolicyStoreAliases requests per second per Region per policy store": "L-57660735",
+  "ListPolicyStores requests per second per Region per account": "L-271BE7E8",
+  "ListPolicyTemplates requests per second per Region per policy store": "L-70239429",
+  "Policy stores per Region per account": "L-919F2C9C",
+  "Policy templates per policy store": "L-97BDA0CF",
+  "PutSchema requests per second per Region per policy store": "L-886D79EB",
+  "UpdateIdentitySource requests per second per Region per policy store": "L-D2870CD3",
+  "UpdatePolicy requests per second per Region per policy store": "L-2AFF096D",
+  "UpdatePolicyTemplate requests per second per Region per policy store": "L-DC54B663",
+} as const;
+
+export type VerifiedpermissionsQuotaName = keyof typeof verifiedpermissionsQuotaCodesByName;

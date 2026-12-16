@@ -18,3 +18,10 @@ export const wamQuotas = {
 } as const;
 
 export type WamQuotaCode = keyof typeof wamQuotas;
+
+export const wamQuotaCodesByName = {
+  "Application assignments per user": "L-23A8EFD3",
+  "User/WorkSpace or group assignments per application": "L-0EFAA13E",
+} as const;
+
+export type WamQuotaName = keyof typeof wamQuotaCodesByName;

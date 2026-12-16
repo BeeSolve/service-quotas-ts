@@ -122,3 +122,23 @@ export const dmsQuotas = {
 } as const;
 
 export type DmsQuotaCode = keyof typeof dmsQuotas;
+
+export const dmsQuotaCodesByName = {
+  "Certificate count": "L-FE918D88",
+  "Endpoint count": "L-E17328E9",
+  "Endpoints per instance": "L-2146F1FD",
+  "Event subscriptions": "L-D97343A2",
+  "Number of Data Migrations": "L-1AB41EE0",
+  "Number of Data Providers": "L-9A47CA81",
+  "Number of Instance Profiles": "L-D12045C2",
+  "Number of Migration Projects": "L-DE63148C",
+  "Number of running Data Migrations": "L-FBEA20FB",
+  "Replication instances": "L-C2341CDC",
+  "Serverless replications": "L-E569F59D",
+  "Subnet groups": "L-27B24FAD",
+  "Subnets per subnet group": "L-4182EDE9",
+  "Task count": "L-7FD3593B",
+  "Total storage": "L-BBDCBDC8",
+} as const;
+
+export type DmsQuotaName = keyof typeof dmsQuotaCodesByName;

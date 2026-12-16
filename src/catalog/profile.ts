@@ -106,3 +106,21 @@ export const profileQuotas = {
 } as const;
 
 export type ProfileQuotaCode = keyof typeof profileQuotas;
+
+export const profileQuotaCodesByName = {
+  "Amazon Connect Customer Profiles domain count": "L-6603B252",
+  "Keys per object type": "L-A7ED412C",
+  "Maximum expiration in days": "L-3217D1F1",
+  "Maximum number of event triggers per domain": "L-0A1E1791",
+  "Maximum number of integrations": "L-4A5ECB8E",
+  "Maximum number of profile history records per profile": "L-DFAEAED3",
+  "Maximum number of recommender schemas per domain": "L-ECB9B0BB",
+  "Maximum number of recommenders per domain": "L-B6E9F054",
+  "Maximum number of segment definitions per domain": "L-E8EA6D23",
+  "Maximum number of segment snapshots per day": "L-B59352A0",
+  "Maximum size of all objects for a profile": "L-63975AF3",
+  "Object types per domain": "L-14092FF4",
+  "Objects per profile": "L-E17DC7C3",
+} as const;
+
+export type ProfileQuotaName = keyof typeof profileQuotaCodesByName;

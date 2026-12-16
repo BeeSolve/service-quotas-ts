@@ -42,3 +42,13 @@ export const ceQuotas = {
 } as const;
 
 export type CeQuotaCode = keyof typeof ceQuotas;
+
+export const ceQuotaCodesByName = {
+  "Number of active cost allocation tag keys": "L-FE0E51D7",
+  "Number of affected accounts in an organization that can be migrated using Bulk Policy Migrator": "L-3B4FC070",
+  "Number of affected policies in an organization that can be migrated using Bulk Policy Migrator": "L-563A19D7",
+  "Number of Cost Categories": "L-1782F291",
+  "Number of rules per Cost Category (API)": "L-FD4BC3F8",
+} as const;
+
+export type CeQuotaName = keyof typeof ceQuotaCodesByName;

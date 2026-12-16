@@ -122,3 +122,23 @@ export const ivsQuotas = {
 } as const;
 
 export type IvsQuotaCode = keyof typeof ivsQuotas;
+
+export const ivsQuotaCodesByName = {
+  "Channels": "L-C01DFF58",
+  "Compositions": "L-E945C199",
+  "Concurrent Compositions per Stage": "L-21B2923F",
+  "Concurrent publishers": "L-B33A5A4F",
+  "Concurrent streams": "L-FD1EB8A7",
+  "Concurrent subscriptions": "L-E9691DAB",
+  "Concurrent views": "L-77A18D5D",
+  "Encoder configurations": "L-F7C5B6C9",
+  "Ingest configurations": "L-CE6ADDBE",
+  "Recording configurations": "L-90ABAB37",
+  "Stage participants (publishers)": "L-9965E8BE",
+  "Stage participants (subscribers)": "L-160C013D",
+  "Stages": "L-47F0B706",
+  "Storage configurations": "L-BF843A02",
+  "Stream takeovers": "L-41152BE7",
+} as const;
+
+export type IvsQuotaName = keyof typeof ivsQuotaCodesByName;

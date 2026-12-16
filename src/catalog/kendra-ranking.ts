@@ -10,3 +10,9 @@ export const kendraRankingQuotas = {
 } as const;
 
 export type KendraRankingQuotaCode = keyof typeof kendraRankingQuotas;
+
+export const kendraRankingQuotaCodesByName = {
+  "Rescore capacity units per account": "L-B6E8F579",
+} as const;
+
+export type KendraRankingQuotaName = keyof typeof kendraRankingQuotaCodesByName;

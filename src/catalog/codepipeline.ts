@@ -74,3 +74,17 @@ export const codepipelineQuotas = {
 } as const;
 
 export type CodepipelineQuotaCode = keyof typeof codepipelineQuotas;
+
+export const codepipelineQuotaCodesByName = {
+  "Action timeout": "L-5AA45A27",
+  "Amazon S3 deployment action timeout": "L-ABB870A7",
+  "AWS CloudFormation action timeout": "L-447DD651",
+  "AWS CodeDeploy action timeout": "L-CE1F2EE9",
+  "AWS CodeDeploy ECS (Blue/Green) action timeout": "L-87C878A5",
+  "AWS Lambda action timeout": "L-912817AD",
+  "Total custom actions": "L-519D5A90",
+  "Total pipelines": "L-78D200AD",
+  "Total webhooks": "L-FE939BB2",
+} as const;
+
+export type CodepipelineQuotaName = keyof typeof codepipelineQuotaCodesByName;

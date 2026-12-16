@@ -10,3 +10,9 @@ export const discoveryQuotas = {
 } as const;
 
 export type DiscoveryQuotaCode = keyof typeof discoveryQuotas;
+
+export const discoveryQuotaCodesByName = {
+  "Imported servers per account": "L-E92F1B88",
+} as const;
+
+export type DiscoveryQuotaName = keyof typeof discoveryQuotaCodesByName;

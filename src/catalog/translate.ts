@@ -26,3 +26,11 @@ export const translateQuotas = {
 } as const;
 
 export type TranslateQuotaCode = keyof typeof translateQuotas;
+
+export const translateQuotaCodesByName = {
+  "Concurrent batch translation jobs": "L-10DB0BCF",
+  "Custom terminology files": "L-4011ABD8",
+  "Parallel data resources": "L-2B2DC880",
+} as const;
+
+export type TranslateQuotaName = keyof typeof translateQuotaCodesByName;

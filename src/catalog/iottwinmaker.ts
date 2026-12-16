@@ -130,3 +130,24 @@ export const iottwinmakerQuotas = {
 } as const;
 
 export type IottwinmakerQuotaCode = keyof typeof iottwinmakerQuotas;
+
+export const iottwinmakerQuotaCodesByName = {
+  "Component type composition tree depth": "L-6B0BA854",
+  "Component type composition tree size": "L-62EFDD1A",
+  "Component types per workspace": "L-E97A4C92",
+  "Components per entity": "L-FE672086",
+  "Depth of component type hierarchy": "L-C511254B",
+  "Depth of entity hierarchy": "L-019A0AE4",
+  "Entities per workspace": "L-ADB4D9B9",
+  "Number of metadata transfer jobs in queue": "L-F123ACD6",
+  "Number of SiteWise export resources per job": "L-2064CF20",
+  "Number of SiteWise import resources per job": "L-56552C16",
+  "Number of TwinMaker export resources per job": "L-43909161",
+  "Number of TwinMaker import resources per job": "L-8537DB8F",
+  "Properties per component type or component": "L-D8DF6F6C",
+  "Scenes per workspace": "L-8E0F7923",
+  "Size of the metadata transfer job import file": "L-09F67DF4",
+  "Workspaces in this account in the current Region": "L-3BCB51AD",
+} as const;
+
+export type IottwinmakerQuotaName = keyof typeof iottwinmakerQuotaCodesByName;

@@ -10,3 +10,9 @@ export const codeguruProfilerQuotas = {
 } as const;
 
 export type CodeguruProfilerQuotaCode = keyof typeof codeguruProfilerQuotas;
+
+export const codeguruProfilerQuotaCodesByName = {
+  "Number of profiling groups per account and region.": "L-DA8D4E8D",
+} as const;
+
+export type CodeguruProfilerQuotaName = keyof typeof codeguruProfilerQuotaCodesByName;

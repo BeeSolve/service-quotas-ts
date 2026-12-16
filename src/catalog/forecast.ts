@@ -178,3 +178,30 @@ export const forecastQuotas = {
 } as const;
 
 export type ForecastQuotaCode = keyof typeof forecastQuotas;
+
+export const forecastQuotaCodesByName = {
+  "Maximum cumulative size of all files in your Amazon S3 bucket": "L-690B4DB2",
+  "Maximum number of dataset groups": "L-5054D782",
+  "Maximum number of dataset import jobs": "L-1306EC42",
+  "Maximum number of datasets": "L-D613D53B",
+  "Maximum number of forecast export jobs": "L-561FC25E",
+  "Maximum number of forecasts": "L-884F7F75",
+  "Maximum number of predictor backtest export jobs": "L-E1AC300F",
+  "Maximum number of predictors": "L-9C589A93",
+  "Maximum number of rows in a dataset": "L-618F5043",
+  "Maximum number of time series per predictor": "L-4A218FD9",
+  "Maximum parallel running CreateDatasetImportJob tasks": "L-407BD890",
+  "Maximum parallel running CreateForecast tasks": "L-10DDC31D",
+  "Maximum parallel running CreateForecastExportJob tasks": "L-02D995E1",
+  "Maximum parallel running CreatePredictor tasks": "L-3154C698",
+  "Maximum parallel running CreatePredictor tasks using AutoML": "L-BDD6E332",
+  "Maximum parallel running CreatePredictorBacktestExportJob tasks": "L-C4147F5F",
+  "Maximum parallel running CreateWhatIfAnalysis tasks": "L-3DED4AA6",
+  "Maximum parallel running CreateWhatIfForecast tasks": "L-5EC8963B",
+  "Maximum parallel running CreateWhatIfForecastExport tasks": "L-B50F9B6C",
+  "The maximum number of What-if Analyses": "L-235B11D6",
+  "The maximum number of What-if Forecast Exports": "L-6AD28BD9",
+  "The maximum number of What-if Forecasts": "L-762142D9",
+} as const;
+
+export type ForecastQuotaName = keyof typeof forecastQuotaCodesByName;

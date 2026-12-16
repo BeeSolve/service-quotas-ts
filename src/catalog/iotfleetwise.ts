@@ -122,3 +122,23 @@ export const iotfleetwiseQuotas = {
 } as const;
 
 export type IotfleetwiseQuotaCode = keyof typeof iotfleetwiseQuotas;
+
+export const iotfleetwiseQuotaCodesByName = {
+  "Number of campaigns for each account in an AWS Region": "L-17D821A8",
+  "Number of data dimensions for a state template in an AWS Region.": "L-6BE0F5F7",
+  "Number of decoder manifests for a model manifest for each account in an AWS Region.": "L-9EE083E6",
+  "Number of metadata dimensions for a state template in an AWS Region.": "L-0FDD56E9",
+  "Number of model manifests for each account in an AWS Region.": "L-72103FA9",
+  "Number of nodes in a signal catalog for each account in an AWS Region": "L-FE285ED4",
+  "Number of partitions in a campaign configured to store and forward.": "L-A0A396E0",
+  "Number of signals for a state template in an AWS Region.": "L-300E5FB4",
+  "Number of signals in a campaign for each account in an AWS Region.": "L-86E70888",
+  "Number of state templates for each account in an AWS Region.": "L-9EDEDFF3",
+  "Number of state templates for each vehicle in an AWS Region.": "L-03C735B1",
+  "Number of vehicles in a fleet for each account in an AWS Region.": "L-85AC6579",
+  "Rate of API requests for each account in an AWS Region": "L-6ED070A2",
+  "Rate of ingesting messages for each account in an AWS Region.": "L-B91464DC",
+  "Rate of ingesting messages for each vehicle in an AWS Region.": "L-FDD53FA4",
+} as const;
+
+export type IotfleetwiseQuotaName = keyof typeof iotfleetwiseQuotaCodesByName;

@@ -5,276 +5,276 @@
  *
  * Do not edit by hand.
  */
-import { accessAnalyzerQuotas } from "./access-analyzer.js";
-import { accountAccessQuotas } from "./account-access.js";
-import { acmQuotas } from "./acm.js";
-import { acmPcaQuotas } from "./acm-pca.js";
-import { agentRegistryQuotas } from "./agent-registry.js";
-import { aidevopsQuotas } from "./aidevops.js";
-import { airflowQuotas } from "./airflow.js";
-import { airflowServerlessQuotas } from "./airflow-serverless.js";
-import { amplifyQuotas } from "./amplify.js";
-import { amplifygen3Quotas } from "./amplifygen3.js";
-import { aossQuotas } from "./aoss.js";
-import { apigatewayQuotas } from "./apigateway.js";
-import { appIntegrationsQuotas } from "./app-integrations.js";
-import { appconfigQuotas } from "./appconfig.js";
-import { appflowQuotas } from "./appflow.js";
-import { applicationAutoscalingQuotas } from "./application-autoscaling.js";
-import { applicationSignalsQuotas } from "./application-signals.js";
-import { appmeshQuotas } from "./appmesh.js";
-import { apprunnerQuotas } from "./apprunner.js";
-import { appstream2Quotas } from "./appstream2.js";
-import { appsyncQuotas } from "./appsync.js";
-import { apsQuotas } from "./aps.js";
-import { arcRegionSwitchQuotas } from "./arc-region-switch.js";
-import { athenaQuotas } from "./athena.js";
-import { auditmanagerQuotas } from "./auditmanager.js";
-import { autoscalingQuotas } from "./autoscaling.js";
-import { autoscalingPlansQuotas } from "./autoscaling-plans.js";
-import { awsBudgetserviceQuotas } from "./aws-budgetservice.js";
-import { awsMcpQuotas } from "./aws-mcp.js";
-import { awscloudmapQuotas } from "./awscloudmap.js";
-import { b2biQuotas } from "./b2bi.js";
-import { backupQuotas } from "./backup.js";
-import { bedrockQuotas } from "./bedrock.js";
-import { bedrockAgentcoreQuotas } from "./bedrock-agentcore.js";
-import { bedrockWebsearchQuotas } from "./bedrock-websearch.js";
-import { billingQuotas } from "./billing.js";
-import { billingconductorQuotas } from "./billingconductor.js";
-import { braketQuotas } from "./braket.js";
-import { casesQuotas } from "./cases.js";
-import { cassandraQuotas } from "./cassandra.js";
-import { ceQuotas } from "./ce.js";
-import { chimeQuotas } from "./chime.js";
-import { cleanroomsQuotas } from "./cleanrooms.js";
-import { cleanroomsMlQuotas } from "./cleanrooms-ml.js";
-import { cloud9Quotas } from "./cloud9.js";
-import { cloudformationQuotas } from "./cloudformation.js";
-import { cloudfrontQuotas } from "./cloudfront.js";
-import { cloudhsmQuotas } from "./cloudhsm.js";
-import { cloudshellQuotas } from "./cloudshell.js";
-import { cloudwatchQuotas } from "./cloudwatch.js";
-import { cloudwatchpredictionsQuotas } from "./cloudwatchpredictions.js";
-import { cloudwatchprofilesQuotas } from "./cloudwatchprofiles.js";
-import { codaQuotas } from "./coda.js";
-import { codeartifactQuotas } from "./codeartifact.js";
-import { codebuildQuotas } from "./codebuild.js";
-import { codecommitQuotas } from "./codecommit.js";
-import { codedeployQuotas } from "./codedeploy.js";
-import { codeguruProfilerQuotas } from "./codeguru-profiler.js";
-import { codeguruReviewerQuotas } from "./codeguru-reviewer.js";
-import { codepipelineQuotas } from "./codepipeline.js";
-import { cognitoIdentityQuotas } from "./cognito-identity.js";
-import { cognitoIdpQuotas } from "./cognito-idp.js";
-import { cognitoSyncQuotas } from "./cognito-sync.js";
-import { comprehendQuotas } from "./comprehend.js";
-import { comprehendmedicalQuotas } from "./comprehendmedical.js";
-import { connectQuotas } from "./connect.js";
-import { connectCampaignsQuotas } from "./connect-campaigns.js";
-import { controltowerQuotas } from "./controltower.js";
-import { crowdscaleUsagelimitserviceQuotas } from "./crowdscale-usagelimitservice.js";
-import { databrewQuotas } from "./databrew.js";
-import { dataexchangeQuotas } from "./dataexchange.js";
-import { datapipelineQuotas } from "./datapipeline.js";
-import { datasyncQuotas } from "./datasync.js";
-import { datazoneQuotas } from "./datazone.js";
-import { daxQuotas } from "./dax.js";
-import { deadlineQuotas } from "./deadline.js";
-import { discoveryQuotas } from "./discovery.js";
-import { dlmQuotas } from "./dlm.js";
-import { dmsQuotas } from "./dms.js";
-import { docdbQuotas } from "./docdb.js";
-import { docdbElasticQuotas } from "./docdb-elastic.js";
-import { drsQuotas } from "./drs.js";
-import { dsQuotas } from "./ds.js";
-import { dsqlQuotas } from "./dsql.js";
-import { dynamodbQuotas } from "./dynamodb.js";
-import { ebsQuotas } from "./ebs.js";
-import { ec2Quotas } from "./ec2.js";
-import { ec2IpamQuotas } from "./ec2-ipam.js";
-import { ec2fastlaunchQuotas } from "./ec2fastlaunch.js";
-import { ecrQuotas } from "./ecr.js";
-import { ecrPublicQuotas } from "./ecr-public.js";
-import { ecsQuotas } from "./ecs.js";
-import { eksQuotas } from "./eks.js";
-import { elasticInferenceQuotas } from "./elastic-inference.js";
-import { elasticacheQuotas } from "./elasticache.js";
-import { elasticbeanstalkQuotas } from "./elasticbeanstalk.js";
-import { elasticfilesystemQuotas } from "./elasticfilesystem.js";
-import { elasticloadbalancingQuotas } from "./elasticloadbalancing.js";
-import { elasticmapreduceQuotas } from "./elasticmapreduce.js";
-import { elementalInferenceQuotas } from "./elemental-inference.js";
-import { emrContainersQuotas } from "./emr-containers.js";
-import { emrServerlessQuotas } from "./emr-serverless.js";
-import { endUserMessagingQuotas } from "./end-user-messaging.js";
-import { entityresolutionQuotas } from "./entityresolution.js";
-import { esQuotas } from "./es.js";
-import { eventsQuotas } from "./events.js";
-import { evidentlyQuotas } from "./evidently.js";
-import { evsQuotas } from "./evs.js";
-import { fargateQuotas } from "./fargate.js";
-import { finspaceQuotas } from "./finspace.js";
-import { firehoseQuotas } from "./firehose.js";
-import { fmsQuotas } from "./fms.js";
-import { forecastQuotas } from "./forecast.js";
-import { frauddetectorQuotas } from "./frauddetector.js";
-import { fsxQuotas } from "./fsx.js";
-import { gameliftQuotas } from "./gamelift.js";
-import { gameliftstreamsQuotas } from "./gameliftstreams.js";
-import { geoQuotas } from "./geo.js";
-import { globalacceleratorQuotas } from "./globalaccelerator.js";
-import { glueQuotas } from "./glue.js";
-import { grafanaQuotas } from "./grafana.js";
-import { groundstationQuotas } from "./groundstation.js";
-import { healthlakeQuotas } from "./healthlake.js";
-import { iamQuotas } from "./iam.js";
-import { imagebuilderQuotas } from "./imagebuilder.js";
-import { inspectorQuotas } from "./inspector.js";
-import { interconnectQuotas } from "./interconnect.js";
-import { iotQuotas } from "./iot.js";
-import { iotcoreQuotas } from "./iotcore.js";
-import { ioteventsQuotas } from "./iotevents.js";
-import { iotfleethubQuotas } from "./iotfleethub.js";
-import { iotfleetwiseQuotas } from "./iotfleetwise.js";
-import { iotsitewiseQuotas } from "./iotsitewise.js";
-import { iotthingsgraphQuotas } from "./iotthingsgraph.js";
-import { iottwinmakerQuotas } from "./iottwinmaker.js";
-import { iotwirelessQuotas } from "./iotwireless.js";
-import { ivsQuotas } from "./ivs.js";
-import { ivschatQuotas } from "./ivschat.js";
-import { kafkaQuotas } from "./kafka.js";
-import { kafkaconnectQuotas } from "./kafkaconnect.js";
-import { kendraQuotas } from "./kendra.js";
-import { kendraRankingQuotas } from "./kendra-ranking.js";
-import { kinesisQuotas } from "./kinesis.js";
-import { kinesisanalyticsQuotas } from "./kinesisanalytics.js";
-import { kinesisvideoQuotas } from "./kinesisvideo.js";
-import { kiroQuotas } from "./kiro.js";
-import { kmsQuotas } from "./kms.js";
-import { lakeformationQuotas } from "./lakeformation.js";
-import { lambdaQuotas } from "./lambda.js";
-import { launchwizardQuotas } from "./launchwizard.js";
-import { lexQuotas } from "./lex.js";
-import { licenseManagerQuotas } from "./license-manager.js";
-import { licenseManagerUserSubscriptionsQuotas } from "./license-manager-user-subscriptions.js";
-import { lightsailQuotas } from "./lightsail.js";
-import { logsQuotas } from "./logs.js";
-import { lookoutequipmentQuotas } from "./lookoutequipment.js";
-import { lookoutvisionQuotas } from "./lookoutvision.js";
-import { m2Quotas } from "./m2.js";
-import { machinelearningQuotas } from "./machinelearning.js";
-import { macie2Quotas } from "./macie2.js";
-import { managedblockchainQuotas } from "./managedblockchain.js";
-import { managedblockchainQueryQuotas } from "./managedblockchain-query.js";
-import { marketplaceagreementQuotas } from "./marketplaceagreement.js";
-import { mediaconnectQuotas } from "./mediaconnect.js";
-import { mediaconvertQuotas } from "./mediaconvert.js";
-import { medialiveQuotas } from "./medialive.js";
-import { mediapackageQuotas } from "./mediapackage.js";
-import { mediapackagev2Quotas } from "./mediapackagev2.js";
-import { mediastoreQuotas } from "./mediastore.js";
-import { mediatailorQuotas } from "./mediatailor.js";
-import { medicalImagingQuotas } from "./medical-imaging.js";
-import { memorydbQuotas } from "./memorydb.js";
-import { mghQuotas } from "./mgh.js";
-import { mgnQuotas } from "./mgn.js";
-import { migrationhuborchestratorQuotas } from "./migrationhuborchestrator.js";
-import { migrationhubstrategyQuotas } from "./migrationhubstrategy.js";
-import { monitoringQuotas } from "./monitoring.js";
-import { monitronQuotas } from "./monitron.js";
-import { mqQuotas } from "./mq.js";
-import { neptuneQuotas } from "./neptune.js";
-import { neptuneGraphQuotas } from "./neptune-graph.js";
-import { networkFirewallQuotas } from "./network-firewall.js";
-import { networkinsightsQuotas } from "./networkinsights.js";
-import { networkmanagerQuotas } from "./networkmanager.js";
-import { networkmonitorQuotas } from "./networkmonitor.js";
-import { novaActQuotas } from "./nova-act.js";
-import { observabilityadminQuotas } from "./observabilityadmin.js";
-import { omicsQuotas } from "./omics.js";
-import { opensearchQuotas } from "./opensearch.js";
-import { organizationsQuotas } from "./organizations.js";
-import { osmQuotas } from "./osm.js";
-import { outpostsQuotas } from "./outposts.js";
-import { partnercentralAccountQuotas } from "./partnercentral-account.js";
-import { partnercentralAgentsQuotas } from "./partnercentral-agents.js";
-import { partnercentralBenefitsQuotas } from "./partnercentral-benefits.js";
-import { partnercentralChannelQuotas } from "./partnercentral-channel.js";
-import { partnercentralMarketingQuotas } from "./partnercentral-marketing.js";
-import { partnercentralPrmQuotas } from "./partnercentral-prm.js";
-import { paymentCryptographyQuotas } from "./payment-cryptography.js";
-import { pcaConnectorAdQuotas } from "./pca-connector-ad.js";
-import { pcaConnectorScepQuotas } from "./pca-connector-scep.js";
-import { pcsQuotas } from "./pcs.js";
-import { personalizeQuotas } from "./personalize.js";
-import { pinpointQuotas } from "./pinpoint.js";
-import { pollyQuotas } from "./polly.js";
-import { profileQuotas } from "./profile.js";
-import { protonQuotas } from "./proton.js";
-import { qtPlatformQuotas } from "./qt-platform.js";
-import { quicksightQuotas } from "./quicksight.js";
-import { ramQuotas } from "./ram.js";
-import { rdsQuotas } from "./rds.js";
-import { redshiftQuotas } from "./redshift.js";
-import { redshiftServerlessQuotas } from "./redshift-serverless.js";
-import { refactorSpacesQuotas } from "./refactor-spaces.js";
-import { rekognitionQuotas } from "./rekognition.js";
-import { resiliencehubQuotas } from "./resiliencehub.js";
-import { resourceGroupsQuotas } from "./resource-groups.js";
-import { robomakerQuotas } from "./robomaker.js";
-import { rolesanywhereQuotas } from "./rolesanywhere.js";
-import { route53Quotas } from "./route53.js";
-import { route53profilesQuotas } from "./route53profiles.js";
-import { route53resolverQuotas } from "./route53resolver.js";
-import { rtbfabricQuotas } from "./rtbfabric.js";
-import { rumQuotas } from "./rum.js";
-import { s3Quotas } from "./s3.js";
-import { sagemakerQuotas } from "./sagemaker.js";
-import { schedulerQuotas } from "./scheduler.js";
-import { schemasQuotas } from "./schemas.js";
-import { sdbQuotas } from "./sdb.js";
-import { securityIrQuotas } from "./security-ir.js";
-import { securityagentQuotas } from "./securityagent.js";
-import { serverlessrepoQuotas } from "./serverlessrepo.js";
-import { servicecatalogQuotas } from "./servicecatalog.js";
-import { sesQuotas } from "./ses.js";
-import { shieldQuotas } from "./shield.js";
-import { signerQuotas } from "./signer.js";
-import { smsQuotas } from "./sms.js";
-import { smsVoiceQuotas } from "./sms-voice.js";
-import { snowballQuotas } from "./snowball.js";
-import { snsQuotas } from "./sns.js";
-import { socialMessagingQuotas } from "./social-messaging.js";
-import { ssmQuotas } from "./ssm.js";
-import { ssmContactsQuotas } from "./ssm-contacts.js";
-import { ssmGuiconnectQuotas } from "./ssm-guiconnect.js";
-import { ssmIncidentsQuotas } from "./ssm-incidents.js";
-import { ssmSapQuotas } from "./ssm-sap.js";
-import { ssoQuotas } from "./sso.js";
-import { statesQuotas } from "./states.js";
-import { swfQuotas } from "./swf.js";
-import { textractQuotas } from "./textract.js";
-import { thinclientQuotas } from "./thinclient.js";
-import { tnbQuotas } from "./tnb.js";
-import { transcribeQuotas } from "./transcribe.js";
-import { transferQuotas } from "./transfer.js";
-import { translateQuotas } from "./translate.js";
-import { tsQuotas } from "./ts.js";
-import { vendorInsightsQuotas } from "./vendor-insights.js";
-import { verifiedpermissionsQuotas } from "./verifiedpermissions.js";
-import { vmimportexportQuotas } from "./vmimportexport.js";
-import { voiceidQuotas } from "./voiceid.js";
-import { vpcQuotas } from "./vpc.js";
-import { vpcLatticeQuotas } from "./vpc-lattice.js";
-import { wafQuotas } from "./waf.js";
-import { wafRegionalQuotas } from "./waf-regional.js";
-import { wafv2Quotas } from "./wafv2.js";
-import { wamQuotas } from "./wam.js";
-import { workspacesQuotas } from "./workspaces.js";
-import { workspacesInstancesQuotas } from "./workspaces-instances.js";
-import { workspacesWebQuotas } from "./workspaces-web.js";
-import { xrayQuotas } from "./xray.js";
+import { accessAnalyzerQuotaCodesByName, accessAnalyzerQuotas } from "./access-analyzer.js";
+import { accountAccessQuotaCodesByName, accountAccessQuotas } from "./account-access.js";
+import { acmQuotaCodesByName, acmQuotas } from "./acm.js";
+import { acmPcaQuotaCodesByName, acmPcaQuotas } from "./acm-pca.js";
+import { agentRegistryQuotaCodesByName, agentRegistryQuotas } from "./agent-registry.js";
+import { aidevopsQuotaCodesByName, aidevopsQuotas } from "./aidevops.js";
+import { airflowQuotaCodesByName, airflowQuotas } from "./airflow.js";
+import { airflowServerlessQuotaCodesByName, airflowServerlessQuotas } from "./airflow-serverless.js";
+import { amplifyQuotaCodesByName, amplifyQuotas } from "./amplify.js";
+import { amplifygen3QuotaCodesByName, amplifygen3Quotas } from "./amplifygen3.js";
+import { aossQuotaCodesByName, aossQuotas } from "./aoss.js";
+import { apigatewayQuotaCodesByName, apigatewayQuotas } from "./apigateway.js";
+import { appIntegrationsQuotaCodesByName, appIntegrationsQuotas } from "./app-integrations.js";
+import { appconfigQuotaCodesByName, appconfigQuotas } from "./appconfig.js";
+import { appflowQuotaCodesByName, appflowQuotas } from "./appflow.js";
+import { applicationAutoscalingQuotaCodesByName, applicationAutoscalingQuotas } from "./application-autoscaling.js";
+import { applicationSignalsQuotaCodesByName, applicationSignalsQuotas } from "./application-signals.js";
+import { appmeshQuotaCodesByName, appmeshQuotas } from "./appmesh.js";
+import { apprunnerQuotaCodesByName, apprunnerQuotas } from "./apprunner.js";
+import { appstream2QuotaCodesByName, appstream2Quotas } from "./appstream2.js";
+import { appsyncQuotaCodesByName, appsyncQuotas } from "./appsync.js";
+import { apsQuotaCodesByName, apsQuotas } from "./aps.js";
+import { arcRegionSwitchQuotaCodesByName, arcRegionSwitchQuotas } from "./arc-region-switch.js";
+import { athenaQuotaCodesByName, athenaQuotas } from "./athena.js";
+import { auditmanagerQuotaCodesByName, auditmanagerQuotas } from "./auditmanager.js";
+import { autoscalingQuotaCodesByName, autoscalingQuotas } from "./autoscaling.js";
+import { autoscalingPlansQuotaCodesByName, autoscalingPlansQuotas } from "./autoscaling-plans.js";
+import { awsBudgetserviceQuotaCodesByName, awsBudgetserviceQuotas } from "./aws-budgetservice.js";
+import { awsMcpQuotaCodesByName, awsMcpQuotas } from "./aws-mcp.js";
+import { awscloudmapQuotaCodesByName, awscloudmapQuotas } from "./awscloudmap.js";
+import { b2biQuotaCodesByName, b2biQuotas } from "./b2bi.js";
+import { backupQuotaCodesByName, backupQuotas } from "./backup.js";
+import { bedrockQuotaCodesByName, bedrockQuotas } from "./bedrock.js";
+import { bedrockAgentcoreQuotaCodesByName, bedrockAgentcoreQuotas } from "./bedrock-agentcore.js";
+import { bedrockWebsearchQuotaCodesByName, bedrockWebsearchQuotas } from "./bedrock-websearch.js";
+import { billingQuotaCodesByName, billingQuotas } from "./billing.js";
+import { billingconductorQuotaCodesByName, billingconductorQuotas } from "./billingconductor.js";
+import { braketQuotaCodesByName, braketQuotas } from "./braket.js";
+import { casesQuotaCodesByName, casesQuotas } from "./cases.js";
+import { cassandraQuotaCodesByName, cassandraQuotas } from "./cassandra.js";
+import { ceQuotaCodesByName, ceQuotas } from "./ce.js";
+import { chimeQuotaCodesByName, chimeQuotas } from "./chime.js";
+import { cleanroomsQuotaCodesByName, cleanroomsQuotas } from "./cleanrooms.js";
+import { cleanroomsMlQuotaCodesByName, cleanroomsMlQuotas } from "./cleanrooms-ml.js";
+import { cloud9QuotaCodesByName, cloud9Quotas } from "./cloud9.js";
+import { cloudformationQuotaCodesByName, cloudformationQuotas } from "./cloudformation.js";
+import { cloudfrontQuotaCodesByName, cloudfrontQuotas } from "./cloudfront.js";
+import { cloudhsmQuotaCodesByName, cloudhsmQuotas } from "./cloudhsm.js";
+import { cloudshellQuotaCodesByName, cloudshellQuotas } from "./cloudshell.js";
+import { cloudwatchQuotaCodesByName, cloudwatchQuotas } from "./cloudwatch.js";
+import { cloudwatchpredictionsQuotaCodesByName, cloudwatchpredictionsQuotas } from "./cloudwatchpredictions.js";
+import { cloudwatchprofilesQuotaCodesByName, cloudwatchprofilesQuotas } from "./cloudwatchprofiles.js";
+import { codaQuotaCodesByName, codaQuotas } from "./coda.js";
+import { codeartifactQuotaCodesByName, codeartifactQuotas } from "./codeartifact.js";
+import { codebuildQuotaCodesByName, codebuildQuotas } from "./codebuild.js";
+import { codecommitQuotaCodesByName, codecommitQuotas } from "./codecommit.js";
+import { codedeployQuotaCodesByName, codedeployQuotas } from "./codedeploy.js";
+import { codeguruProfilerQuotaCodesByName, codeguruProfilerQuotas } from "./codeguru-profiler.js";
+import { codeguruReviewerQuotaCodesByName, codeguruReviewerQuotas } from "./codeguru-reviewer.js";
+import { codepipelineQuotaCodesByName, codepipelineQuotas } from "./codepipeline.js";
+import { cognitoIdentityQuotaCodesByName, cognitoIdentityQuotas } from "./cognito-identity.js";
+import { cognitoIdpQuotaCodesByName, cognitoIdpQuotas } from "./cognito-idp.js";
+import { cognitoSyncQuotaCodesByName, cognitoSyncQuotas } from "./cognito-sync.js";
+import { comprehendQuotaCodesByName, comprehendQuotas } from "./comprehend.js";
+import { comprehendmedicalQuotaCodesByName, comprehendmedicalQuotas } from "./comprehendmedical.js";
+import { connectQuotaCodesByName, connectQuotas } from "./connect.js";
+import { connectCampaignsQuotaCodesByName, connectCampaignsQuotas } from "./connect-campaigns.js";
+import { controltowerQuotaCodesByName, controltowerQuotas } from "./controltower.js";
+import { crowdscaleUsagelimitserviceQuotaCodesByName, crowdscaleUsagelimitserviceQuotas } from "./crowdscale-usagelimitservice.js";
+import { databrewQuotaCodesByName, databrewQuotas } from "./databrew.js";
+import { dataexchangeQuotaCodesByName, dataexchangeQuotas } from "./dataexchange.js";
+import { datapipelineQuotaCodesByName, datapipelineQuotas } from "./datapipeline.js";
+import { datasyncQuotaCodesByName, datasyncQuotas } from "./datasync.js";
+import { datazoneQuotaCodesByName, datazoneQuotas } from "./datazone.js";
+import { daxQuotaCodesByName, daxQuotas } from "./dax.js";
+import { deadlineQuotaCodesByName, deadlineQuotas } from "./deadline.js";
+import { discoveryQuotaCodesByName, discoveryQuotas } from "./discovery.js";
+import { dlmQuotaCodesByName, dlmQuotas } from "./dlm.js";
+import { dmsQuotaCodesByName, dmsQuotas } from "./dms.js";
+import { docdbQuotaCodesByName, docdbQuotas } from "./docdb.js";
+import { docdbElasticQuotaCodesByName, docdbElasticQuotas } from "./docdb-elastic.js";
+import { drsQuotaCodesByName, drsQuotas } from "./drs.js";
+import { dsQuotaCodesByName, dsQuotas } from "./ds.js";
+import { dsqlQuotaCodesByName, dsqlQuotas } from "./dsql.js";
+import { dynamodbQuotaCodesByName, dynamodbQuotas } from "./dynamodb.js";
+import { ebsQuotaCodesByName, ebsQuotas } from "./ebs.js";
+import { ec2QuotaCodesByName, ec2Quotas } from "./ec2.js";
+import { ec2IpamQuotaCodesByName, ec2IpamQuotas } from "./ec2-ipam.js";
+import { ec2fastlaunchQuotaCodesByName, ec2fastlaunchQuotas } from "./ec2fastlaunch.js";
+import { ecrQuotaCodesByName, ecrQuotas } from "./ecr.js";
+import { ecrPublicQuotaCodesByName, ecrPublicQuotas } from "./ecr-public.js";
+import { ecsQuotaCodesByName, ecsQuotas } from "./ecs.js";
+import { eksQuotaCodesByName, eksQuotas } from "./eks.js";
+import { elasticInferenceQuotaCodesByName, elasticInferenceQuotas } from "./elastic-inference.js";
+import { elasticacheQuotaCodesByName, elasticacheQuotas } from "./elasticache.js";
+import { elasticbeanstalkQuotaCodesByName, elasticbeanstalkQuotas } from "./elasticbeanstalk.js";
+import { elasticfilesystemQuotaCodesByName, elasticfilesystemQuotas } from "./elasticfilesystem.js";
+import { elasticloadbalancingQuotaCodesByName, elasticloadbalancingQuotas } from "./elasticloadbalancing.js";
+import { elasticmapreduceQuotaCodesByName, elasticmapreduceQuotas } from "./elasticmapreduce.js";
+import { elementalInferenceQuotaCodesByName, elementalInferenceQuotas } from "./elemental-inference.js";
+import { emrContainersQuotaCodesByName, emrContainersQuotas } from "./emr-containers.js";
+import { emrServerlessQuotaCodesByName, emrServerlessQuotas } from "./emr-serverless.js";
+import { endUserMessagingQuotaCodesByName, endUserMessagingQuotas } from "./end-user-messaging.js";
+import { entityresolutionQuotaCodesByName, entityresolutionQuotas } from "./entityresolution.js";
+import { esQuotaCodesByName, esQuotas } from "./es.js";
+import { eventsQuotaCodesByName, eventsQuotas } from "./events.js";
+import { evidentlyQuotaCodesByName, evidentlyQuotas } from "./evidently.js";
+import { evsQuotaCodesByName, evsQuotas } from "./evs.js";
+import { fargateQuotaCodesByName, fargateQuotas } from "./fargate.js";
+import { finspaceQuotaCodesByName, finspaceQuotas } from "./finspace.js";
+import { firehoseQuotaCodesByName, firehoseQuotas } from "./firehose.js";
+import { fmsQuotaCodesByName, fmsQuotas } from "./fms.js";
+import { forecastQuotaCodesByName, forecastQuotas } from "./forecast.js";
+import { frauddetectorQuotaCodesByName, frauddetectorQuotas } from "./frauddetector.js";
+import { fsxQuotaCodesByName, fsxQuotas } from "./fsx.js";
+import { gameliftQuotaCodesByName, gameliftQuotas } from "./gamelift.js";
+import { gameliftstreamsQuotaCodesByName, gameliftstreamsQuotas } from "./gameliftstreams.js";
+import { geoQuotaCodesByName, geoQuotas } from "./geo.js";
+import { globalacceleratorQuotaCodesByName, globalacceleratorQuotas } from "./globalaccelerator.js";
+import { glueQuotaCodesByName, glueQuotas } from "./glue.js";
+import { grafanaQuotaCodesByName, grafanaQuotas } from "./grafana.js";
+import { groundstationQuotaCodesByName, groundstationQuotas } from "./groundstation.js";
+import { healthlakeQuotaCodesByName, healthlakeQuotas } from "./healthlake.js";
+import { iamQuotaCodesByName, iamQuotas } from "./iam.js";
+import { imagebuilderQuotaCodesByName, imagebuilderQuotas } from "./imagebuilder.js";
+import { inspectorQuotaCodesByName, inspectorQuotas } from "./inspector.js";
+import { interconnectQuotaCodesByName, interconnectQuotas } from "./interconnect.js";
+import { iotQuotaCodesByName, iotQuotas } from "./iot.js";
+import { iotcoreQuotaCodesByName, iotcoreQuotas } from "./iotcore.js";
+import { ioteventsQuotaCodesByName, ioteventsQuotas } from "./iotevents.js";
+import { iotfleethubQuotaCodesByName, iotfleethubQuotas } from "./iotfleethub.js";
+import { iotfleetwiseQuotaCodesByName, iotfleetwiseQuotas } from "./iotfleetwise.js";
+import { iotsitewiseQuotaCodesByName, iotsitewiseQuotas } from "./iotsitewise.js";
+import { iotthingsgraphQuotaCodesByName, iotthingsgraphQuotas } from "./iotthingsgraph.js";
+import { iottwinmakerQuotaCodesByName, iottwinmakerQuotas } from "./iottwinmaker.js";
+import { iotwirelessQuotaCodesByName, iotwirelessQuotas } from "./iotwireless.js";
+import { ivsQuotaCodesByName, ivsQuotas } from "./ivs.js";
+import { ivschatQuotaCodesByName, ivschatQuotas } from "./ivschat.js";
+import { kafkaQuotaCodesByName, kafkaQuotas } from "./kafka.js";
+import { kafkaconnectQuotaCodesByName, kafkaconnectQuotas } from "./kafkaconnect.js";
+import { kendraQuotaCodesByName, kendraQuotas } from "./kendra.js";
+import { kendraRankingQuotaCodesByName, kendraRankingQuotas } from "./kendra-ranking.js";
+import { kinesisQuotaCodesByName, kinesisQuotas } from "./kinesis.js";
+import { kinesisanalyticsQuotaCodesByName, kinesisanalyticsQuotas } from "./kinesisanalytics.js";
+import { kinesisvideoQuotaCodesByName, kinesisvideoQuotas } from "./kinesisvideo.js";
+import { kiroQuotaCodesByName, kiroQuotas } from "./kiro.js";
+import { kmsQuotaCodesByName, kmsQuotas } from "./kms.js";
+import { lakeformationQuotaCodesByName, lakeformationQuotas } from "./lakeformation.js";
+import { lambdaQuotaCodesByName, lambdaQuotas } from "./lambda.js";
+import { launchwizardQuotaCodesByName, launchwizardQuotas } from "./launchwizard.js";
+import { lexQuotaCodesByName, lexQuotas } from "./lex.js";
+import { licenseManagerQuotaCodesByName, licenseManagerQuotas } from "./license-manager.js";
+import { licenseManagerUserSubscriptionsQuotaCodesByName, licenseManagerUserSubscriptionsQuotas } from "./license-manager-user-subscriptions.js";
+import { lightsailQuotaCodesByName, lightsailQuotas } from "./lightsail.js";
+import { logsQuotaCodesByName, logsQuotas } from "./logs.js";
+import { lookoutequipmentQuotaCodesByName, lookoutequipmentQuotas } from "./lookoutequipment.js";
+import { lookoutvisionQuotaCodesByName, lookoutvisionQuotas } from "./lookoutvision.js";
+import { m2QuotaCodesByName, m2Quotas } from "./m2.js";
+import { machinelearningQuotaCodesByName, machinelearningQuotas } from "./machinelearning.js";
+import { macie2QuotaCodesByName, macie2Quotas } from "./macie2.js";
+import { managedblockchainQuotaCodesByName, managedblockchainQuotas } from "./managedblockchain.js";
+import { managedblockchainQueryQuotaCodesByName, managedblockchainQueryQuotas } from "./managedblockchain-query.js";
+import { marketplaceagreementQuotaCodesByName, marketplaceagreementQuotas } from "./marketplaceagreement.js";
+import { mediaconnectQuotaCodesByName, mediaconnectQuotas } from "./mediaconnect.js";
+import { mediaconvertQuotaCodesByName, mediaconvertQuotas } from "./mediaconvert.js";
+import { medialiveQuotaCodesByName, medialiveQuotas } from "./medialive.js";
+import { mediapackageQuotaCodesByName, mediapackageQuotas } from "./mediapackage.js";
+import { mediapackagev2QuotaCodesByName, mediapackagev2Quotas } from "./mediapackagev2.js";
+import { mediastoreQuotaCodesByName, mediastoreQuotas } from "./mediastore.js";
+import { mediatailorQuotaCodesByName, mediatailorQuotas } from "./mediatailor.js";
+import { medicalImagingQuotaCodesByName, medicalImagingQuotas } from "./medical-imaging.js";
+import { memorydbQuotaCodesByName, memorydbQuotas } from "./memorydb.js";
+import { mghQuotaCodesByName, mghQuotas } from "./mgh.js";
+import { mgnQuotaCodesByName, mgnQuotas } from "./mgn.js";
+import { migrationhuborchestratorQuotaCodesByName, migrationhuborchestratorQuotas } from "./migrationhuborchestrator.js";
+import { migrationhubstrategyQuotaCodesByName, migrationhubstrategyQuotas } from "./migrationhubstrategy.js";
+import { monitoringQuotaCodesByName, monitoringQuotas } from "./monitoring.js";
+import { monitronQuotaCodesByName, monitronQuotas } from "./monitron.js";
+import { mqQuotaCodesByName, mqQuotas } from "./mq.js";
+import { neptuneQuotaCodesByName, neptuneQuotas } from "./neptune.js";
+import { neptuneGraphQuotaCodesByName, neptuneGraphQuotas } from "./neptune-graph.js";
+import { networkFirewallQuotaCodesByName, networkFirewallQuotas } from "./network-firewall.js";
+import { networkinsightsQuotaCodesByName, networkinsightsQuotas } from "./networkinsights.js";
+import { networkmanagerQuotaCodesByName, networkmanagerQuotas } from "./networkmanager.js";
+import { networkmonitorQuotaCodesByName, networkmonitorQuotas } from "./networkmonitor.js";
+import { novaActQuotaCodesByName, novaActQuotas } from "./nova-act.js";
+import { observabilityadminQuotaCodesByName, observabilityadminQuotas } from "./observabilityadmin.js";
+import { omicsQuotaCodesByName, omicsQuotas } from "./omics.js";
+import { opensearchQuotaCodesByName, opensearchQuotas } from "./opensearch.js";
+import { organizationsQuotaCodesByName, organizationsQuotas } from "./organizations.js";
+import { osmQuotaCodesByName, osmQuotas } from "./osm.js";
+import { outpostsQuotaCodesByName, outpostsQuotas } from "./outposts.js";
+import { partnercentralAccountQuotaCodesByName, partnercentralAccountQuotas } from "./partnercentral-account.js";
+import { partnercentralAgentsQuotaCodesByName, partnercentralAgentsQuotas } from "./partnercentral-agents.js";
+import { partnercentralBenefitsQuotaCodesByName, partnercentralBenefitsQuotas } from "./partnercentral-benefits.js";
+import { partnercentralChannelQuotaCodesByName, partnercentralChannelQuotas } from "./partnercentral-channel.js";
+import { partnercentralMarketingQuotaCodesByName, partnercentralMarketingQuotas } from "./partnercentral-marketing.js";
+import { partnercentralPrmQuotaCodesByName, partnercentralPrmQuotas } from "./partnercentral-prm.js";
+import { paymentCryptographyQuotaCodesByName, paymentCryptographyQuotas } from "./payment-cryptography.js";
+import { pcaConnectorAdQuotaCodesByName, pcaConnectorAdQuotas } from "./pca-connector-ad.js";
+import { pcaConnectorScepQuotaCodesByName, pcaConnectorScepQuotas } from "./pca-connector-scep.js";
+import { pcsQuotaCodesByName, pcsQuotas } from "./pcs.js";
+import { personalizeQuotaCodesByName, personalizeQuotas } from "./personalize.js";
+import { pinpointQuotaCodesByName, pinpointQuotas } from "./pinpoint.js";
+import { pollyQuotaCodesByName, pollyQuotas } from "./polly.js";
+import { profileQuotaCodesByName, profileQuotas } from "./profile.js";
+import { protonQuotaCodesByName, protonQuotas } from "./proton.js";
+import { qtPlatformQuotaCodesByName, qtPlatformQuotas } from "./qt-platform.js";
+import { quicksightQuotaCodesByName, quicksightQuotas } from "./quicksight.js";
+import { ramQuotaCodesByName, ramQuotas } from "./ram.js";
+import { rdsQuotaCodesByName, rdsQuotas } from "./rds.js";
+import { redshiftQuotaCodesByName, redshiftQuotas } from "./redshift.js";
+import { redshiftServerlessQuotaCodesByName, redshiftServerlessQuotas } from "./redshift-serverless.js";
+import { refactorSpacesQuotaCodesByName, refactorSpacesQuotas } from "./refactor-spaces.js";
+import { rekognitionQuotaCodesByName, rekognitionQuotas } from "./rekognition.js";
+import { resiliencehubQuotaCodesByName, resiliencehubQuotas } from "./resiliencehub.js";
+import { resourceGroupsQuotaCodesByName, resourceGroupsQuotas } from "./resource-groups.js";
+import { robomakerQuotaCodesByName, robomakerQuotas } from "./robomaker.js";
+import { rolesanywhereQuotaCodesByName, rolesanywhereQuotas } from "./rolesanywhere.js";
+import { route53QuotaCodesByName, route53Quotas } from "./route53.js";
+import { route53profilesQuotaCodesByName, route53profilesQuotas } from "./route53profiles.js";
+import { route53resolverQuotaCodesByName, route53resolverQuotas } from "./route53resolver.js";
+import { rtbfabricQuotaCodesByName, rtbfabricQuotas } from "./rtbfabric.js";
+import { rumQuotaCodesByName, rumQuotas } from "./rum.js";
+import { s3QuotaCodesByName, s3Quotas } from "./s3.js";
+import { sagemakerQuotaCodesByName, sagemakerQuotas } from "./sagemaker.js";
+import { schedulerQuotaCodesByName, schedulerQuotas } from "./scheduler.js";
+import { schemasQuotaCodesByName, schemasQuotas } from "./schemas.js";
+import { sdbQuotaCodesByName, sdbQuotas } from "./sdb.js";
+import { securityIrQuotaCodesByName, securityIrQuotas } from "./security-ir.js";
+import { securityagentQuotaCodesByName, securityagentQuotas } from "./securityagent.js";
+import { serverlessrepoQuotaCodesByName, serverlessrepoQuotas } from "./serverlessrepo.js";
+import { servicecatalogQuotaCodesByName, servicecatalogQuotas } from "./servicecatalog.js";
+import { sesQuotaCodesByName, sesQuotas } from "./ses.js";
+import { shieldQuotaCodesByName, shieldQuotas } from "./shield.js";
+import { signerQuotaCodesByName, signerQuotas } from "./signer.js";
+import { smsQuotaCodesByName, smsQuotas } from "./sms.js";
+import { smsVoiceQuotaCodesByName, smsVoiceQuotas } from "./sms-voice.js";
+import { snowballQuotaCodesByName, snowballQuotas } from "./snowball.js";
+import { snsQuotaCodesByName, snsQuotas } from "./sns.js";
+import { socialMessagingQuotaCodesByName, socialMessagingQuotas } from "./social-messaging.js";
+import { ssmQuotaCodesByName, ssmQuotas } from "./ssm.js";
+import { ssmContactsQuotaCodesByName, ssmContactsQuotas } from "./ssm-contacts.js";
+import { ssmGuiconnectQuotaCodesByName, ssmGuiconnectQuotas } from "./ssm-guiconnect.js";
+import { ssmIncidentsQuotaCodesByName, ssmIncidentsQuotas } from "./ssm-incidents.js";
+import { ssmSapQuotaCodesByName, ssmSapQuotas } from "./ssm-sap.js";
+import { ssoQuotaCodesByName, ssoQuotas } from "./sso.js";
+import { statesQuotaCodesByName, statesQuotas } from "./states.js";
+import { swfQuotaCodesByName, swfQuotas } from "./swf.js";
+import { textractQuotaCodesByName, textractQuotas } from "./textract.js";
+import { thinclientQuotaCodesByName, thinclientQuotas } from "./thinclient.js";
+import { tnbQuotaCodesByName, tnbQuotas } from "./tnb.js";
+import { transcribeQuotaCodesByName, transcribeQuotas } from "./transcribe.js";
+import { transferQuotaCodesByName, transferQuotas } from "./transfer.js";
+import { translateQuotaCodesByName, translateQuotas } from "./translate.js";
+import { tsQuotaCodesByName, tsQuotas } from "./ts.js";
+import { vendorInsightsQuotaCodesByName, vendorInsightsQuotas } from "./vendor-insights.js";
+import { verifiedpermissionsQuotaCodesByName, verifiedpermissionsQuotas } from "./verifiedpermissions.js";
+import { vmimportexportQuotaCodesByName, vmimportexportQuotas } from "./vmimportexport.js";
+import { voiceidQuotaCodesByName, voiceidQuotas } from "./voiceid.js";
+import { vpcQuotaCodesByName, vpcQuotas } from "./vpc.js";
+import { vpcLatticeQuotaCodesByName, vpcLatticeQuotas } from "./vpc-lattice.js";
+import { wafQuotaCodesByName, wafQuotas } from "./waf.js";
+import { wafRegionalQuotaCodesByName, wafRegionalQuotas } from "./waf-regional.js";
+import { wafv2QuotaCodesByName, wafv2Quotas } from "./wafv2.js";
+import { wamQuotaCodesByName, wamQuotas } from "./wam.js";
+import { workspacesQuotaCodesByName, workspacesQuotas } from "./workspaces.js";
+import { workspacesInstancesQuotaCodesByName, workspacesInstancesQuotas } from "./workspaces-instances.js";
+import { workspacesWebQuotaCodesByName, workspacesWebQuotas } from "./workspaces-web.js";
+import { xrayQuotaCodesByName, xrayQuotas } from "./xray.js";
 
 export type ServiceQuota = {
   serviceCode: string;
@@ -9381,6 +9381,829 @@ export const serviceQuotaCatalog: Readonly<Record<ServiceQuotaCode, ServiceQuota
   ...workspacesWebQuotas,
   ...xrayQuotas,
 };
+
+export const serviceQuotaServices = [
+  "access-analyzer",
+  "account-access",
+  "acm",
+  "acm-pca",
+  "agent-registry",
+  "aidevops",
+  "airflow",
+  "airflow-serverless",
+  "amplify",
+  "amplifygen3",
+  "aoss",
+  "apigateway",
+  "app-integrations",
+  "appconfig",
+  "appflow",
+  "application-autoscaling",
+  "application-signals",
+  "appmesh",
+  "apprunner",
+  "appstream2",
+  "appsync",
+  "aps",
+  "arc-region-switch",
+  "athena",
+  "auditmanager",
+  "autoscaling",
+  "autoscaling-plans",
+  "aws-budgetservice",
+  "aws-mcp",
+  "AWSCloudMap",
+  "b2bi",
+  "backup",
+  "bedrock",
+  "bedrock-agentcore",
+  "bedrock-websearch",
+  "billing",
+  "billingconductor",
+  "braket",
+  "cases",
+  "cassandra",
+  "ce",
+  "chime",
+  "cleanrooms",
+  "cleanrooms-ml",
+  "cloud9",
+  "cloudformation",
+  "cloudfront",
+  "cloudhsm",
+  "cloudshell",
+  "cloudwatch",
+  "cloudwatchpredictions",
+  "cloudwatchprofiles",
+  "coda",
+  "codeartifact",
+  "codebuild",
+  "codecommit",
+  "codedeploy",
+  "codeguru-profiler",
+  "codeguru-reviewer",
+  "codepipeline",
+  "cognito-identity",
+  "cognito-idp",
+  "cognito-sync",
+  "comprehend",
+  "comprehendmedical",
+  "connect",
+  "connect-campaigns",
+  "controltower",
+  "crowdscale-usagelimitservice",
+  "databrew",
+  "dataexchange",
+  "datapipeline",
+  "datasync",
+  "datazone",
+  "dax",
+  "deadline",
+  "discovery",
+  "dlm",
+  "dms",
+  "docdb",
+  "docdb-elastic",
+  "drs",
+  "ds",
+  "dsql",
+  "dynamodb",
+  "ebs",
+  "ec2",
+  "ec2-ipam",
+  "ec2fastlaunch",
+  "ecr",
+  "ecr-public",
+  "ecs",
+  "eks",
+  "elastic-inference",
+  "elasticache",
+  "elasticbeanstalk",
+  "elasticfilesystem",
+  "elasticloadbalancing",
+  "elasticmapreduce",
+  "elemental-inference",
+  "emr-containers",
+  "emr-serverless",
+  "end-user-messaging",
+  "entityresolution",
+  "es",
+  "events",
+  "evidently",
+  "evs",
+  "fargate",
+  "finspace",
+  "firehose",
+  "fms",
+  "forecast",
+  "frauddetector",
+  "fsx",
+  "gamelift",
+  "gameliftstreams",
+  "geo",
+  "globalaccelerator",
+  "glue",
+  "grafana",
+  "groundstation",
+  "healthlake",
+  "iam",
+  "imagebuilder",
+  "inspector",
+  "interconnect",
+  "iot",
+  "iotcore",
+  "iotevents",
+  "iotfleethub",
+  "iotfleetwise",
+  "iotsitewise",
+  "iotthingsgraph",
+  "iottwinmaker",
+  "iotwireless",
+  "ivs",
+  "ivschat",
+  "kafka",
+  "kafkaconnect",
+  "kendra",
+  "kendra-ranking",
+  "kinesis",
+  "kinesisanalytics",
+  "kinesisvideo",
+  "kiro",
+  "kms",
+  "lakeformation",
+  "lambda",
+  "launchwizard",
+  "lex",
+  "license-manager",
+  "license-manager-user-subscriptions",
+  "lightsail",
+  "logs",
+  "lookoutequipment",
+  "lookoutvision",
+  "m2",
+  "machinelearning",
+  "macie2",
+  "managedblockchain",
+  "managedblockchain-query",
+  "marketplaceagreement",
+  "mediaconnect",
+  "mediaconvert",
+  "medialive",
+  "mediapackage",
+  "mediapackagev2",
+  "mediastore",
+  "mediatailor",
+  "medical-imaging",
+  "memorydb",
+  "mgh",
+  "mgn",
+  "migrationhuborchestrator",
+  "migrationhubstrategy",
+  "monitoring",
+  "monitron",
+  "mq",
+  "neptune",
+  "neptune-graph",
+  "network-firewall",
+  "networkinsights",
+  "networkmanager",
+  "networkmonitor",
+  "nova-act",
+  "observabilityadmin",
+  "omics",
+  "opensearch",
+  "organizations",
+  "osm",
+  "outposts",
+  "partnercentral-account",
+  "partnercentral-agents",
+  "partnercentral-benefits",
+  "partnercentral-channel",
+  "partnercentral-marketing",
+  "partnercentral-prm",
+  "payment-cryptography",
+  "pca-connector-ad",
+  "pca-connector-scep",
+  "pcs",
+  "personalize",
+  "pinpoint",
+  "polly",
+  "profile",
+  "proton",
+  "qt-platform",
+  "quicksight",
+  "ram",
+  "rds",
+  "redshift",
+  "redshift-serverless",
+  "refactor-spaces",
+  "rekognition",
+  "resiliencehub",
+  "resource-groups",
+  "robomaker",
+  "rolesanywhere",
+  "route53",
+  "route53profiles",
+  "route53resolver",
+  "rtbfabric",
+  "rum",
+  "s3",
+  "sagemaker",
+  "scheduler",
+  "schemas",
+  "sdb",
+  "security-ir",
+  "securityagent",
+  "serverlessrepo",
+  "servicecatalog",
+  "ses",
+  "shield",
+  "signer",
+  "sms",
+  "sms-voice",
+  "snowball",
+  "sns",
+  "social-messaging",
+  "ssm",
+  "ssm-contacts",
+  "ssm-guiconnect",
+  "ssm-incidents",
+  "ssm-sap",
+  "sso",
+  "states",
+  "swf",
+  "textract",
+  "thinclient",
+  "tnb",
+  "transcribe",
+  "transfer",
+  "translate",
+  "ts",
+  "vendor-insights",
+  "verifiedpermissions",
+  "vmimportexport",
+  "voiceid",
+  "vpc",
+  "vpc-lattice",
+  "waf",
+  "waf-regional",
+  "wafv2",
+  "wam",
+  "workspaces",
+  "workspaces-instances",
+  "workspaces-web",
+  "xray",
+] as const;
+
+export type ServiceQuotaService = (typeof serviceQuotaServices)[number];
+
+export type ServiceQuotaCodesByName = {
+  readonly "access-analyzer": typeof accessAnalyzerQuotaCodesByName;
+  readonly "account-access": typeof accountAccessQuotaCodesByName;
+  readonly "acm": typeof acmQuotaCodesByName;
+  readonly "acm-pca": typeof acmPcaQuotaCodesByName;
+  readonly "agent-registry": typeof agentRegistryQuotaCodesByName;
+  readonly "aidevops": typeof aidevopsQuotaCodesByName;
+  readonly "airflow": typeof airflowQuotaCodesByName;
+  readonly "airflow-serverless": typeof airflowServerlessQuotaCodesByName;
+  readonly "amplify": typeof amplifyQuotaCodesByName;
+  readonly "amplifygen3": typeof amplifygen3QuotaCodesByName;
+  readonly "aoss": typeof aossQuotaCodesByName;
+  readonly "apigateway": typeof apigatewayQuotaCodesByName;
+  readonly "app-integrations": typeof appIntegrationsQuotaCodesByName;
+  readonly "appconfig": typeof appconfigQuotaCodesByName;
+  readonly "appflow": typeof appflowQuotaCodesByName;
+  readonly "application-autoscaling": typeof applicationAutoscalingQuotaCodesByName;
+  readonly "application-signals": typeof applicationSignalsQuotaCodesByName;
+  readonly "appmesh": typeof appmeshQuotaCodesByName;
+  readonly "apprunner": typeof apprunnerQuotaCodesByName;
+  readonly "appstream2": typeof appstream2QuotaCodesByName;
+  readonly "appsync": typeof appsyncQuotaCodesByName;
+  readonly "aps": typeof apsQuotaCodesByName;
+  readonly "arc-region-switch": typeof arcRegionSwitchQuotaCodesByName;
+  readonly "athena": typeof athenaQuotaCodesByName;
+  readonly "auditmanager": typeof auditmanagerQuotaCodesByName;
+  readonly "autoscaling": typeof autoscalingQuotaCodesByName;
+  readonly "autoscaling-plans": typeof autoscalingPlansQuotaCodesByName;
+  readonly "aws-budgetservice": typeof awsBudgetserviceQuotaCodesByName;
+  readonly "aws-mcp": typeof awsMcpQuotaCodesByName;
+  readonly "AWSCloudMap": typeof awscloudmapQuotaCodesByName;
+  readonly "b2bi": typeof b2biQuotaCodesByName;
+  readonly "backup": typeof backupQuotaCodesByName;
+  readonly "bedrock": typeof bedrockQuotaCodesByName;
+  readonly "bedrock-agentcore": typeof bedrockAgentcoreQuotaCodesByName;
+  readonly "bedrock-websearch": typeof bedrockWebsearchQuotaCodesByName;
+  readonly "billing": typeof billingQuotaCodesByName;
+  readonly "billingconductor": typeof billingconductorQuotaCodesByName;
+  readonly "braket": typeof braketQuotaCodesByName;
+  readonly "cases": typeof casesQuotaCodesByName;
+  readonly "cassandra": typeof cassandraQuotaCodesByName;
+  readonly "ce": typeof ceQuotaCodesByName;
+  readonly "chime": typeof chimeQuotaCodesByName;
+  readonly "cleanrooms": typeof cleanroomsQuotaCodesByName;
+  readonly "cleanrooms-ml": typeof cleanroomsMlQuotaCodesByName;
+  readonly "cloud9": typeof cloud9QuotaCodesByName;
+  readonly "cloudformation": typeof cloudformationQuotaCodesByName;
+  readonly "cloudfront": typeof cloudfrontQuotaCodesByName;
+  readonly "cloudhsm": typeof cloudhsmQuotaCodesByName;
+  readonly "cloudshell": typeof cloudshellQuotaCodesByName;
+  readonly "cloudwatch": typeof cloudwatchQuotaCodesByName;
+  readonly "cloudwatchpredictions": typeof cloudwatchpredictionsQuotaCodesByName;
+  readonly "cloudwatchprofiles": typeof cloudwatchprofilesQuotaCodesByName;
+  readonly "coda": typeof codaQuotaCodesByName;
+  readonly "codeartifact": typeof codeartifactQuotaCodesByName;
+  readonly "codebuild": typeof codebuildQuotaCodesByName;
+  readonly "codecommit": typeof codecommitQuotaCodesByName;
+  readonly "codedeploy": typeof codedeployQuotaCodesByName;
+  readonly "codeguru-profiler": typeof codeguruProfilerQuotaCodesByName;
+  readonly "codeguru-reviewer": typeof codeguruReviewerQuotaCodesByName;
+  readonly "codepipeline": typeof codepipelineQuotaCodesByName;
+  readonly "cognito-identity": typeof cognitoIdentityQuotaCodesByName;
+  readonly "cognito-idp": typeof cognitoIdpQuotaCodesByName;
+  readonly "cognito-sync": typeof cognitoSyncQuotaCodesByName;
+  readonly "comprehend": typeof comprehendQuotaCodesByName;
+  readonly "comprehendmedical": typeof comprehendmedicalQuotaCodesByName;
+  readonly "connect": typeof connectQuotaCodesByName;
+  readonly "connect-campaigns": typeof connectCampaignsQuotaCodesByName;
+  readonly "controltower": typeof controltowerQuotaCodesByName;
+  readonly "crowdscale-usagelimitservice": typeof crowdscaleUsagelimitserviceQuotaCodesByName;
+  readonly "databrew": typeof databrewQuotaCodesByName;
+  readonly "dataexchange": typeof dataexchangeQuotaCodesByName;
+  readonly "datapipeline": typeof datapipelineQuotaCodesByName;
+  readonly "datasync": typeof datasyncQuotaCodesByName;
+  readonly "datazone": typeof datazoneQuotaCodesByName;
+  readonly "dax": typeof daxQuotaCodesByName;
+  readonly "deadline": typeof deadlineQuotaCodesByName;
+  readonly "discovery": typeof discoveryQuotaCodesByName;
+  readonly "dlm": typeof dlmQuotaCodesByName;
+  readonly "dms": typeof dmsQuotaCodesByName;
+  readonly "docdb": typeof docdbQuotaCodesByName;
+  readonly "docdb-elastic": typeof docdbElasticQuotaCodesByName;
+  readonly "drs": typeof drsQuotaCodesByName;
+  readonly "ds": typeof dsQuotaCodesByName;
+  readonly "dsql": typeof dsqlQuotaCodesByName;
+  readonly "dynamodb": typeof dynamodbQuotaCodesByName;
+  readonly "ebs": typeof ebsQuotaCodesByName;
+  readonly "ec2": typeof ec2QuotaCodesByName;
+  readonly "ec2-ipam": typeof ec2IpamQuotaCodesByName;
+  readonly "ec2fastlaunch": typeof ec2fastlaunchQuotaCodesByName;
+  readonly "ecr": typeof ecrQuotaCodesByName;
+  readonly "ecr-public": typeof ecrPublicQuotaCodesByName;
+  readonly "ecs": typeof ecsQuotaCodesByName;
+  readonly "eks": typeof eksQuotaCodesByName;
+  readonly "elastic-inference": typeof elasticInferenceQuotaCodesByName;
+  readonly "elasticache": typeof elasticacheQuotaCodesByName;
+  readonly "elasticbeanstalk": typeof elasticbeanstalkQuotaCodesByName;
+  readonly "elasticfilesystem": typeof elasticfilesystemQuotaCodesByName;
+  readonly "elasticloadbalancing": typeof elasticloadbalancingQuotaCodesByName;
+  readonly "elasticmapreduce": typeof elasticmapreduceQuotaCodesByName;
+  readonly "elemental-inference": typeof elementalInferenceQuotaCodesByName;
+  readonly "emr-containers": typeof emrContainersQuotaCodesByName;
+  readonly "emr-serverless": typeof emrServerlessQuotaCodesByName;
+  readonly "end-user-messaging": typeof endUserMessagingQuotaCodesByName;
+  readonly "entityresolution": typeof entityresolutionQuotaCodesByName;
+  readonly "es": typeof esQuotaCodesByName;
+  readonly "events": typeof eventsQuotaCodesByName;
+  readonly "evidently": typeof evidentlyQuotaCodesByName;
+  readonly "evs": typeof evsQuotaCodesByName;
+  readonly "fargate": typeof fargateQuotaCodesByName;
+  readonly "finspace": typeof finspaceQuotaCodesByName;
+  readonly "firehose": typeof firehoseQuotaCodesByName;
+  readonly "fms": typeof fmsQuotaCodesByName;
+  readonly "forecast": typeof forecastQuotaCodesByName;
+  readonly "frauddetector": typeof frauddetectorQuotaCodesByName;
+  readonly "fsx": typeof fsxQuotaCodesByName;
+  readonly "gamelift": typeof gameliftQuotaCodesByName;
+  readonly "gameliftstreams": typeof gameliftstreamsQuotaCodesByName;
+  readonly "geo": typeof geoQuotaCodesByName;
+  readonly "globalaccelerator": typeof globalacceleratorQuotaCodesByName;
+  readonly "glue": typeof glueQuotaCodesByName;
+  readonly "grafana": typeof grafanaQuotaCodesByName;
+  readonly "groundstation": typeof groundstationQuotaCodesByName;
+  readonly "healthlake": typeof healthlakeQuotaCodesByName;
+  readonly "iam": typeof iamQuotaCodesByName;
+  readonly "imagebuilder": typeof imagebuilderQuotaCodesByName;
+  readonly "inspector": typeof inspectorQuotaCodesByName;
+  readonly "interconnect": typeof interconnectQuotaCodesByName;
+  readonly "iot": typeof iotQuotaCodesByName;
+  readonly "iotcore": typeof iotcoreQuotaCodesByName;
+  readonly "iotevents": typeof ioteventsQuotaCodesByName;
+  readonly "iotfleethub": typeof iotfleethubQuotaCodesByName;
+  readonly "iotfleetwise": typeof iotfleetwiseQuotaCodesByName;
+  readonly "iotsitewise": typeof iotsitewiseQuotaCodesByName;
+  readonly "iotthingsgraph": typeof iotthingsgraphQuotaCodesByName;
+  readonly "iottwinmaker": typeof iottwinmakerQuotaCodesByName;
+  readonly "iotwireless": typeof iotwirelessQuotaCodesByName;
+  readonly "ivs": typeof ivsQuotaCodesByName;
+  readonly "ivschat": typeof ivschatQuotaCodesByName;
+  readonly "kafka": typeof kafkaQuotaCodesByName;
+  readonly "kafkaconnect": typeof kafkaconnectQuotaCodesByName;
+  readonly "kendra": typeof kendraQuotaCodesByName;
+  readonly "kendra-ranking": typeof kendraRankingQuotaCodesByName;
+  readonly "kinesis": typeof kinesisQuotaCodesByName;
+  readonly "kinesisanalytics": typeof kinesisanalyticsQuotaCodesByName;
+  readonly "kinesisvideo": typeof kinesisvideoQuotaCodesByName;
+  readonly "kiro": typeof kiroQuotaCodesByName;
+  readonly "kms": typeof kmsQuotaCodesByName;
+  readonly "lakeformation": typeof lakeformationQuotaCodesByName;
+  readonly "lambda": typeof lambdaQuotaCodesByName;
+  readonly "launchwizard": typeof launchwizardQuotaCodesByName;
+  readonly "lex": typeof lexQuotaCodesByName;
+  readonly "license-manager": typeof licenseManagerQuotaCodesByName;
+  readonly "license-manager-user-subscriptions": typeof licenseManagerUserSubscriptionsQuotaCodesByName;
+  readonly "lightsail": typeof lightsailQuotaCodesByName;
+  readonly "logs": typeof logsQuotaCodesByName;
+  readonly "lookoutequipment": typeof lookoutequipmentQuotaCodesByName;
+  readonly "lookoutvision": typeof lookoutvisionQuotaCodesByName;
+  readonly "m2": typeof m2QuotaCodesByName;
+  readonly "machinelearning": typeof machinelearningQuotaCodesByName;
+  readonly "macie2": typeof macie2QuotaCodesByName;
+  readonly "managedblockchain": typeof managedblockchainQuotaCodesByName;
+  readonly "managedblockchain-query": typeof managedblockchainQueryQuotaCodesByName;
+  readonly "marketplaceagreement": typeof marketplaceagreementQuotaCodesByName;
+  readonly "mediaconnect": typeof mediaconnectQuotaCodesByName;
+  readonly "mediaconvert": typeof mediaconvertQuotaCodesByName;
+  readonly "medialive": typeof medialiveQuotaCodesByName;
+  readonly "mediapackage": typeof mediapackageQuotaCodesByName;
+  readonly "mediapackagev2": typeof mediapackagev2QuotaCodesByName;
+  readonly "mediastore": typeof mediastoreQuotaCodesByName;
+  readonly "mediatailor": typeof mediatailorQuotaCodesByName;
+  readonly "medical-imaging": typeof medicalImagingQuotaCodesByName;
+  readonly "memorydb": typeof memorydbQuotaCodesByName;
+  readonly "mgh": typeof mghQuotaCodesByName;
+  readonly "mgn": typeof mgnQuotaCodesByName;
+  readonly "migrationhuborchestrator": typeof migrationhuborchestratorQuotaCodesByName;
+  readonly "migrationhubstrategy": typeof migrationhubstrategyQuotaCodesByName;
+  readonly "monitoring": typeof monitoringQuotaCodesByName;
+  readonly "monitron": typeof monitronQuotaCodesByName;
+  readonly "mq": typeof mqQuotaCodesByName;
+  readonly "neptune": typeof neptuneQuotaCodesByName;
+  readonly "neptune-graph": typeof neptuneGraphQuotaCodesByName;
+  readonly "network-firewall": typeof networkFirewallQuotaCodesByName;
+  readonly "networkinsights": typeof networkinsightsQuotaCodesByName;
+  readonly "networkmanager": typeof networkmanagerQuotaCodesByName;
+  readonly "networkmonitor": typeof networkmonitorQuotaCodesByName;
+  readonly "nova-act": typeof novaActQuotaCodesByName;
+  readonly "observabilityadmin": typeof observabilityadminQuotaCodesByName;
+  readonly "omics": typeof omicsQuotaCodesByName;
+  readonly "opensearch": typeof opensearchQuotaCodesByName;
+  readonly "organizations": typeof organizationsQuotaCodesByName;
+  readonly "osm": typeof osmQuotaCodesByName;
+  readonly "outposts": typeof outpostsQuotaCodesByName;
+  readonly "partnercentral-account": typeof partnercentralAccountQuotaCodesByName;
+  readonly "partnercentral-agents": typeof partnercentralAgentsQuotaCodesByName;
+  readonly "partnercentral-benefits": typeof partnercentralBenefitsQuotaCodesByName;
+  readonly "partnercentral-channel": typeof partnercentralChannelQuotaCodesByName;
+  readonly "partnercentral-marketing": typeof partnercentralMarketingQuotaCodesByName;
+  readonly "partnercentral-prm": typeof partnercentralPrmQuotaCodesByName;
+  readonly "payment-cryptography": typeof paymentCryptographyQuotaCodesByName;
+  readonly "pca-connector-ad": typeof pcaConnectorAdQuotaCodesByName;
+  readonly "pca-connector-scep": typeof pcaConnectorScepQuotaCodesByName;
+  readonly "pcs": typeof pcsQuotaCodesByName;
+  readonly "personalize": typeof personalizeQuotaCodesByName;
+  readonly "pinpoint": typeof pinpointQuotaCodesByName;
+  readonly "polly": typeof pollyQuotaCodesByName;
+  readonly "profile": typeof profileQuotaCodesByName;
+  readonly "proton": typeof protonQuotaCodesByName;
+  readonly "qt-platform": typeof qtPlatformQuotaCodesByName;
+  readonly "quicksight": typeof quicksightQuotaCodesByName;
+  readonly "ram": typeof ramQuotaCodesByName;
+  readonly "rds": typeof rdsQuotaCodesByName;
+  readonly "redshift": typeof redshiftQuotaCodesByName;
+  readonly "redshift-serverless": typeof redshiftServerlessQuotaCodesByName;
+  readonly "refactor-spaces": typeof refactorSpacesQuotaCodesByName;
+  readonly "rekognition": typeof rekognitionQuotaCodesByName;
+  readonly "resiliencehub": typeof resiliencehubQuotaCodesByName;
+  readonly "resource-groups": typeof resourceGroupsQuotaCodesByName;
+  readonly "robomaker": typeof robomakerQuotaCodesByName;
+  readonly "rolesanywhere": typeof rolesanywhereQuotaCodesByName;
+  readonly "route53": typeof route53QuotaCodesByName;
+  readonly "route53profiles": typeof route53profilesQuotaCodesByName;
+  readonly "route53resolver": typeof route53resolverQuotaCodesByName;
+  readonly "rtbfabric": typeof rtbfabricQuotaCodesByName;
+  readonly "rum": typeof rumQuotaCodesByName;
+  readonly "s3": typeof s3QuotaCodesByName;
+  readonly "sagemaker": typeof sagemakerQuotaCodesByName;
+  readonly "scheduler": typeof schedulerQuotaCodesByName;
+  readonly "schemas": typeof schemasQuotaCodesByName;
+  readonly "sdb": typeof sdbQuotaCodesByName;
+  readonly "security-ir": typeof securityIrQuotaCodesByName;
+  readonly "securityagent": typeof securityagentQuotaCodesByName;
+  readonly "serverlessrepo": typeof serverlessrepoQuotaCodesByName;
+  readonly "servicecatalog": typeof servicecatalogQuotaCodesByName;
+  readonly "ses": typeof sesQuotaCodesByName;
+  readonly "shield": typeof shieldQuotaCodesByName;
+  readonly "signer": typeof signerQuotaCodesByName;
+  readonly "sms": typeof smsQuotaCodesByName;
+  readonly "sms-voice": typeof smsVoiceQuotaCodesByName;
+  readonly "snowball": typeof snowballQuotaCodesByName;
+  readonly "sns": typeof snsQuotaCodesByName;
+  readonly "social-messaging": typeof socialMessagingQuotaCodesByName;
+  readonly "ssm": typeof ssmQuotaCodesByName;
+  readonly "ssm-contacts": typeof ssmContactsQuotaCodesByName;
+  readonly "ssm-guiconnect": typeof ssmGuiconnectQuotaCodesByName;
+  readonly "ssm-incidents": typeof ssmIncidentsQuotaCodesByName;
+  readonly "ssm-sap": typeof ssmSapQuotaCodesByName;
+  readonly "sso": typeof ssoQuotaCodesByName;
+  readonly "states": typeof statesQuotaCodesByName;
+  readonly "swf": typeof swfQuotaCodesByName;
+  readonly "textract": typeof textractQuotaCodesByName;
+  readonly "thinclient": typeof thinclientQuotaCodesByName;
+  readonly "tnb": typeof tnbQuotaCodesByName;
+  readonly "transcribe": typeof transcribeQuotaCodesByName;
+  readonly "transfer": typeof transferQuotaCodesByName;
+  readonly "translate": typeof translateQuotaCodesByName;
+  readonly "ts": typeof tsQuotaCodesByName;
+  readonly "vendor-insights": typeof vendorInsightsQuotaCodesByName;
+  readonly "verifiedpermissions": typeof verifiedpermissionsQuotaCodesByName;
+  readonly "vmimportexport": typeof vmimportexportQuotaCodesByName;
+  readonly "voiceid": typeof voiceidQuotaCodesByName;
+  readonly "vpc": typeof vpcQuotaCodesByName;
+  readonly "vpc-lattice": typeof vpcLatticeQuotaCodesByName;
+  readonly "waf": typeof wafQuotaCodesByName;
+  readonly "waf-regional": typeof wafRegionalQuotaCodesByName;
+  readonly "wafv2": typeof wafv2QuotaCodesByName;
+  readonly "wam": typeof wamQuotaCodesByName;
+  readonly "workspaces": typeof workspacesQuotaCodesByName;
+  readonly "workspaces-instances": typeof workspacesInstancesQuotaCodesByName;
+  readonly "workspaces-web": typeof workspacesWebQuotaCodesByName;
+  readonly "xray": typeof xrayQuotaCodesByName;
+};
+
+export const serviceQuotaCodesByName: ServiceQuotaCodesByName = {
+  "access-analyzer": accessAnalyzerQuotaCodesByName,
+  "account-access": accountAccessQuotaCodesByName,
+  "acm": acmQuotaCodesByName,
+  "acm-pca": acmPcaQuotaCodesByName,
+  "agent-registry": agentRegistryQuotaCodesByName,
+  "aidevops": aidevopsQuotaCodesByName,
+  "airflow": airflowQuotaCodesByName,
+  "airflow-serverless": airflowServerlessQuotaCodesByName,
+  "amplify": amplifyQuotaCodesByName,
+  "amplifygen3": amplifygen3QuotaCodesByName,
+  "aoss": aossQuotaCodesByName,
+  "apigateway": apigatewayQuotaCodesByName,
+  "app-integrations": appIntegrationsQuotaCodesByName,
+  "appconfig": appconfigQuotaCodesByName,
+  "appflow": appflowQuotaCodesByName,
+  "application-autoscaling": applicationAutoscalingQuotaCodesByName,
+  "application-signals": applicationSignalsQuotaCodesByName,
+  "appmesh": appmeshQuotaCodesByName,
+  "apprunner": apprunnerQuotaCodesByName,
+  "appstream2": appstream2QuotaCodesByName,
+  "appsync": appsyncQuotaCodesByName,
+  "aps": apsQuotaCodesByName,
+  "arc-region-switch": arcRegionSwitchQuotaCodesByName,
+  "athena": athenaQuotaCodesByName,
+  "auditmanager": auditmanagerQuotaCodesByName,
+  "autoscaling": autoscalingQuotaCodesByName,
+  "autoscaling-plans": autoscalingPlansQuotaCodesByName,
+  "aws-budgetservice": awsBudgetserviceQuotaCodesByName,
+  "aws-mcp": awsMcpQuotaCodesByName,
+  "AWSCloudMap": awscloudmapQuotaCodesByName,
+  "b2bi": b2biQuotaCodesByName,
+  "backup": backupQuotaCodesByName,
+  "bedrock": bedrockQuotaCodesByName,
+  "bedrock-agentcore": bedrockAgentcoreQuotaCodesByName,
+  "bedrock-websearch": bedrockWebsearchQuotaCodesByName,
+  "billing": billingQuotaCodesByName,
+  "billingconductor": billingconductorQuotaCodesByName,
+  "braket": braketQuotaCodesByName,
+  "cases": casesQuotaCodesByName,
+  "cassandra": cassandraQuotaCodesByName,
+  "ce": ceQuotaCodesByName,
+  "chime": chimeQuotaCodesByName,
+  "cleanrooms": cleanroomsQuotaCodesByName,
+  "cleanrooms-ml": cleanroomsMlQuotaCodesByName,
+  "cloud9": cloud9QuotaCodesByName,
+  "cloudformation": cloudformationQuotaCodesByName,
+  "cloudfront": cloudfrontQuotaCodesByName,
+  "cloudhsm": cloudhsmQuotaCodesByName,
+  "cloudshell": cloudshellQuotaCodesByName,
+  "cloudwatch": cloudwatchQuotaCodesByName,
+  "cloudwatchpredictions": cloudwatchpredictionsQuotaCodesByName,
+  "cloudwatchprofiles": cloudwatchprofilesQuotaCodesByName,
+  "coda": codaQuotaCodesByName,
+  "codeartifact": codeartifactQuotaCodesByName,
+  "codebuild": codebuildQuotaCodesByName,
+  "codecommit": codecommitQuotaCodesByName,
+  "codedeploy": codedeployQuotaCodesByName,
+  "codeguru-profiler": codeguruProfilerQuotaCodesByName,
+  "codeguru-reviewer": codeguruReviewerQuotaCodesByName,
+  "codepipeline": codepipelineQuotaCodesByName,
+  "cognito-identity": cognitoIdentityQuotaCodesByName,
+  "cognito-idp": cognitoIdpQuotaCodesByName,
+  "cognito-sync": cognitoSyncQuotaCodesByName,
+  "comprehend": comprehendQuotaCodesByName,
+  "comprehendmedical": comprehendmedicalQuotaCodesByName,
+  "connect": connectQuotaCodesByName,
+  "connect-campaigns": connectCampaignsQuotaCodesByName,
+  "controltower": controltowerQuotaCodesByName,
+  "crowdscale-usagelimitservice": crowdscaleUsagelimitserviceQuotaCodesByName,
+  "databrew": databrewQuotaCodesByName,
+  "dataexchange": dataexchangeQuotaCodesByName,
+  "datapipeline": datapipelineQuotaCodesByName,
+  "datasync": datasyncQuotaCodesByName,
+  "datazone": datazoneQuotaCodesByName,
+  "dax": daxQuotaCodesByName,
+  "deadline": deadlineQuotaCodesByName,
+  "discovery": discoveryQuotaCodesByName,
+  "dlm": dlmQuotaCodesByName,
+  "dms": dmsQuotaCodesByName,
+  "docdb": docdbQuotaCodesByName,
+  "docdb-elastic": docdbElasticQuotaCodesByName,
+  "drs": drsQuotaCodesByName,
+  "ds": dsQuotaCodesByName,
+  "dsql": dsqlQuotaCodesByName,
+  "dynamodb": dynamodbQuotaCodesByName,
+  "ebs": ebsQuotaCodesByName,
+  "ec2": ec2QuotaCodesByName,
+  "ec2-ipam": ec2IpamQuotaCodesByName,
+  "ec2fastlaunch": ec2fastlaunchQuotaCodesByName,
+  "ecr": ecrQuotaCodesByName,
+  "ecr-public": ecrPublicQuotaCodesByName,
+  "ecs": ecsQuotaCodesByName,
+  "eks": eksQuotaCodesByName,
+  "elastic-inference": elasticInferenceQuotaCodesByName,
+  "elasticache": elasticacheQuotaCodesByName,
+  "elasticbeanstalk": elasticbeanstalkQuotaCodesByName,
+  "elasticfilesystem": elasticfilesystemQuotaCodesByName,
+  "elasticloadbalancing": elasticloadbalancingQuotaCodesByName,
+  "elasticmapreduce": elasticmapreduceQuotaCodesByName,
+  "elemental-inference": elementalInferenceQuotaCodesByName,
+  "emr-containers": emrContainersQuotaCodesByName,
+  "emr-serverless": emrServerlessQuotaCodesByName,
+  "end-user-messaging": endUserMessagingQuotaCodesByName,
+  "entityresolution": entityresolutionQuotaCodesByName,
+  "es": esQuotaCodesByName,
+  "events": eventsQuotaCodesByName,
+  "evidently": evidentlyQuotaCodesByName,
+  "evs": evsQuotaCodesByName,
+  "fargate": fargateQuotaCodesByName,
+  "finspace": finspaceQuotaCodesByName,
+  "firehose": firehoseQuotaCodesByName,
+  "fms": fmsQuotaCodesByName,
+  "forecast": forecastQuotaCodesByName,
+  "frauddetector": frauddetectorQuotaCodesByName,
+  "fsx": fsxQuotaCodesByName,
+  "gamelift": gameliftQuotaCodesByName,
+  "gameliftstreams": gameliftstreamsQuotaCodesByName,
+  "geo": geoQuotaCodesByName,
+  "globalaccelerator": globalacceleratorQuotaCodesByName,
+  "glue": glueQuotaCodesByName,
+  "grafana": grafanaQuotaCodesByName,
+  "groundstation": groundstationQuotaCodesByName,
+  "healthlake": healthlakeQuotaCodesByName,
+  "iam": iamQuotaCodesByName,
+  "imagebuilder": imagebuilderQuotaCodesByName,
+  "inspector": inspectorQuotaCodesByName,
+  "interconnect": interconnectQuotaCodesByName,
+  "iot": iotQuotaCodesByName,
+  "iotcore": iotcoreQuotaCodesByName,
+  "iotevents": ioteventsQuotaCodesByName,
+  "iotfleethub": iotfleethubQuotaCodesByName,
+  "iotfleetwise": iotfleetwiseQuotaCodesByName,
+  "iotsitewise": iotsitewiseQuotaCodesByName,
+  "iotthingsgraph": iotthingsgraphQuotaCodesByName,
+  "iottwinmaker": iottwinmakerQuotaCodesByName,
+  "iotwireless": iotwirelessQuotaCodesByName,
+  "ivs": ivsQuotaCodesByName,
+  "ivschat": ivschatQuotaCodesByName,
+  "kafka": kafkaQuotaCodesByName,
+  "kafkaconnect": kafkaconnectQuotaCodesByName,
+  "kendra": kendraQuotaCodesByName,
+  "kendra-ranking": kendraRankingQuotaCodesByName,
+  "kinesis": kinesisQuotaCodesByName,
+  "kinesisanalytics": kinesisanalyticsQuotaCodesByName,
+  "kinesisvideo": kinesisvideoQuotaCodesByName,
+  "kiro": kiroQuotaCodesByName,
+  "kms": kmsQuotaCodesByName,
+  "lakeformation": lakeformationQuotaCodesByName,
+  "lambda": lambdaQuotaCodesByName,
+  "launchwizard": launchwizardQuotaCodesByName,
+  "lex": lexQuotaCodesByName,
+  "license-manager": licenseManagerQuotaCodesByName,
+  "license-manager-user-subscriptions": licenseManagerUserSubscriptionsQuotaCodesByName,
+  "lightsail": lightsailQuotaCodesByName,
+  "logs": logsQuotaCodesByName,
+  "lookoutequipment": lookoutequipmentQuotaCodesByName,
+  "lookoutvision": lookoutvisionQuotaCodesByName,
+  "m2": m2QuotaCodesByName,
+  "machinelearning": machinelearningQuotaCodesByName,
+  "macie2": macie2QuotaCodesByName,
+  "managedblockchain": managedblockchainQuotaCodesByName,
+  "managedblockchain-query": managedblockchainQueryQuotaCodesByName,
+  "marketplaceagreement": marketplaceagreementQuotaCodesByName,
+  "mediaconnect": mediaconnectQuotaCodesByName,
+  "mediaconvert": mediaconvertQuotaCodesByName,
+  "medialive": medialiveQuotaCodesByName,
+  "mediapackage": mediapackageQuotaCodesByName,
+  "mediapackagev2": mediapackagev2QuotaCodesByName,
+  "mediastore": mediastoreQuotaCodesByName,
+  "mediatailor": mediatailorQuotaCodesByName,
+  "medical-imaging": medicalImagingQuotaCodesByName,
+  "memorydb": memorydbQuotaCodesByName,
+  "mgh": mghQuotaCodesByName,
+  "mgn": mgnQuotaCodesByName,
+  "migrationhuborchestrator": migrationhuborchestratorQuotaCodesByName,
+  "migrationhubstrategy": migrationhubstrategyQuotaCodesByName,
+  "monitoring": monitoringQuotaCodesByName,
+  "monitron": monitronQuotaCodesByName,
+  "mq": mqQuotaCodesByName,
+  "neptune": neptuneQuotaCodesByName,
+  "neptune-graph": neptuneGraphQuotaCodesByName,
+  "network-firewall": networkFirewallQuotaCodesByName,
+  "networkinsights": networkinsightsQuotaCodesByName,
+  "networkmanager": networkmanagerQuotaCodesByName,
+  "networkmonitor": networkmonitorQuotaCodesByName,
+  "nova-act": novaActQuotaCodesByName,
+  "observabilityadmin": observabilityadminQuotaCodesByName,
+  "omics": omicsQuotaCodesByName,
+  "opensearch": opensearchQuotaCodesByName,
+  "organizations": organizationsQuotaCodesByName,
+  "osm": osmQuotaCodesByName,
+  "outposts": outpostsQuotaCodesByName,
+  "partnercentral-account": partnercentralAccountQuotaCodesByName,
+  "partnercentral-agents": partnercentralAgentsQuotaCodesByName,
+  "partnercentral-benefits": partnercentralBenefitsQuotaCodesByName,
+  "partnercentral-channel": partnercentralChannelQuotaCodesByName,
+  "partnercentral-marketing": partnercentralMarketingQuotaCodesByName,
+  "partnercentral-prm": partnercentralPrmQuotaCodesByName,
+  "payment-cryptography": paymentCryptographyQuotaCodesByName,
+  "pca-connector-ad": pcaConnectorAdQuotaCodesByName,
+  "pca-connector-scep": pcaConnectorScepQuotaCodesByName,
+  "pcs": pcsQuotaCodesByName,
+  "personalize": personalizeQuotaCodesByName,
+  "pinpoint": pinpointQuotaCodesByName,
+  "polly": pollyQuotaCodesByName,
+  "profile": profileQuotaCodesByName,
+  "proton": protonQuotaCodesByName,
+  "qt-platform": qtPlatformQuotaCodesByName,
+  "quicksight": quicksightQuotaCodesByName,
+  "ram": ramQuotaCodesByName,
+  "rds": rdsQuotaCodesByName,
+  "redshift": redshiftQuotaCodesByName,
+  "redshift-serverless": redshiftServerlessQuotaCodesByName,
+  "refactor-spaces": refactorSpacesQuotaCodesByName,
+  "rekognition": rekognitionQuotaCodesByName,
+  "resiliencehub": resiliencehubQuotaCodesByName,
+  "resource-groups": resourceGroupsQuotaCodesByName,
+  "robomaker": robomakerQuotaCodesByName,
+  "rolesanywhere": rolesanywhereQuotaCodesByName,
+  "route53": route53QuotaCodesByName,
+  "route53profiles": route53profilesQuotaCodesByName,
+  "route53resolver": route53resolverQuotaCodesByName,
+  "rtbfabric": rtbfabricQuotaCodesByName,
+  "rum": rumQuotaCodesByName,
+  "s3": s3QuotaCodesByName,
+  "sagemaker": sagemakerQuotaCodesByName,
+  "scheduler": schedulerQuotaCodesByName,
+  "schemas": schemasQuotaCodesByName,
+  "sdb": sdbQuotaCodesByName,
+  "security-ir": securityIrQuotaCodesByName,
+  "securityagent": securityagentQuotaCodesByName,
+  "serverlessrepo": serverlessrepoQuotaCodesByName,
+  "servicecatalog": servicecatalogQuotaCodesByName,
+  "ses": sesQuotaCodesByName,
+  "shield": shieldQuotaCodesByName,
+  "signer": signerQuotaCodesByName,
+  "sms": smsQuotaCodesByName,
+  "sms-voice": smsVoiceQuotaCodesByName,
+  "snowball": snowballQuotaCodesByName,
+  "sns": snsQuotaCodesByName,
+  "social-messaging": socialMessagingQuotaCodesByName,
+  "ssm": ssmQuotaCodesByName,
+  "ssm-contacts": ssmContactsQuotaCodesByName,
+  "ssm-guiconnect": ssmGuiconnectQuotaCodesByName,
+  "ssm-incidents": ssmIncidentsQuotaCodesByName,
+  "ssm-sap": ssmSapQuotaCodesByName,
+  "sso": ssoQuotaCodesByName,
+  "states": statesQuotaCodesByName,
+  "swf": swfQuotaCodesByName,
+  "textract": textractQuotaCodesByName,
+  "thinclient": thinclientQuotaCodesByName,
+  "tnb": tnbQuotaCodesByName,
+  "transcribe": transcribeQuotaCodesByName,
+  "transfer": transferQuotaCodesByName,
+  "translate": translateQuotaCodesByName,
+  "ts": tsQuotaCodesByName,
+  "vendor-insights": vendorInsightsQuotaCodesByName,
+  "verifiedpermissions": verifiedpermissionsQuotaCodesByName,
+  "vmimportexport": vmimportexportQuotaCodesByName,
+  "voiceid": voiceidQuotaCodesByName,
+  "vpc": vpcQuotaCodesByName,
+  "vpc-lattice": vpcLatticeQuotaCodesByName,
+  "waf": wafQuotaCodesByName,
+  "waf-regional": wafRegionalQuotaCodesByName,
+  "wafv2": wafv2QuotaCodesByName,
+  "wam": wamQuotaCodesByName,
+  "workspaces": workspacesQuotaCodesByName,
+  "workspaces-instances": workspacesInstancesQuotaCodesByName,
+  "workspaces-web": workspacesWebQuotaCodesByName,
+  "xray": xrayQuotaCodesByName,
+};
+
+export type ServiceQuotaName<S extends ServiceQuotaService> = keyof ServiceQuotaCodesByName[S];
 
 export const serviceQuotaCatalogRegions = ["eu-central-1","us-east-1"] as const;
 export const serviceQuotaCatalogSha256 = "628e63c03598c5844c916b4acc67e1aab732e68634ccc930196368927b3abab8";

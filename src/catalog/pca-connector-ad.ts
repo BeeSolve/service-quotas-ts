@@ -242,3 +242,38 @@ export const pcaConnectorAdQuotas = {
 } as const;
 
 export type PcaConnectorAdQuotaCode = keyof typeof pcaConnectorAdQuotas;
+
+export const pcaConnectorAdQuotaCodesByName = {
+  "Number of connectors": "L-351D0DCC",
+  "Number of group access control entries per template": "L-B2C010E5",
+  "Number of templates per connector": "L-FB47817C",
+  "Rate of CreateConnector requests": "L-7966F778",
+  "Rate of CreateDirectoryRegistration requests": "L-17569A85",
+  "Rate of CreateServicePrincipalName requests": "L-6930FFF8",
+  "Rate of CreateTemplate requests": "L-70E167AD",
+  "Rate of CreateTemplateGroupAccessControlEntry requests": "L-21A25C3F",
+  "Rate of DeleteConnector requests": "L-01AB3861",
+  "Rate of DeleteDirectoryRegistration requests": "L-568BB718",
+  "Rate of DeleteServicePrincipalName requests": "L-8228CBB5",
+  "Rate of DeleteTemplate requests": "L-1F0B4E70",
+  "Rate of DeleteTemplateGroupAccessControlEntry requests": "L-853BCABE",
+  "Rate of GetConnector requests": "L-F6A7C5A2",
+  "Rate of GetDirectoryRegistration requests": "L-5CC72EAF",
+  "Rate of GetPolicies requests": "L-0916B3E3",
+  "Rate of GetServicePrincipalName requests": "L-F16E91B4",
+  "Rate of GetTemplate requests": "L-046630BB",
+  "Rate of GetTemplateGroupAccessControlEntry requests": "L-A40E38B0",
+  "Rate of ListConnectors requests": "L-49BEA97B",
+  "Rate of ListDirectoryRegistrations requests": "L-71CF09F7",
+  "Rate of ListServicePrincipalNames requests": "L-8B0AFBB5",
+  "Rate of ListTagsForResource requests": "L-EE597D84",
+  "Rate of ListTemplateGroupAccessControlEntries requests": "L-5512056E",
+  "Rate of ListTemplates requests": "L-7362C0AD",
+  "Rate of RequestSecurityToken requests": "L-27D56743",
+  "Rate of TagResource requests": "L-957664CC",
+  "Rate of UntagResource requests": "L-64E52FB9",
+  "Rate of UpdateTemplate requests": "L-431F19A0",
+  "Rate of UpdateTemplateGroupAccessControlEntry requests": "L-657D5FD0",
+} as const;
+
+export type PcaConnectorAdQuotaName = keyof typeof pcaConnectorAdQuotaCodesByName;

@@ -90,3 +90,19 @@ export const awsMcpQuotas = {
 } as const;
 
 export type AwsMcpQuotaCode = keyof typeof awsMcpQuotas;
+
+export const awsMcpQuotaCodesByName = {
+  "Concurrent sessions per account": "L-E5DA7401",
+  "Concurrent sessions per user": "L-74043736",
+  "Rate of call_aws tool requests": "L-24E93970",
+  "Rate of get_presigned_url tool requests": "L-2765EEEC",
+  "Rate of get_regional_availability tool requests": "L-D98B3494",
+  "Rate of get_tasks tool requests": "L-63C418A4",
+  "Rate of list_regions tool requests": "L-6A20922D",
+  "Rate of read_documentation tool requests": "L-C8B14E7E",
+  "Rate of retrieve_skill tool requests": "L-7A518ECF",
+  "Rate of run_script tool requests": "L-75B52672",
+  "Rate of search_documentation tool requests": "L-A2044E93",
+} as const;
+
+export type AwsMcpQuotaName = keyof typeof awsMcpQuotaCodesByName;

@@ -146,3 +146,26 @@ export const partnercentralChannelQuotas = {
 } as const;
 
 export type PartnercentralChannelQuotaCode = keyof typeof partnercentralChannelQuotas;
+
+export const partnercentralChannelQuotaCodesByName = {
+  "Program management account handshakes per account in AWS catalog": "L-391D727E",
+  "Program management account handshakes per account in Sandbox catalog": "L-92BE6914",
+  "Program management accounts in AWS catalog": "L-1C74A190",
+  "Program management accounts in Sandbox catalog": "L-798C6B06",
+  "Rate of managed services attestation contracts per account in AWS catalog": "L-1EDAABAD",
+  "Rate of managed services attestation contracts per account in Sandbox catalog": "L-24EAEBA6",
+  "Rate of program management account handshakes per account in AWS catalog": "L-45EA2B46",
+  "Rate of program management account handshakes per account in Sandbox catalog": "L-328E4436",
+  "Rate of revoke service period handshakes per account in AWS catalog": "L-5B2E8F1E",
+  "Rate of revoke service period handshakes per account in Sandbox catalog": "L-8D6BA672",
+  "Rate of start service period handshakes per account in AWS catalog": "L-8ACBDCB6",
+  "Rate of start service period handshakes per account in Sandbox catalog": "L-2FB0929E",
+  "Relationships per program management account in AWS catalog": "L-71459151",
+  "Relationships per program management account in Sandbox catalog": "L-AF56FC44",
+  "Revoke service period handshakes per account in AWS catalog": "L-B9073453",
+  "Revoke service period handshakes per account in Sandbox catalog": "L-F6E91BBA",
+  "Start service period handshakes per account in AWS catalog": "L-AB11E032",
+  "Start service period handshakes per account in Sandbox catalog": "L-0D5021D0",
+} as const;
+
+export type PartnercentralChannelQuotaName = keyof typeof partnercentralChannelQuotaCodesByName;

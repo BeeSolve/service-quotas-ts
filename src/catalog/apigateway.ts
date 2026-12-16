@@ -170,3 +170,29 @@ export const apigatewayQuotas = {
 } as const;
 
 export type ApigatewayQuotaCode = keyof typeof apigatewayQuotas;
+
+export const apigatewayQuotaCodesByName = {
+  "API Stage throttles in a usage plan": "L-A9DBC573",
+  "Client certificates": "L-824C9E42",
+  "Custom Domain Names": "L-A93447B8",
+  "Domain name access associations": "L-4D98A8A5",
+  "Maximum integration timeout in milliseconds": "L-E5AE38E3",
+  "Maximum resource policy size in bytes": "L-8B81B02C",
+  "Portals per account": "L-F8BD84D3",
+  "Private custom domain names": "L-24E7E662",
+  "ProductPages per PortalProduct": "L-154598D1",
+  "ProductRestEndpointPages per PortalProduct": "L-05295E0B",
+  "Resources/Routes per REST/WebSocket API": "L-01C8A9E0",
+  "Routes per HTTP API": "L-65B5C802",
+  "RoutingRules Per Domain Name": "L-68B79FF0",
+  "Stages per API": "L-379E48B0",
+  "Subnets per VPC link(V2)": "L-668C9B28",
+  "Throttle rate": "L-8A5B8E43",
+  "Usage plans": "L-E8693075",
+  "Usage plans per API key": "L-985EB478",
+  "VPC links": "L-A4C7274F",
+  "VPC links(V2)": "L-608BDCD4",
+  "WebSocket new connections rate": "L-9ED1E49A",
+} as const;
+
+export type ApigatewayQuotaName = keyof typeof apigatewayQuotaCodesByName;

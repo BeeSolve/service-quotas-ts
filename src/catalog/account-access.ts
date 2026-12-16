@@ -10,3 +10,9 @@ export const accountAccessQuotas = {
 } as const;
 
 export type AccountAccessQuotaCode = keyof typeof accountAccessQuotas;
+
+export const accountAccessQuotaCodesByName = {
+  "Group entitlements per role": "L-42A1D874",
+} as const;
+
+export type AccountAccessQuotaName = keyof typeof accountAccessQuotaCodesByName;

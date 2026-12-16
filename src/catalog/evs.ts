@@ -18,3 +18,10 @@ export const evsQuotas = {
 } as const;
 
 export type EvsQuotaCode = keyof typeof evsQuotas;
+
+export const evsQuotaCodesByName = {
+  "Environment count per AWS account": "L-27E780D9",
+  "Host count per EVS environment": "L-96A49955",
+} as const;
+
+export type EvsQuotaName = keyof typeof evsQuotaCodesByName;

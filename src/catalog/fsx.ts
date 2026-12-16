@@ -242,3 +242,38 @@ export const fsxQuotas = {
 } as const;
 
 export type FsxQuotaCode = keyof typeof fsxQuotas;
+
+export const fsxQuotaCodesByName = {
+  "Lustre backups": "L-CD5E0524",
+  "Lustre Cache_1 caches": "L-60836D3E",
+  "Lustre Cache_1 storage capacity": "L-15D9FE87",
+  "Lustre Persistent HDD storage capacity (per file system)": "L-736F3D6F",
+  "Lustre Persistent Intelligent-Tiering SSD read cache storage capacity": "L-B7391FCE",
+  "Lustre Persistent Intelligent-Tiering throughput capacity": "L-0CD18A5D",
+  "Lustre Persistent_1 file systems": "L-9AFA1F09",
+  "Lustre Persistent_1 storage capacity": "L-C8640C82",
+  "Lustre Persistent_2 file systems": "L-FD6F2F22",
+  "Lustre Persistent_2 storage capacity": "L-8F1B9C74",
+  "Lustre Scratch file systems": "L-C48231E5",
+  "Lustre Scratch storage capacity": "L-AD2FC696",
+  "ONTAP backups": "L-C431DBA3",
+  "ONTAP file systems": "L-C28C1403",
+  "ONTAP SSD IOPS": "L-57578687",
+  "ONTAP SSD storage capacity": "L-E2C89679",
+  "ONTAP throughput capacity": "L-C5F860DD",
+  "OpenZFS backups": "L-DD0F7417",
+  "OpenZFS disk IOPS": "L-E24B4DE4",
+  "OpenZFS file systems": "L-59D0763F",
+  "OpenZFS provisioned SSD read cache storage capacity": "L-4E6C2FB3",
+  "OpenZFS SSD storage capacity": "L-88479C21",
+  "OpenZFS SSD storage capacity (per file system)": "L-7D5FDD38",
+  "OpenZFS throughput capacity": "L-4EDE4065",
+  "Windows backups": "L-E94C1C19",
+  "Windows file systems": "L-5B89F9CE",
+  "Windows HDD storage capacity": "L-84EAF187",
+  "Windows SSD storage capacity": "L-E43BDB2E",
+  "Windows throughput capacity": "L-FD89CA8A",
+  "Windows total SSD IOPS": "L-901C77F5",
+} as const;
+
+export type FsxQuotaName = keyof typeof fsxQuotaCodesByName;

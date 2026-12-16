@@ -218,3 +218,35 @@ export const wafv2Quotas = {
 } as const;
 
 export type Wafv2QuotaCode = keyof typeof wafv2Quotas;
+
+export const wafv2QuotaCodesByName = {
+  "Maximum IP sets per account in WAF for CloudFront": "L-F65D5473",
+  "Maximum IP sets per account in WAF for regional": "L-D6DA96AE",
+  "Maximum number of ALB associations per web ACL in WAF for regional": "L-C5E4D334",
+  "Maximum number of Amazon API Gateway REST API associations per web ACL in WAF for regional": "L-B32E8672",
+  "Maximum number of Amazon Bedrock AgentCore Gateway associations per web ACL in WAF for regional": "L-2B217866",
+  "Maximum number of Amazon Cognito user pool associations per web ACL in WAF for regional": "L-9FD4FE94",
+  "Maximum number of AWS Amplify associations per web ACL in WAF for CloudFront": "L-7ADC517D",
+  "Maximum number of AWS App Runner service associations per web ACL in WAF for regional": "L-3D6A3ADF",
+  "Maximum number of AWS AppSync GraphQL API associations per web ACL in WAF for regional": "L-5B2F9B11",
+  "Maximum number of AWS Verified Access instance associations per web ACL in WAF for regional": "L-08788A4E",
+  "Maximum number of custom request headers per web ACL or rule group for CloudFront": "L-3A878263",
+  "Maximum number of custom request headers per web ACL or rule group for regional": "L-2D9CB303",
+  "Maximum number of custom response bodies per web ACL or rule group for CloudFront": "L-F7AF7D03",
+  "Maximum number of custom response bodies per web ACL or rule group for regional": "L-71C2E81B",
+  "Maximum number of custom response headers per web ACL or rule group for CloudFront": "L-C4A384E0",
+  "Maximum number of custom response headers per web ACL or rule group for regional": "L-E4E414A8",
+  "Maximum number of ELB Proxy associations per web ACL in WAF for regional": "L-0E0676C4",
+  "Maximum number of requests per second per web ACL for CloudFront": "L-FE21FEF6",
+  "Maximum number of requests per second per web ACL for regional": "L-A85235F6",
+  "Maximum regex pattern sets per account in WAF for CloudFront": "L-8973BE90",
+  "Maximum regex pattern sets per account in WAF for regional": "L-BF0029B0",
+  "Maximum rule groups per account in WAF for CloudFront": "L-9E2A3B2D",
+  "Maximum rule groups per account in WAF for regional": "L-C5BCD850",
+  "Maximum web ACLs per account in WAF for CloudFront": "L-24189897",
+  "Maximum web ACLs per account in WAF for regional": "L-2EC3DE7B",
+  "Number of token domains per web ACL for CloudFront": "L-85B5BC49",
+  "Number of token domains per web ACL for regional": "L-11D00F38",
+} as const;
+
+export type Wafv2QuotaName = keyof typeof wafv2QuotaCodesByName;

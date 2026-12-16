@@ -162,3 +162,28 @@ export const osmQuotas = {
 } as const;
 
 export type OsmQuotaCode = keyof typeof osmQuotas;
+
+export const osmQuotaCodesByName = {
+  "Rate of BatchGetEvents requests": "L-A492174B",
+  "Rate of CreateEvent requests": "L-0E254D16",
+  "Rate of CreateMemory requests": "L-48FF655F",
+  "Rate of CreateSpace requests": "L-EED20E3E",
+  "Rate of DeleteEvent requests": "L-4A56A27D",
+  "Rate of DeleteMemory requests": "L-EE727A84",
+  "Rate of DeleteSpace requests": "L-CF653476",
+  "Rate of GetEvent requests": "L-7DEFFDDB",
+  "Rate of GetMemory requests": "L-600347BA",
+  "Rate of GetSpace requests": "L-5148B377",
+  "Rate of ListEvents requests": "L-5D738FD4",
+  "Rate of ListMemories requests": "L-5F3F994F",
+  "Rate of ListSpaces requests": "L-FF074831",
+  "Rate of SearchEvents requests": "L-5F3A7B2F",
+  "Rate of SearchMemories requests": "L-82EAF016",
+  "Rate of UpdateMemory requests": "L-D26A0CD4",
+  "Rate of UpdateSpace requests": "L-20993C59",
+  "Spaces": "L-01DFE486",
+  "Tokens per minute for memory extraction": "L-78E9A856",
+  "Unique metadata keys per space": "L-7B9E79AF",
+} as const;
+
+export type OsmQuotaName = keyof typeof osmQuotaCodesByName;

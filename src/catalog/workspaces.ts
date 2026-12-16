@@ -258,3 +258,40 @@ export const workspacesQuotas = {
 } as const;
 
 export type WorkspacesQuotaCode = keyof typeof workspacesQuotas;
+
+export const workspacesQuotaCodesByName = {
+  "General Purpose Performance streaming instances for WorkSpaces Pools": "L-2F7BEDD3",
+  "General Purpose Power streaming instances for WorkSpaces Pools": "L-07C6D3A5",
+  "General Purpose PowerPro streaming instances for WorkSpaces Pools": "L-F7854FE2",
+  "General Purpose Standard streaming instances for WorkSpaces Pools": "L-011B3C20",
+  "General Purpose Value streaming instances for WorkSpaces Pools": "L-8C70C791",
+  "GeneralPurpose 4xlarge streaming instances for WorkSpaces": "L-465DA8AF",
+  "GeneralPurpose 8xlarge streaming instances for WorkSpaces": "L-C266A5F4",
+  "Graphics.g4dn 4xlarge streaming instances for WorkSpaces Pools": "L-0B7D5CA2",
+  "Graphics.g4dn WorkSpaces": "L-BCACAEBC",
+  "Graphics.g4dn xlarge streaming instances for WorkSpaces Pools": "L-D34D6523",
+  "Graphics.g6.16xlarge WorkSpaces": "L-BD784BE1",
+  "Graphics.g6.2xlarge WorkSpaces": "L-925915DC",
+  "Graphics.g6.4xlarge WorkSpaces": "L-40A36AF9",
+  "Graphics.g6.8xlarge WorkSpaces": "L-158CE743",
+  "Graphics.g6.xlarge WorkSpaces": "L-3AC69A9E",
+  "Graphics.g6f.2xlarge WorkSpaces": "L-6E205E73",
+  "Graphics.g6f.4xlarge WorkSpaces": "L-34D55C89",
+  "Graphics.g6f.large WorkSpaces": "L-18F1706C",
+  "Graphics.g6f.xlarge WorkSpaces": "L-70A02F17",
+  "Graphics.g7.12xlarge WorkSpaces": "L-E2CD2905",
+  "Graphics.g7.2xlarge WorkSpaces": "L-63F14199",
+  "Graphics.g7.4xlarge WorkSpaces": "L-F64A92CF",
+  "Graphics.g7.8xlarge WorkSpaces": "L-9C1F7EB2",
+  "Graphics.gr6.4xlarge WorkSpaces": "L-EF6817EC",
+  "Graphics.gr6.8xlarge WorkSpaces": "L-337DA39D",
+  "Graphics.gr6f.4xlarge WorkSpaces": "L-C76331EA",
+  "GraphicsPro WorkSpaces": "L-254B485B",
+  "GraphicsPro.g4dn WorkSpaces": "L-BE9A8466",
+  "Images": "L-18CE281C",
+  "Standby WorkSpaces": "L-9A67B5CB",
+  "WorkSpaces": "L-34278094",
+  "WorkSpaces Pools": "L-D6CFBE96",
+} as const;
+
+export type WorkspacesQuotaName = keyof typeof workspacesQuotaCodesByName;

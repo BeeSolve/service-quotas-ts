@@ -50,3 +50,14 @@ export const docdbQuotas = {
 } as const;
 
 export type DocdbQuotaCode = keyof typeof docdbQuotas;
+
+export const docdbQuotaCodesByName = {
+  "Clusters": "L-13F31459",
+  "Event subscriptions": "L-F7FABF71",
+  "Instances": "L-739A3A85",
+  "Manual cluster snapshots": "L-B2551F83",
+  "Read replicas per cluster": "L-5BA57179",
+  "Subnet groups": "L-02DEA053",
+} as const;
+
+export type DocdbQuotaName = keyof typeof docdbQuotaCodesByName;

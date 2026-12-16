@@ -66,3 +66,16 @@ export const codedeployQuotas = {
 } as const;
 
 export type CodedeployQuotaCode = keyof typeof codedeployQuotas;
+
+export const codedeployQuotaCodesByName = {
+  "Applications associated per account per region": "L-3F19B6A5",
+  "Associated alarms per deployment group": "L-9F835576",
+  "Auto Scaling groups in a deployment group": "L-6DACB4EE",
+  "Concurrent deployments per account": "L-AB125F0B",
+  "Deployment groups associated with a single application": "L-D9088B77",
+  "Event notification triggers in a deployment group": "L-877B748B",
+  "Instances count per deployment": "L-6BCCFC85",
+  "Number of instances used by concurrent deployments that are in progress per account": "L-464411D9",
+} as const;
+
+export type CodedeployQuotaName = keyof typeof codedeployQuotaCodesByName;

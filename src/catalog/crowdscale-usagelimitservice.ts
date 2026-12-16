@@ -10,3 +10,9 @@ export const crowdscaleUsagelimitserviceQuotas = {
 } as const;
 
 export type CrowdscaleUsagelimitserviceQuotaCode = keyof typeof crowdscaleUsagelimitserviceQuotas;
+
+export const crowdscaleUsagelimitserviceQuotaCodesByName = {
+  "Monthly Usage": "L-EC45676A",
+} as const;
+
+export type CrowdscaleUsagelimitserviceQuotaName = keyof typeof crowdscaleUsagelimitserviceQuotaCodesByName;

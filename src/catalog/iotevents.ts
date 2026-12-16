@@ -170,3 +170,29 @@ export const ioteventsQuotas = {
 } as const;
 
 export type IoteventsQuotaCode = keyof typeof ioteventsQuotas;
+
+export const ioteventsQuotaCodesByName = {
+  "Detector model versions": "L-1B3BA3EE",
+  "Detector models": "L-279A67DA",
+  "Detectors per detector model": "L-3ED590C1",
+  "Inputs": "L-C031B6B8",
+  "Maximum actions per alarm model": "L-EB687A61",
+  "Maximum actions per event": "L-4E41133E",
+  "Maximum alarm model versions per alarm model": "L-2FA8EFB5",
+  "Maximum alarm models per account": "L-134442DD",
+  "Maximum alarms per alarm model": "L-52F0DBB4",
+  "Maximum events per state": "L-C0F716CA",
+  "Maximum number of alarm models per property in an AWS IoT SiteWise asset model": "L-EBDD79FD",
+  "Maximum number of recipients per notification action in an alarm model": "L-DE2C2CBE",
+  "Maximum total messages evaluated per second": "L-41C77D73",
+  "Maximum transition events per state": "L-FCDB3431",
+  "Message size": "L-1EE1AE32",
+  "Minimum timer duration": "L-D86BAB00",
+  "Number of detector model analyses in RUNNING status": "L-18935129",
+  "State variables per detector model definition": "L-46EA5101",
+  "States per detector model": "L-0B548925",
+  "Timers scheduled per detector": "L-89B1F2C1",
+  "Trigger expressions": "L-BE1D061A",
+} as const;
+
+export type IoteventsQuotaName = keyof typeof ioteventsQuotaCodesByName;

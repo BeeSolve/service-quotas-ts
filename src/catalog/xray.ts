@@ -10,3 +10,9 @@ export const xrayQuotas = {
 } as const;
 
 export type XrayQuotaCode = keyof typeof xrayQuotas;
+
+export const xrayQuotaCodesByName = {
+  "Custom sampling rules per region": "L-8C0C998A",
+} as const;
+
+export type XrayQuotaName = keyof typeof xrayQuotaCodesByName;

@@ -18,3 +18,10 @@ export const connectCampaignsQuotas = {
 } as const;
 
 export type ConnectCampaignsQuotaCode = keyof typeof connectCampaignsQuotas;
+
+export const connectCampaignsQuotaCodesByName = {
+  "Active campaigns per instance": "L-7F7B4C39",
+  "Total campaigns per instance": "L-31C1321D",
+} as const;
+
+export type ConnectCampaignsQuotaName = keyof typeof connectCampaignsQuotaCodesByName;

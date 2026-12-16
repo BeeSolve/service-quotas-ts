@@ -34,3 +34,12 @@ export const firehoseQuotas = {
 } as const;
 
 export type FirehoseQuotaCode = keyof typeof firehoseQuotas;
+
+export const firehoseQuotaCodesByName = {
+  "Delivery streams": "L-14BB0BE7",
+  "Rate of data": "L-937C879B",
+  "Rate of Put requests": "L-7681C790",
+  "Rate of records": "L-17D4EADE",
+} as const;
+
+export type FirehoseQuotaName = keyof typeof firehoseQuotaCodesByName;

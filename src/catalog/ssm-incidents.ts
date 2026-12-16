@@ -250,3 +250,39 @@ export const ssmIncidentsQuotas = {
 } as const;
 
 export type SsmIncidentsQuotaCode = keyof typeof ssmIncidentsQuotas;
+
+export const ssmIncidentsQuotaCodesByName = {
+  "BatchGetIncidentFindings requests per second": "L-7A88AF26",
+  "CreateReplicationSet requests per second": "L-A23D539A",
+  "CreateResponsePlan requests per second": "L-8635B488",
+  "CreateTimelineEvent requests per second": "L-BD3B3682",
+  "DeleteIncidentRecord requests per second": "L-AB732CD0",
+  "DeleteReplicationSet requests per second": "L-F7EACE1C",
+  "DeleteResourcePolicy requests per second": "L-E7843AED",
+  "DeleteResponsePlan requests per second": "L-B9CCDEDA",
+  "DeleteTimelineEvent requests per second": "L-81058D72",
+  "GetIncidentRecord requests per second": "L-79F7FE3F",
+  "GetReplicationSet requests per second": "L-B8B5C4FA",
+  "GetResourcePolicies requests per second": "L-12007467",
+  "GetResponsePlan requests per second": "L-55AB8DFA",
+  "GetTimelineEvent requests per second": "L-CA5201AF",
+  "ListIncidentFindings requests per second": "L-A08553F0",
+  "ListIncidentRecords requests per second": "L-1494E1F0",
+  "ListRelatedItems requests per second": "L-AFFE651C",
+  "ListReplicationSets requests per second": "L-60218A2B",
+  "ListResponsePlans requests per second": "L-8E3A5BBF",
+  "ListTagsForResource requests per second": "L-01CCB66A",
+  "ListTimelineEvents requests per second": "L-51B6B2CA",
+  "PutResourcePolicy requests per second": "L-8BD82D65",
+  "StartIncident requests per second": "L-5964C1A6",
+  "TagResource requests per second": "L-32C59404",
+  "UntagResource requests per second": "L-B94A3EEA",
+  "UpdateDeletionProtection requests per second": "L-D9F668D1",
+  "UpdateIncidentRecord requests per second": "L-A7E87765",
+  "UpdateRelatedItems requests per second": "L-02FD30E2",
+  "UpdateReplicationSet requests per second": "L-D6FEF05F",
+  "UpdateResponsePlan requests per second": "L-A320D7D7",
+  "UpdateTimelineEvent requests per second": "L-0476E0C6",
+} as const;
+
+export type SsmIncidentsQuotaName = keyof typeof ssmIncidentsQuotaCodesByName;

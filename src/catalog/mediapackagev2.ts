@@ -50,3 +50,14 @@ export const mediapackagev2Quotas = {
 } as const;
 
 export type Mediapackagev2QuotaCode = keyof typeof mediapackagev2Quotas;
+
+export const mediapackagev2QuotaCodesByName = {
+  "Active harvest jobs per channel group": "L-628CF433",
+  "Channel Groups": "L-A7040149",
+  "Channels per channel group": "L-55777135",
+  "Live manifest length": "L-B20140A1",
+  "Manifests per origin endpoint": "L-0FB78A52",
+  "Origin endpoints per channel": "L-305BEE26",
+} as const;
+
+export type Mediapackagev2QuotaName = keyof typeof mediapackagev2QuotaCodesByName;

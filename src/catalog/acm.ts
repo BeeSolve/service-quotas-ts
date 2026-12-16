@@ -314,3 +314,47 @@ export const acmQuotas = {
 } as const;
 
 export type AcmQuotaCode = keyof typeof acmQuotas;
+
+export const acmQuotaCodesByName = {
+  "ACM certificates": "L-F141DD1D",
+  "ACM certificates created in last 365 days": "L-DA1D8B98",
+  "ACME domain validations per ACME endpoint": "L-69D109B1",
+  "ACME endpoints per account": "L-8E212782",
+  "Domain names per ACM certificate": "L-FB94F0B0",
+  "External account bindings per ACME endpoint": "L-E9B74925",
+  "Imported certificates": "L-D2CB7DE9",
+  "Imported certificates in last 365 days": "L-3808DC70",
+  "Rate of ChangeAccountKey requests (public CA)": "L-67CE8F15",
+  "Rate of CreateAcmeDomainValidation API requests": "L-74BB4A99",
+  "Rate of CreateAcmeEndpoint API requests": "L-A7230D7D",
+  "Rate of CreateAcmeExternalAccountBinding API requests": "L-E8DE0414",
+  "Rate of DeleteAcmeDomainValidation API requests": "L-A1BB525F",
+  "Rate of DeleteAcmeEndpoint API requests": "L-62A479C6",
+  "Rate of DeleteAcmeExternalAccountBinding API requests": "L-A25FF1B0",
+  "Rate of DescribeAcmeAccount API requests": "L-12943EEB",
+  "Rate of DescribeAcmeDomainValidation API requests": "L-A7EF109F",
+  "Rate of DescribeAcmeEndpoint API requests": "L-08DCE28B",
+  "Rate of DescribeAcmeExternalAccountBinding API requests": "L-535A8003",
+  "Rate of FinalizeOrder requests (Public CA)": "L-8F907C16",
+  "Rate of GetAcmeExternalAccountBindingCredentials API requests": "L-2F0B3882",
+  "Rate of GetCertificate requests (Public CA)": "L-C1B13B11",
+  "Rate of GetDirectory requests (Public CA)": "L-25850AC5",
+  "Rate of GetOrder requests (Public CA)": "L-E5BD64C4",
+  "Rate of ListAcmeAccounts API requests": "L-84FDD27E",
+  "Rate of ListAcmeDomainValidations API requests": "L-DD60D132",
+  "Rate of ListAcmeEndpoints API requests": "L-EF1F514F",
+  "Rate of ListAcmeExternalAccountBindings API requests": "L-E9F88106",
+  "Rate of ListOrders requests (Public CA)": "L-B54E258B",
+  "Rate of ManageAccount requests (Public CA)": "L-B8583BD1",
+  "Rate of ManageAuthorization requests (Public CA)": "L-E6DBDBE9",
+  "Rate of NewAccount requests (Public CA)": "L-8976373F",
+  "Rate of NewNonce requests (Public CA)": "L-24E5E876",
+  "Rate of NewOrder requests (Public CA)": "L-201D91CA",
+  "Rate of RevokeAcmeAccount API requests": "L-D0E9B342",
+  "Rate of RevokeAcmeExternalAccountBinding API requests": "L-C71B9553",
+  "Rate of RevokeCertificate requests (Public CA)": "L-4C8B8B5F",
+  "Rate of UpdateAcmeDomainValidation API requests": "L-B97889A6",
+  "Rate of UpdateAcmeEndpoint API requests": "L-8849A1A8",
+} as const;
+
+export type AcmQuotaName = keyof typeof acmQuotaCodesByName;

@@ -18,3 +18,10 @@ export const mqQuotas = {
 } as const;
 
 export type MqQuotaCode = keyof typeof mqQuotas;
+
+export const mqQuotaCodesByName = {
+  "Number of brokers, per region": "L-4D525FD5",
+  "Wire-level connections per larger broker": "L-42B434B7",
+} as const;
+
+export type MqQuotaName = keyof typeof mqQuotaCodesByName;

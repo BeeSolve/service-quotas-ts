@@ -18,3 +18,10 @@ export const emrServerlessQuotas = {
 } as const;
 
 export type EmrServerlessQuotaCode = keyof typeof emrServerlessQuotas;
+
+export const emrServerlessQuotaCodesByName = {
+  "Max concurrent flex vCPUs per account": "L-1F2073CE",
+  "Max concurrent vCPUs per account": "L-D05C8A75",
+} as const;
+
+export type EmrServerlessQuotaName = keyof typeof emrServerlessQuotaCodesByName;

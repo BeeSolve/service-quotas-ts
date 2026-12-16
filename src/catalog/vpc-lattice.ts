@@ -122,3 +122,23 @@ export const vpcLatticeQuotas = {
 } as const;
 
 export type VpcLatticeQuotaCode = keyof typeof vpcLatticeQuotas;
+
+export const vpcLatticeQuotaCodesByName = {
+  "Child Resource Configurations per Group Resource Configuration": "L-9BC96FEF",
+  "Domain Verifications per AWS Region": "L-73D0F278",
+  "Listeners per service": "L-D64E952E",
+  "Resource configurations per AWS Region": "L-5FF8F9B9",
+  "Resource Configurations per service network": "L-6095700C",
+  "Resource gateways per VPC": "L-0DCA4434",
+  "Rules per listener": "L-CF78395E",
+  "Service associations per service network": "L-75D4A19E",
+  "Service networks per region": "L-9CAD07FB",
+  "Services per region": "L-620C821E",
+  "Target groups per region": "L-BB11C6B9",
+  "Target groups per service": "L-3DEC3B9F",
+  "Targets per target group": "L-D71303F3",
+  "VPC associations per service network": "L-EF6E2D62",
+  "VPC endpoints of type 'service network' per service network": "L-89DEA27F",
+} as const;
+
+export type VpcLatticeQuotaName = keyof typeof vpcLatticeQuotaCodesByName;

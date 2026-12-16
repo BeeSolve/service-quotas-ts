@@ -90,3 +90,19 @@ export const kinesisvideoQuotas = {
 } as const;
 
 export type KinesisvideoQuotaCode = keyof typeof kinesisvideoQuotas;
+
+export const kinesisvideoQuotaCodesByName = {
+  "ConnectAsViewer connections per signaling channel": "L-8F974349",
+  "GetMedia bandwidth": "L-BF0D282F",
+  "GetMedia concurrent connections per stream": "L-B71B4FEE",
+  "GetMediaForFragmentList bandwidth": "L-2FC7D6B2",
+  "Number of Media Storage Channels": "L-B71421B8",
+  "Number of signaling channels": "L-B7F419CA",
+  "Number of video streams": "L-F06528A6",
+  "PutMedia bandwidth": "L-354AF9F0",
+  "PutMedia fragment duration": "L-EDC0C00D",
+  "Rate of CreateSignalingChannelAPI requests": "L-32D5DC79",
+  "Rate of CreateStreamAPI requests": "L-08F65F09",
+} as const;
+
+export type KinesisvideoQuotaName = keyof typeof kinesisvideoQuotaCodesByName;

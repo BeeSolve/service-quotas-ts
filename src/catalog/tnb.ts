@@ -34,3 +34,12 @@ export const tnbQuotas = {
 } as const;
 
 export type TnbQuotaCode = keyof typeof tnbQuotas;
+
+export const tnbQuotaCodesByName = {
+  "Concurrent ongoing network service operations": "L-81A3E723",
+  "Function packages": "L-08069DBD",
+  "Network packages": "L-3328748B",
+  "Network service instances": "L-C92FB107",
+} as const;
+
+export type TnbQuotaName = keyof typeof tnbQuotaCodesByName;

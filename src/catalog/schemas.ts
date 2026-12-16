@@ -42,3 +42,13 @@ export const schemasQuotas = {
 } as const;
 
 export type SchemasQuotaCode = keyof typeof schemasQuotas;
+
+export const schemasQuotaCodesByName = {
+  "DiscoveredSchemas": "L-1738102F",
+  "Discoverers": "L-037FC7C4",
+  "Registries": "L-85663EFB",
+  "Schemas": "L-EE9E5FA9",
+  "SchemaVersions": "L-3C443A2A",
+} as const;
+
+export type SchemasQuotaName = keyof typeof schemasQuotaCodesByName;

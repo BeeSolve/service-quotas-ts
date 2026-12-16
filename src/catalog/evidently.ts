@@ -74,3 +74,17 @@ export const evidentlyQuotas = {
 } as const;
 
 export type EvidentlyQuotaCode = keyof typeof evidentlyQuotas;
+
+export const evidentlyQuotaCodesByName = {
+  "Features per project": "L-E6200B63",
+  "Projects per AWS account": "L-B63A538F",
+  "Rate of BatchEvaluateFeature requests": "L-ECD3E408",
+  "Rate of EvaluateFeature requests": "L-4F58F1DC",
+  "Rate of PostProjectEvents requests": "L-2992F357",
+  "Running experiments per project": "L-738C873C",
+  "Running launches per project": "L-DA4D659A",
+  "Total experiments per project": "L-E477E349",
+  "Total launches per project": "L-63083ACB",
+} as const;
+
+export type EvidentlyQuotaName = keyof typeof evidentlyQuotaCodesByName;

@@ -90,3 +90,19 @@ export const route53Quotas = {
 } as const;
 
 export type Route53QuotaCode = keyof typeof route53Quotas;
+
+export const route53QuotaCodesByName = {
+  "Amazon VPCs that you can associate with a private hosted zone": "L-84B40094",
+  "CIDR blocks per collection": "L-945D15E5",
+  "CIDR collections": "L-AD61772F",
+  "Domain count limit": "L-F767CB15",
+  "Health checks": "L-ACB674F3",
+  "Hosted zones": "L-4EA4796A",
+  "Hosted zones that can use the same reusable delegation set": "L-FF06D527",
+  "Records per hosted zone": "L-E209CC9F",
+  "Reusable delegation sets": "L-A72C7724",
+  "Traffic flow policies": "L-FC688E7C",
+  "Traffic flow policy records": "L-628D5A56",
+} as const;
+
+export type Route53QuotaName = keyof typeof route53QuotaCodesByName;

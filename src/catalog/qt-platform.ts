@@ -114,3 +114,22 @@ export const qtPlatformQuotas = {
 } as const;
 
 export type QtPlatformQuotaCode = keyof typeof qtPlatformQuotas;
+
+export const qtPlatformQuotaCodesByName = {
+  ".NET monthly lines of code (web & IDE)": "L-C59A2C65",
+  "Concurrent .NET jobs with the Microsoft Visual Studio Extension per IAM Identity Center account": "L-072080F6",
+  "Concurrent .NET web jobs per IAM Identity Center account": "L-6D744CF7",
+  "Concurrent mainframe jobs per IAM Identity Center account": "L-BFAAF0CB",
+  "Custom transformation definitions": "L-E585CC92",
+  "Custom transformation monthly AWS/dotnet-modernization agent minutes": "L-DA6D1A84",
+  "Custom transformation monthly CLI conversation requests": "L-587176B4",
+  "mainframe Analyze Lines of Code": "L-A6B59AB2",
+  "mainframe Business Document Generation Monthly Lines of Code": "L-DEC3FFCF",
+  "mainframe Decomposition Lines of Code": "L-666F92B7",
+  "mainframe Reforge Lines of Code": "L-D322D236",
+  "mainframe Technical Document Generation Monthly Lines of Code": "L-0BC013B2",
+  "mainframe Transform of Lines of Code": "L-B5CFC3D3",
+  "Workspaces per AWS IAM Identity Center": "L-D79BB1C9",
+} as const;
+
+export type QtPlatformQuotaName = keyof typeof qtPlatformQuotaCodesByName;

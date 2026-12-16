@@ -26,3 +26,11 @@ export const redshiftServerlessQuotas = {
 } as const;
 
 export type RedshiftServerlessQuotaCode = keyof typeof redshiftServerlessQuotas;
+
+export const redshiftServerlessQuotaCodesByName = {
+  "Redshift Processing Units (RPUs)": "L-1854027F",
+  "Serverless Namespaces": "L-96772D74",
+  "Serverless Workgroups": "L-51089E7F",
+} as const;
+
+export type RedshiftServerlessQuotaName = keyof typeof redshiftServerlessQuotaCodesByName;

@@ -34,3 +34,12 @@ export const route53profilesQuotas = {
 } as const;
 
 export type Route53profilesQuotaCode = keyof typeof route53profilesQuotas;
+
+export const route53profilesQuotaCodesByName = {
+  "Private hosted zone associations to a Route 53 Profile.": "L-BA3424AB",
+  "Route 53 Profiles per account per Region.": "L-D9B2356C",
+  "VPC Endpoint associations to a Route 53 Profile.": "L-0B404E57",
+  "VPC to Route 53 Profile associations per Region": "L-9BABD1D7",
+} as const;
+
+export type Route53profilesQuotaName = keyof typeof route53profilesQuotaCodesByName;

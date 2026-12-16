@@ -122,3 +122,23 @@ export const networkmanagerQuotas = {
 } as const;
 
 export type NetworkmanagerQuotaCode = keyof typeof networkmanagerQuotas;
+
+export const networkmanagerQuotaCodesByName = {
+  "Attachments per core network": "L-6028ECFC",
+  "Connect peers per Tunnel-less Connect attachment": "L-A3F0C421",
+  "Connections per global network": "L-D30F0A50",
+  "Devices per global network": "L-C3B5632D",
+  "Direct Connect gateway attachments per core network": "L-E666F653",
+  "Global networks per account": "L-2418390E",
+  "Links per global network": "L-6BD16053",
+  "NAT rules per core network edge location": "L-F3A8CD4F",
+  "Outbound routes per Direct Connect gateway attachment": "L-839CCD7A",
+  "Peerings per core network": "L-C19D8424",
+  "Policy versions per core network": "L-3DE56F60",
+  "Routes per SSE Connect": "L-853D8726",
+  "Sites per global network": "L-DFE018A3",
+  "SSE Connects per account": "L-2957966F",
+  "Transit gateway attachments per SSE Connect": "L-47490A69",
+} as const;
+
+export type NetworkmanagerQuotaName = keyof typeof networkmanagerQuotaCodesByName;

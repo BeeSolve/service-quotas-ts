@@ -10,3 +10,9 @@ export const kinesisQuotas = {
 } as const;
 
 export type KinesisQuotaCode = keyof typeof kinesisQuotas;
+
+export const kinesisQuotaCodesByName = {
+  "Shards per Region": "L-0918CF54",
+} as const;
+
+export type KinesisQuotaName = keyof typeof kinesisQuotaCodesByName;

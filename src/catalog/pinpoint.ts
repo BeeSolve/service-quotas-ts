@@ -42,3 +42,13 @@ export const pinpointQuotas = {
 } as const;
 
 export type PinpointQuotaCode = keyof typeof pinpointQuotas;
+
+export const pinpointQuotaCodesByName = {
+  "Number of Amazon SNS topics for two-way SMS per account": "L-6D703411",
+  "Number of emails that can be sent each second (sending rate)": "L-9AE43654",
+  "Number of emails that can be sent per 24-hour period (sending quota)": "L-F179D122",
+  "Number of SMS messages that can be sent each second (sending rate)": "L-39643E10",
+  "SMS spending threshold": "L-A7D30E78",
+} as const;
+
+export type PinpointQuotaName = keyof typeof pinpointQuotaCodesByName;

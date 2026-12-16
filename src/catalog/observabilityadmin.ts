@@ -82,3 +82,18 @@ export const observabilityadminQuotas = {
 } as const;
 
 export type ObservabilityadminQuotaCode = keyof typeof observabilityadminQuotas;
+
+export const observabilityadminQuotaCodesByName = {
+  "GetTelemetryEnrichmentStatus throttle limit in transactions per second": "L-B19247CC",
+  "Organization Centralization Rules": "L-B8EC8109",
+  "Organization Telemetry Rules": "L-74ABF7EB",
+  "Pipelines for managed OTel metrics experience": "L-7964BA6F",
+  "Pipelines with a CloudWatch Logs source": "L-928E7B34",
+  "Pipelines with a third-party integration source": "L-57445DF8",
+  "Pipelines with an external cloud source": "L-73C6BA2C",
+  "StartTelemetryEnrichment throttle limit in transactions per second": "L-E3DAB469",
+  "StopTelemetryEnrichment throttle limit in transactions per second": "L-C6A78D4B",
+  "Telemetry Rules": "L-A344069D",
+} as const;
+
+export type ObservabilityadminQuotaName = keyof typeof observabilityadminQuotaCodesByName;

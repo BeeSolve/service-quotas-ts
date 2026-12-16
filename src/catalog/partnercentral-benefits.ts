@@ -18,3 +18,10 @@ export const partnercentralBenefitsQuotas = {
 } as const;
 
 export type PartnercentralBenefitsQuotaCode = keyof typeof partnercentralBenefitsQuotas;
+
+export const partnercentralBenefitsQuotaCodesByName = {
+  "Benefit applications in AWS catalog": "L-ED6ED95E",
+  "Benefit applications in Sandbox catalog": "L-059A61B7",
+} as const;
+
+export type PartnercentralBenefitsQuotaName = keyof typeof partnercentralBenefitsQuotaCodesByName;

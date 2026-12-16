@@ -42,3 +42,13 @@ export const s3Quotas = {
 } as const;
 
 export type S3QuotaCode = keyof typeof s3Quotas;
+
+export const s3QuotaCodesByName = {
+  "Access Points": "L-FAABEEBA",
+  "Directory buckets": "L-775A314D",
+  "General purpose buckets": "L-DC2B2D3D",
+  "Replication Destinations": "L-1A9B467F",
+  "Replication transfer rate": "L-349AD9CA",
+} as const;
+
+export type S3QuotaName = keyof typeof s3QuotaCodesByName;

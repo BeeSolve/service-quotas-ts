@@ -26,3 +26,11 @@ export const cognitoSyncQuotas = {
 } as const;
 
 export type CognitoSyncQuotaCode = keyof typeof cognitoSyncQuotas;
+
+export const cognitoSyncQuotaCodesByName = {
+  "Dataset size": "L-C5EE478A",
+  "Datasets per identity": "L-2625A4A0",
+  "Records per dataset": "L-97A9518B",
+} as const;
+
+export type CognitoSyncQuotaName = keyof typeof cognitoSyncQuotaCodesByName;

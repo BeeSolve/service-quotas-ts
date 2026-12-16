@@ -18,3 +18,10 @@ export const partnercentralMarketingQuotas = {
 } as const;
 
 export type PartnercentralMarketingQuotaCode = keyof typeof partnercentralMarketingQuotas;
+
+export const partnercentralMarketingQuotaCodesByName = {
+  "Campaigns per account in AWS catalog": "L-0B638F00",
+  "Campaigns per account in Sandbox catalog": "L-94DDB24A",
+} as const;
+
+export type PartnercentralMarketingQuotaName = keyof typeof partnercentralMarketingQuotaCodesByName;

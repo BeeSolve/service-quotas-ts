@@ -42,3 +42,13 @@ export const amplifyQuotas = {
 } as const;
 
 export type AmplifyQuotaCode = keyof typeof amplifyQuotas;
+
+export const amplifyQuotaCodesByName = {
+  "Apps": "L-1BED97F3",
+  "Concurrent jobs": "L-2A8ABB91",
+  "Domains per app": "L-AD277529",
+  "Request tokens per second": "L-CE88B60E",
+  "Webhooks per app": "L-4113FC04",
+} as const;
+
+export type AmplifyQuotaName = keyof typeof amplifyQuotaCodesByName;

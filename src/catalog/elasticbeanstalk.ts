@@ -42,3 +42,13 @@ export const elasticbeanstalkQuotas = {
 } as const;
 
 export type ElasticbeanstalkQuotaCode = keyof typeof elasticbeanstalkQuotas;
+
+export const elasticbeanstalkQuotaCodesByName = {
+  "Application versions": "L-D64F1F14",
+  "Applications": "L-1CEABD17",
+  "Configuration templates": "L-9838E43F",
+  "Custom platform versions": "L-E593A077",
+  "Environments": "L-8EFC1C51",
+} as const;
+
+export type ElasticbeanstalkQuotaName = keyof typeof elasticbeanstalkQuotaCodesByName;

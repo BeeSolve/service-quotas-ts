@@ -130,3 +130,24 @@ export const dynamodbQuotas = {
 } as const;
 
 export type DynamodbQuotaCode = keyof typeof dynamodbQuotas;
+
+export const dynamodbQuotaCodesByName = {
+  "Account-level read throughput limit (Provisioned mode)": "L-34F6A552",
+  "Account-level write throughput limit (Provisioned mode)": "L-34F8CCC8",
+  "Concurrent BulkPutItems operations (Accelerated performance tier)": "L-FBBCE3E7",
+  "Concurrent BulkPutItems operations (Standard performance tier)": "L-0726A3CF",
+  "Concurrent control plane operations": "L-1BB77E89",
+  "Global Secondary Indexes per table": "L-F7858A77",
+  "Maximum BulkPutItems data size (Accelerated performance tier)": "L-2AFF8965",
+  "Maximum BulkPutItems data size (Standard performance tier)": "L-B32F4AF0",
+  "Maximum Incremental Export concurrent data size": "L-2A593B99",
+  "Maximum Incremental Export concurrent requests": "L-D98E8184",
+  "Maximum number of objects per BulkPutItems operation": "L-B0A68893",
+  "Maximum number of tables": "L-F98FE922",
+  "Provisioned capacity decreases per day": "L-F3CA5463",
+  "Table-level read throughput limit": "L-CF0CBE56",
+  "Table-level write throughput limit": "L-AB614373",
+  "Write throughput limit for DynamoDB Streams (Provisioned mode)": "L-923BEB7A",
+} as const;
+
+export type DynamodbQuotaName = keyof typeof dynamodbQuotaCodesByName;

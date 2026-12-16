@@ -82,3 +82,18 @@ export const logsQuotas = {
 } as const;
 
 export type LogsQuotaCode = keyof typeof logsQuotas;
+
+export const logsQuotaCodesByName = {
+  "CreateLogGroup throttle limit in transactions per second": "L-D2832119",
+  "CreateLogStream throttle limit in transactions per second": "L-76507CEF",
+  "DeleteLogGroup throttle limit in transactions per second": "L-07A912D5",
+  "DeleteLogStream throttle limit in transactions per second": "L-C029A21C",
+  "DescribeLogGroups throttle limit in transactions per second": "L-4284EEDE",
+  "DescribeLogStreams throttle limit in transactions per second": "L-3F243AD0",
+  "Live Tail concurrent sessions limit": "L-D6990B80",
+  "Log groups": "L-C7B9AAAB",
+  "logs anomaly detectors": "L-B53B9649",
+  "PutLogEvents throttle limit in transactions per second": "L-7E1FAE88",
+} as const;
+
+export type LogsQuotaName = keyof typeof logsQuotaCodesByName;

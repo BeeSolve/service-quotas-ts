@@ -10,3 +10,9 @@ export const ssmGuiconnectQuotas = {
 } as const;
 
 export type SsmGuiconnectQuotaCode = keyof typeof ssmGuiconnectQuotas;
+
+export const ssmGuiconnectQuotaCodesByName = {
+  "Concurrent Remote Desktop connections": "L-64419857",
+} as const;
+
+export type SsmGuiconnectQuotaName = keyof typeof ssmGuiconnectQuotaCodesByName;

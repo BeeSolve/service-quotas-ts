@@ -34,3 +34,12 @@ export const vendorInsightsQuotas = {
 } as const;
 
 export type VendorInsightsQuotaCode = keyof typeof vendorInsightsQuotas;
+
+export const vendorInsightsQuotaCodesByName = {
+  "Daily snapshots per security profile": "L-F1F2AAFB",
+  "Data sources per account": "L-A1493543",
+  "Data sources per security profile": "L-1922DB2F",
+  "Security profiles per account": "L-5ED1D22F",
+} as const;
+
+export type VendorInsightsQuotaName = keyof typeof vendorInsightsQuotaCodesByName;

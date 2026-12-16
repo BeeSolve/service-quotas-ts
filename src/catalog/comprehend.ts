@@ -282,3 +282,43 @@ export const comprehendQuotas = {
 } as const;
 
 export type ComprehendQuotaCode = keyof typeof comprehendQuotas;
+
+export const comprehendQuotaCodesByName = {
+  "BatchDetectDominantLanguage throttle limit in transactions per second": "L-FD6FC352",
+  "BatchDetectEntities throttle limit in transactions per second": "L-4CF72A70",
+  "BatchDetectKeyPhrases throttle limit in transactions per second": "L-DFE056B4",
+  "BatchDetectSentiment throttle limit in transactions per second": "L-F48BA15E",
+  "BatchDetectSyntax throttle limit in transactions per second": "L-223FEB32",
+  "BatchDetectTargetedSentiment throttle limit in transactions per second": "L-FD8F4873",
+  "ContainsPiiEntities throttle limit in transactions per second": "L-C83B39C8",
+  "CreateDocumentClassifier max active jobs": "L-94042C4D",
+  "CreateEntityRecognizer max active jobs": "L-4BDB4A9D",
+  "CreateFlywheel max active flywheels": "L-AE5B911F",
+  "CreateFlywheel max concurrent": "L-8F55B05C",
+  "Datasets max concurrent creates": "L-0C094DCD",
+  "DetectDominantLanguage throttle limit in transactions per second": "L-1F3990DA",
+  "DetectEntities throttle limit in transactions per second": "L-F7FB6495",
+  "DetectKeyPhrases throttle limit in transactions per second": "L-D11AB353",
+  "DetectPiiEntities throttle limit in transactions per second": "L-A9C48D71",
+  "DetectSentiment throttle limit in transactions per second": "L-370FF492",
+  "DetectSyntax throttle limit in transactions per second": "L-6823DD44",
+  "DetectTargetedSentiment throttle limit in transactions per second": "L-F67A0803",
+  "DetectToxicContent throttle limit in transactions per second": "L-0ED4C5C8",
+  "Endpoints max active endpoints": "L-55642075",
+  "Endpoints max inference units per account": "L-2A73DEBC",
+  "Endpoints max inference units per endpoint": "L-70EC2949",
+  "MaxTestDatasets per flywheel": "L-1666A7DF",
+  "MaxTrainDatasets per flywheel": "L-7CC66BB8",
+  "StartDocumentClassificationJob max active jobs": "L-E65FE76A",
+  "StartDominantLanguageDetectionJob max active jobs": "L-7AC96081",
+  "StartEntitiesDetectionJob max active jobs": "L-2B8ECCAB",
+  "StartEventsDetectionJob max active jobs": "L-471B41D6",
+  "StartFlywheelIteration max concurrent flywheel iterations": "L-C5F124CF",
+  "StartKeyPhrasesDetectionJob max active jobs": "L-BFFD1421",
+  "StartPiiEntitiesDetectionJob max active jobs": "L-D88E2B98",
+  "StartSentimentDetectionJob max active jobs": "L-32ABBB12",
+  "StartTargetedSentimentDetectionJob max active jobs": "L-358FBC4F",
+  "StartTopicsDetectionJob max active jobs": "L-F2BED405",
+} as const;
+
+export type ComprehendQuotaName = keyof typeof comprehendQuotaCodesByName;

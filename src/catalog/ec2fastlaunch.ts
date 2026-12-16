@@ -10,3 +10,9 @@ export const ec2fastlaunchQuotas = {
 } as const;
 
 export type Ec2fastlaunchQuotaCode = keyof typeof ec2fastlaunchQuotas;
+
+export const ec2fastlaunchQuotaCodesByName = {
+  "Parallel instance launches": "L-DC79B53E",
+} as const;
+
+export type Ec2fastlaunchQuotaName = keyof typeof ec2fastlaunchQuotaCodesByName;

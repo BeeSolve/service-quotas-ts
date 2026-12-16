@@ -98,3 +98,20 @@ export const networkFirewallQuotas = {
 } as const;
 
 export type NetworkFirewallQuotaCode = keyof typeof networkFirewallQuotas;
+
+export const networkFirewallQuotaCodesByName = {
+  "Container associations": "L-56D4232F",
+  "Firewall policies": "L-0814492B",
+  "Firewall policies (V2)": "L-0A972525",
+  "Firewall rule groups": "L-CC7EC76F",
+  "Firewalls": "L-DE163D32",
+  "IPS rule groups": "L-7CE054B0",
+  "Resource filters": "L-DBC1A782",
+  "Stateful rulegroups": "L-2D7A0EE2",
+  "Stateful rules per policy": "L-E65239AF",
+  "Stateless rulegroups": "L-EAE8E19E",
+  "TLS configurations": "L-801F8132",
+  "VPC endpoint associations": "L-3EF9089F",
+} as const;
+
+export type NetworkFirewallQuotaName = keyof typeof networkFirewallQuotaCodesByName;

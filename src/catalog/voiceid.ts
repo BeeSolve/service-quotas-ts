@@ -74,3 +74,17 @@ export const voiceidQuotas = {
 } as const;
 
 export type VoiceidQuotaCode = keyof typeof voiceidQuotas;
+
+export const voiceidQuotaCodesByName = {
+  "Active fraudster registration jobs per domain": "L-38B73369",
+  "Active speaker enrollment jobs per domain": "L-55441DAB",
+  "Active streaming sessions per domain": "L-F4849009",
+  "Domains per region": "L-CF9F1A9B",
+  "Fraudster registration requests per fraudster registration job": "L-429DC46D",
+  "Fraudsters per watchlist": "L-6DD2993B",
+  "Speaker enrollment requests per speaker enrollment job": "L-9EB99B73",
+  "Speakers per domain": "L-65FE7850",
+  "Watchlists per domain": "L-3790424B",
+} as const;
+
+export type VoiceidQuotaName = keyof typeof voiceidQuotaCodesByName;

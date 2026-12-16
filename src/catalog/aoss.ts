@@ -26,3 +26,11 @@ export const aossQuotas = {
 } as const;
 
 export type AossQuotaCode = keyof typeof aossQuotas;
+
+export const aossQuotaCodesByName = {
+  "Collections per Collection Group (NextGen)": "L-E04A9F70",
+  "Default indexing MAX Collection Group OCU setting": "L-FBAA6E20",
+  "Default search MAX Collection Group OCU setting": "L-1F7A5B5B",
+} as const;
+
+export type AossQuotaName = keyof typeof aossQuotaCodesByName;

@@ -10,3 +10,9 @@ export const tsQuotas = {
 } as const;
 
 export type TsQuotaCode = keyof typeof tsQuotas;
+
+export const tsQuotaCodesByName = {
+  "Concurrent executions": "L-BCE223C4",
+} as const;
+
+export type TsQuotaName = keyof typeof tsQuotaCodesByName;

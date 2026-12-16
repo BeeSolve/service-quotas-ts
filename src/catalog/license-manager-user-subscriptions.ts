@@ -34,3 +34,12 @@ export const licenseManagerUserSubscriptionsQuotas = {
 } as const;
 
 export type LicenseManagerUserSubscriptionsQuotaCode = keyof typeof licenseManagerUserSubscriptionsQuotas;
+
+export const licenseManagerUserSubscriptionsQuotaCodesByName = {
+  "Instance associations per user": "L-8BE7CFDB",
+  "User-based subscriptions for Office Professional Plus": "L-792C9CCF",
+  "User-based subscriptions for Visual Studio Enterprise": "L-79A245D6",
+  "User-based subscriptions for Visual Studio Professional": "L-FA5F53F9",
+} as const;
+
+export type LicenseManagerUserSubscriptionsQuotaName = keyof typeof licenseManagerUserSubscriptionsQuotaCodesByName;

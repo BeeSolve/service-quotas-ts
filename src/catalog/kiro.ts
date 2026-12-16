@@ -26,3 +26,11 @@ export const kiroQuotas = {
 } as const;
 
 export type KiroQuotaCode = keyof typeof kiroQuotas;
+
+export const kiroQuotaCodesByName = {
+  "Maximum allowed credits to purchase in month": "L-05AF9163",
+  "Maximum allowed overage per Kiro profile": "L-75434B0B",
+  "Maximum allowed users to onboard per Kiro profile": "L-295A3FFB",
+} as const;
+
+export type KiroQuotaName = keyof typeof kiroQuotaCodesByName;

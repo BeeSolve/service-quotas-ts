@@ -26,3 +26,11 @@ export const accessAnalyzerQuotas = {
 } as const;
 
 export type AccessAnalyzerQuotaCode = keyof typeof accessAnalyzerQuotas;
+
+export const accessAnalyzerQuotaCodesByName = {
+  "Access previews per analyzer per hour": "L-8750DAE0",
+  "Archive rules per analyzer": "L-1E51937C",
+  "Organization level analyzer": "L-6F85FE0C",
+} as const;
+
+export type AccessAnalyzerQuotaName = keyof typeof accessAnalyzerQuotaCodesByName;

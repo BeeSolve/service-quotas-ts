@@ -82,3 +82,18 @@ export const cognitoIdentityQuotas = {
 } as const;
 
 export type CognitoIdentityQuotaCode = keyof typeof cognitoIdentityQuotas;
+
+export const cognitoIdentityQuotaCodesByName = {
+  "Identity pools per account": "L-8692CE1C",
+  "Rate of GetCredentialsForIdentity requests": "L-5AE9F13D",
+  "Rate of GetId requests": "L-A38ADA84",
+  "Rate of GetOpenIdToken requests": "L-E97D135E",
+  "Rate of GetOpenIdTokenForDeveloperIdentity requests": "L-0BF99E8D",
+  "Rate of ListIdentities requests": "L-DBF99350",
+  "Rate of ListTagsForResource requests": "L-50C9AAB8",
+  "Rate of TagResource requests": "L-DAF3EAFF",
+  "Rate of UntagResource requests": "L-0D31D6D2",
+  "User pool providers per identity pool": "L-14403AD5",
+} as const;
+
+export type CognitoIdentityQuotaName = keyof typeof cognitoIdentityQuotaCodesByName;

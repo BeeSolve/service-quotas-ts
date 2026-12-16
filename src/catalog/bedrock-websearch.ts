@@ -18,3 +18,10 @@ export const bedrockWebsearchQuotas = {
 } as const;
 
 export type BedrockWebsearchQuotaCode = keyof typeof bedrockWebsearchQuotas;
+
+export const bedrockWebsearchQuotaCodesByName = {
+  "Rate of Bedrock Web Fetch Tool queries": "L-C4E07D49",
+  "Rate of Bedrock Web Search Tool queries": "L-39158EC4",
+} as const;
+
+export type BedrockWebsearchQuotaName = keyof typeof bedrockWebsearchQuotaCodesByName;

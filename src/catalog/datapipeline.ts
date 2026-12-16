@@ -26,3 +26,11 @@ export const datapipelineQuotas = {
 } as const;
 
 export type DatapipelineQuotaCode = keyof typeof datapipelineQuotas;
+
+export const datapipelineQuotaCodesByName = {
+  "Number of active instances per object": "L-38666D85",
+  "Number of objects per pipeline": "L-68BE1CDF",
+  "Number of pipelines you can create": "L-F826FAFA",
+} as const;
+
+export type DatapipelineQuotaName = keyof typeof datapipelineQuotaCodesByName;

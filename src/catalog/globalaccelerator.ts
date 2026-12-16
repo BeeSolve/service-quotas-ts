@@ -82,3 +82,18 @@ export const globalacceleratorQuotas = {
 } as const;
 
 export type GlobalacceleratorQuotaCode = keyof typeof globalacceleratorQuotas;
+
+export const globalacceleratorQuotaCodesByName = {
+  "Cross-account attachments per AWS account": "L-E201D224",
+  "Custom routing accelerators per AWS account": "L-BB449727",
+  "Endpoints per endpoint group - EC2 instances": "L-2151CAA1",
+  "Endpoints per endpoint group - Elastic IP addresses": "L-B7B05447",
+  "Endpoints per endpoint group - Network Load Balancers": "L-6975C1FD",
+  "Endpoints per endpoint group - VPC subnets": "L-83098BD3",
+  "Listeners per accelerator": "L-C6F903E5",
+  "Port overrides per endpoint group": "L-7B7A9DD5",
+  "Principals per cross-account attachment": "L-3D1423D2",
+  "Standard accelerators per AWS account": "L-BE074EF3",
+} as const;
+
+export type GlobalacceleratorQuotaName = keyof typeof globalacceleratorQuotaCodesByName;

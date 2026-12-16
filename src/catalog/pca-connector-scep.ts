@@ -138,3 +138,25 @@ export const pcaConnectorScepQuotas = {
 } as const;
 
 export type PcaConnectorScepQuotaCode = keyof typeof pcaConnectorScepQuotas;
+
+export const pcaConnectorScepQuotaCodesByName = {
+  "Number of challenges per connector": "L-D42FC980",
+  "Number of connectors": "L-CB21FAEA",
+  "Rate of CreateChallenge requests": "L-F76F0010",
+  "Rate of CreateConnector requests": "L-7ED03DC7",
+  "Rate of DeleteChallenge requests": "L-35687899",
+  "Rate of DeleteConnector requests": "L-A87A2654",
+  "Rate of GetCACaps requests": "L-456B57EC",
+  "Rate of GetCACert requests": "L-5967BA28",
+  "Rate of GetChallengeMetadata requests": "L-2F85730F",
+  "Rate of GetChallengePassword requests": "L-32FCF930",
+  "Rate of GetConnector requests": "L-2A99D11A",
+  "Rate of ListChallengeMetadata requests": "L-8450A20F",
+  "Rate of ListConnectors requests": "L-98EB5A5D",
+  "Rate of ListTagsForResource requests": "L-43C22268",
+  "Rate of PKCSReq requests": "L-A0B79F1B",
+  "Rate of TagResource requests": "L-F4B10249",
+  "Rate of UntagResource requests": "L-F422750F",
+} as const;
+
+export type PcaConnectorScepQuotaName = keyof typeof pcaConnectorScepQuotaCodesByName;

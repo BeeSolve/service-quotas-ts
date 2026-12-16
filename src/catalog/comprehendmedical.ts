@@ -186,3 +186,31 @@ export const comprehendmedicalQuotas = {
 } as const;
 
 export type ComprehendmedicalQuotaCode = keyof typeof comprehendmedicalQuotas;
+
+export const comprehendmedicalQuotaCodesByName = {
+  "Characters per second (CPS) for the DetectEntities operation": "L-0F270C16",
+  "Characters per second (CPS) for the DetectEntities-v2 operation": "L-DA25DEBE",
+  "Characters per second (CPS) for the DetectPHI operation": "L-898A29B5",
+  "Characters per second (CPS) for the InferICD10CM operation": "L-2D8DD360",
+  "Characters per second (CPS) for the InferRxNorm operation": "L-EBC89551",
+  "Characters per second (CPS) for the InferSNOMEDCT operation": "L-94FD3525",
+  "Transactions per second (TPS) for the DescribeEntitiesDetectionV2Job operation": "L-2E4FECDB",
+  "Transactions per second (TPS) for the DescribeICD10CMInferenceJob operation": "L-D3E9A826",
+  "Transactions per second (TPS) for the DescribePHIDetectionJob operation": "L-6D2451A2",
+  "Transactions per second (TPS) for the DescribeRxNormInferenceJob operation": "L-9160F74C",
+  "Transactions per second (TPS) for the ListEntitiesDetectionV2Jobs operation": "L-D2B25B86",
+  "Transactions per second (TPS) for the ListICD10CMInferenceJobs operation": "L-697FACA2",
+  "Transactions per second (TPS) for the ListPHIDetectionJobs operation": "L-ECD06837",
+  "Transactions per second (TPS) for the ListRxNormInferenceJobs operation": "L-BC0855C2",
+  "Transactions per second (TPS) for the StartEntitiesDetectionV2Job operation": "L-CA412BC4",
+  "Transactions per second (TPS) for the StartICD10CMInferenceJob operation": "L-A7A39B63",
+  "Transactions per second (TPS) for the StartPHIDetectionJob operation": "L-63264B74",
+  "Transactions per second (TPS) for the StartRxNormInferenceJob operation": "L-65E555CE",
+  "Transactions per second (TPS) for the StopEntitiesDetectionV2Job operation": "L-5C7158CA",
+  "Transactions per second (TPS) for the StopICD10CMInferenceJob operation": "L-2FF7DD8B",
+  "Transactions per second (TPS) for the StopPHIDetectionJob operation": "L-A599138D",
+  "Transactions per second (TPS) for the StopRxNormInferenceJob operation": "L-6E23E26F",
+  "Transactions per second (TPS) for the StopSNOMEDCTInferenceJob operation": "L-3645AB89",
+} as const;
+
+export type ComprehendmedicalQuotaName = keyof typeof comprehendmedicalQuotaCodesByName;

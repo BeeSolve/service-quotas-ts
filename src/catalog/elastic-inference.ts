@@ -10,3 +10,9 @@ export const elasticInferenceQuotas = {
 } as const;
 
 export type ElasticInferenceQuotaCode = keyof typeof elasticInferenceQuotas;
+
+export const elasticInferenceQuotaCodesByName = {
+  "Number of Elastic Inference accelerators": "L-495D9A1B",
+} as const;
+
+export type ElasticInferenceQuotaName = keyof typeof elasticInferenceQuotaCodesByName;

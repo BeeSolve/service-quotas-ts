@@ -26,3 +26,11 @@ export const migrationhuborchestratorQuotas = {
 } as const;
 
 export type MigrationhuborchestratorQuotaCode = keyof typeof migrationhuborchestratorQuotas;
+
+export const migrationhuborchestratorQuotaCodesByName = {
+  "Maximum step groups per workflow": "L-FD489B05",
+  "Maximum steps per step group": "L-71F71C2E",
+  "Maximum workflows": "L-9E55B371",
+} as const;
+
+export type MigrationhuborchestratorQuotaName = keyof typeof migrationhuborchestratorQuotaCodesByName;

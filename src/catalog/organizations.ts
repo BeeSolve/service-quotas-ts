@@ -26,3 +26,11 @@ export const organizationsQuotas = {
 } as const;
 
 export type OrganizationsQuotaCode = keyof typeof organizationsQuotas;
+
+export const organizationsQuotaCodesByName = {
+  "Inbound billing transfers": "L-DC9D128D",
+  "Length of bill-transfer chain": "L-35422876",
+  "Maximum number of accounts": "L-E619E033",
+} as const;
+
+export type OrganizationsQuotaName = keyof typeof organizationsQuotaCodesByName;

@@ -82,3 +82,18 @@ export const rolesanywhereQuotas = {
 } as const;
 
 export type RolesanywhereQuotaCode = keyof typeof rolesanywhereQuotas;
+
+export const rolesanywhereQuotaCodesByName = {
+  "Bundle size per trust anchor": "L-8436C93F",
+  "Combined rate of CRL requests": "L-0017E049",
+  "Combined rate of profile requests": "L-F8680437",
+  "Combined rate of subject requests": "L-1A26F220",
+  "Combined rate of tagging requests": "L-BCE17F1C",
+  "Combined rate of trust anchor requests": "L-E7B077D9",
+  "CRLs per trust anchor": "L-19368711",
+  "Profiles": "L-950ED79F",
+  "Rate of CreateSession requests": "L-A9D9612A",
+  "Trust anchors": "L-AB49EEA7",
+} as const;
+
+export type RolesanywhereQuotaName = keyof typeof rolesanywhereQuotaCodesByName;

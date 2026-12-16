@@ -26,3 +26,11 @@ export const endUserMessagingQuotas = {
 } as const;
 
 export type EndUserMessagingQuotaCode = keyof typeof endUserMessagingQuotas;
+
+export const endUserMessagingQuotaCodesByName = {
+  "AttributesPerBrandProfile": "L-5EA12AFB",
+  "BrandProfiles": "L-983B073D",
+  "NotifyCodeConfigurations": "L-DFB27F64",
+} as const;
+
+export type EndUserMessagingQuotaName = keyof typeof endUserMessagingQuotaCodesByName;

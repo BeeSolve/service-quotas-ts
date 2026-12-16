@@ -26,3 +26,11 @@ export const docdbElasticQuotas = {
 } as const;
 
 export type DocdbElasticQuotaCode = keyof typeof docdbElasticQuotas;
+
+export const docdbElasticQuotaCodesByName = {
+  "Elastic clusters": "L-B3699347",
+  "Elastic clusters vCPU limit": "L-BA054AA8",
+  "Manual cluster snapshots": "L-00CE4D32",
+} as const;
+
+export type DocdbElasticQuotaName = keyof typeof docdbElasticQuotaCodesByName;

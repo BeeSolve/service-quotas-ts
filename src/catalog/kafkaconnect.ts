@@ -26,3 +26,11 @@ export const kafkaconnectQuotas = {
 } as const;
 
 export type KafkaconnectQuotaCode = keyof typeof kafkaconnectQuotas;
+
+export const kafkaconnectQuotaCodesByName = {
+  "Maximum connect workers": "L-C78B0952",
+  "Maximum custom plugins": "L-F71212B3",
+  "Maximum worker configurations": "L-5BED8C47",
+} as const;
+
+export type KafkaconnectQuotaName = keyof typeof kafkaconnectQuotaCodesByName;

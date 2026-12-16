@@ -10,3 +10,9 @@ export const cloudwatchpredictionsQuotas = {
 } as const;
 
 export type CloudwatchpredictionsQuotaCode = keyof typeof cloudwatchpredictionsQuotas;
+
+export const cloudwatchpredictionsQuotaCodesByName = {
+  "CloudWatch Anomaly Detection models": "L-58896C49",
+} as const;
+
+export type CloudwatchpredictionsQuotaName = keyof typeof cloudwatchpredictionsQuotaCodesByName;

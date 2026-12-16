@@ -18,3 +18,10 @@ export const esQuotas = {
 } as const;
 
 export type EsQuotaCode = keyof typeof esQuotas;
+
+export const esQuotaCodesByName = {
+  "Domains per Region": "L-076D529E",
+  "Instances per domain": "L-6408ABDE",
+} as const;
+
+export type EsQuotaName = keyof typeof esQuotaCodesByName;

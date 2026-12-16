@@ -42,3 +42,13 @@ export const auditmanagerQuotas = {
 } as const;
 
 export type AuditmanagerQuotaCode = keyof typeof auditmanagerQuotas;
+
+export const auditmanagerQuotaCodesByName = {
+  "Accounts in scope across all assessments": "L-BEA222D4",
+  "Controls per framework": "L-724DD74D",
+  "Custom controls": "L-0255B75F",
+  "Custom frameworks": "L-8935A6F1",
+  "Running assessments": "L-92B50F18",
+} as const;
+
+export type AuditmanagerQuotaName = keyof typeof auditmanagerQuotaCodesByName;

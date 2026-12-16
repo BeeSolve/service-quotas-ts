@@ -98,3 +98,20 @@ export const codeartifactQuotas = {
 } as const;
 
 export type CodeartifactQuotaCode = keyof typeof codeartifactQuotas;
+
+export const codeartifactQuotaCodesByName = {
+  "Asset file size": "L-AA0DC56D",
+  "CopyPackageVersions requests per second": "L-308A4050",
+  "Domains per AWS account": "L-DD7208D3",
+  "GetAuthorizationToken requests per second": "L-0B362111",
+  "GetPackageVersionAsset requests per second": "L-6C12FB34",
+  "ListPackages requests per second": "L-6010CAF9",
+  "ListPackageVersionAssets requests per second": "L-3072382D",
+  "ListPackageVersions requests per second": "L-CBBCDF5C",
+  "PublishPackageVersion requests per second": "L-3E27C79F",
+  "Read requests per second from a single AWS account": "L-F39CF68A",
+  "Repositories per domain": "L-86608C96",
+  "Write requests per second from a single AWS account": "L-A649E766",
+} as const;
+
+export type CodeartifactQuotaName = keyof typeof codeartifactQuotaCodesByName;

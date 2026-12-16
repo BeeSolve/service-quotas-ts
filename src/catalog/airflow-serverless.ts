@@ -58,3 +58,15 @@ export const airflowServerlessQuotas = {
 } as const;
 
 export type AirflowServerlessQuotaCode = keyof typeof airflowServerlessQuotas;
+
+export const airflowServerlessQuotaCodesByName = {
+  "Maximum code storage per account": "L-E488E4B4",
+  "Maximum concurrent workflow runs per account": "L-643FB251",
+  "Maximum task execution timeout": "L-2C1A393B",
+  "Maximum task instance XCom data size": "L-053986BB",
+  "Maximum workflow definition size": "L-B3B5D226",
+  "Maximum workflow versions per workflow": "L-430BC7B5",
+  "Maximum workflows per account": "L-D905802C",
+} as const;
+
+export type AirflowServerlessQuotaName = keyof typeof airflowServerlessQuotaCodesByName;

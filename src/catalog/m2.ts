@@ -42,3 +42,13 @@ export const m2Quotas = {
 } as const;
 
 export type M2QuotaCode = keyof typeof m2Quotas;
+
+export const m2QuotaCodesByName = {
+  "Max Applications Per AWS Account": "L-00464274",
+  "Max Environments Per AWS Account": "L-6851C542",
+  "Max Instances Per High Availability Environment": "L-24ACBEAE",
+  "Max number of EFS filesystems per environment": "L-5D943D0B",
+  "Max number of FSX filesystems per environment": "L-C1C41257",
+} as const;
+
+export type M2QuotaName = keyof typeof m2QuotaCodesByName;

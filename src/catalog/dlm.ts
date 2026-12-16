@@ -18,3 +18,10 @@ export const dlmQuotas = {
 } as const;
 
 export type DlmQuotaCode = keyof typeof dlmQuotas;
+
+export const dlmQuotaCodesByName = {
+  "Policies per Region": "L-5407D8DA",
+  "Target accounts per sharing rule": "L-DCA05F2F",
+} as const;
+
+export type DlmQuotaName = keyof typeof dlmQuotaCodesByName;

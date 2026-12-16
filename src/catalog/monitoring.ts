@@ -218,3 +218,35 @@ export const monitoringQuotas = {
 } as const;
 
 export type MonitoringQuotaCode = keyof typeof monitoringQuotas;
+
+export const monitoringQuotaCodesByName = {
+  "Canary limit": "L-C1FE0F5C",
+  "Number of Contributor Insights rules": "L-DBD11BCC",
+  "Rate of DeleteDashboards requests": "L-E1508405",
+  "Rate of DeleteMetricStream requests": "L-0F4E28CA",
+  "Rate of DescribeAlarmContributors requests": "L-7D8B1BC8",
+  "Rate of DescribeAlarms requests": "L-21CB40A4",
+  "Rate of DescribeAnomalyDetectors requests": "L-6300B446",
+  "Rate of GetAlarmMuteRule requests": "L-8445A443",
+  "Rate of GetDashboard requests": "L-E82C279D",
+  "Rate of GetInsightRuleReport requests": "L-1F0C4E0C",
+  "Rate of GetMetricData requests": "L-5E141212",
+  "Rate of GetMetricStatistics requests": "L-EE839489",
+  "Rate of GetMetricStream requests": "L-59022E75",
+  "Rate of GetMetricWidgetImage requests": "L-6FCAAA2E",
+  "Rate of ListAlarmMuteRules requests": "L-B1A3FF67",
+  "Rate of ListDashboards requests": "L-69C44FFD",
+  "Rate of ListMetrics requests": "L-05D334F0",
+  "Rate of ListMetricStreams requests": "L-A1710150",
+  "Rate of PutAlarmMuteRule requests": "L-73547960",
+  "Rate of PutAnomalyDetector requests": "L-8A387C66",
+  "Rate of PutCompositeAlarm requests": "L-515B0B71",
+  "Rate of PutDashboard requests": "L-6753900D",
+  "Rate of PutMetricAlarm requests": "L-0720E68F",
+  "Rate of PutMetricData requests": "L-8BC498D4",
+  "Rate of PutMetricStream requests": "L-A6D89949",
+  "Rate of StartMetricStreams requests": "L-787E531D",
+  "Rate of StopMetricStreams requests": "L-A64F5500",
+} as const;
+
+export type MonitoringQuotaName = keyof typeof monitoringQuotaCodesByName;

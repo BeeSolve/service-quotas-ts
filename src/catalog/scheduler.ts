@@ -122,3 +122,23 @@ export const schedulerQuotas = {
 } as const;
 
 export type SchedulerQuotaCode = keyof typeof schedulerQuotas;
+
+export const schedulerQuotaCodesByName = {
+  "CreateSchedule request rate": "L-6F4B17DE",
+  "CreateScheduleGroup request rate": "L-21ED5C4A",
+  "DeleteSchedule request rate": "L-53944E21",
+  "DeleteScheduleGroup request rate": "L-4F80D7BE",
+  "GetSchedule request rate": "L-FB03E819",
+  "GetScheduleGroup request rate": "L-754C8BBA",
+  "Invocations throttle limit in transactions per second": "L-F6D2596E",
+  "ListScheduleGroups request rate": "L-03C881B9",
+  "ListSchedules request rate": "L-66629D52",
+  "ListTagsForResource request rate": "L-1DC60392",
+  "Number of schedule groups": "L-A632CD40",
+  "Number of schedules": "L-EE5D6FF0",
+  "TagResource request rate": "L-E7A3E659",
+  "UntagResource request rate": "L-44A0C1A0",
+  "UpdateSchedule request rate": "L-B7845AAE",
+} as const;
+
+export type SchedulerQuotaName = keyof typeof schedulerQuotaCodesByName;

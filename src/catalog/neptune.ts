@@ -98,3 +98,20 @@ export const neptuneQuotas = {
 } as const;
 
 export type NeptuneQuotaCode = keyof typeof neptuneQuotas;
+
+export const neptuneQuotaCodesByName = {
+  "Cluster endpoints per DB cluster": "L-A425F59F",
+  "Cross-region snapshot copy requests": "L-BF10548E",
+  "DB cluster manuals snapshots": "L-D6543DBD",
+  "DB cluster parameter groups": "L-5BB9A916",
+  "DB cluster Roles": "L-9AEE2A70",
+  "DB clusters": "L-6D17A5A2",
+  "DB instance parameter groups": "L-584DADE7",
+  "DB instances": "L-368A3E00",
+  "DB subnet groups": "L-483F7912",
+  "Event subscriptions": "L-463F8A01",
+  "Reserved DB instances": "L-22818E49",
+  "Tags per resource": "L-B3AC6773",
+} as const;
+
+export type NeptuneQuotaName = keyof typeof neptuneQuotaCodesByName;

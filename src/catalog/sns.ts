@@ -170,3 +170,29 @@ export const snsQuotas = {
 } as const;
 
 export type SnsQuotaCode = keyof typeof snsQuotas;
+
+export const snsQuotaCodesByName = {
+  "ConfirmSubscription Transactions per Second": "L-FF07E5EA",
+  "CreatePlatformApplication Transactions per Second": "L-4738DDCE",
+  "CreatePlatformEndpoint Transactions per Second": "L-E1E48E53",
+  "CreateTopic Transactions per Second": "L-AB928142",
+  "DeleteEndpoint Transactions per Second": "L-2FE42A3E",
+  "DeletePlatformApplication Transactions per Second": "L-9D5EC8F7",
+  "DeleteTopic Transactions per Second": "L-B98ECD3E",
+  "Filter Policies per Account": "L-4126E74A",
+  "Filter Policies per Topic": "L-B96EDA7D",
+  "GetEndpointAttributes Transactions per Second": "L-038DA0E0",
+  "GetPlatformApplicationAttributes Transactions per Second": "L-F35E8445",
+  "GetSubscriptionAttributes Transactions per Second": "L-876E1222",
+  "GetTopicAttributes Transactions per Second": "L-820458B0",
+  "Messages Published per Second": "L-F8E2BA85",
+  "Pending Subscriptions per Account": "L-1A43D3DB",
+  "SetEndpointAttributes Transactions per Second": "L-4EE37BC0",
+  "SetPlatformApplicationAttributes Transactions per Second": "L-A228E0EB",
+  "SetSubscriptionAttributes Transactions per Second": "L-B6107771",
+  "SetTopicAttributes Transactions per Second": "L-F514C636",
+  "SMS Message Spending in USD": "L-BCD4AAF3",
+  "Topics per Account": "L-61103206",
+} as const;
+
+export type SnsQuotaName = keyof typeof snsQuotaCodesByName;

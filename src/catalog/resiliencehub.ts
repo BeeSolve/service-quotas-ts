@@ -154,3 +154,27 @@ export const resiliencehubQuotas = {
 } as const;
 
 export type ResiliencehubQuotaCode = keyof typeof resiliencehubQuotas;
+
+export const resiliencehubQuotaCodesByName = {
+  "Number of Application Components per application": "L-0076B5C6",
+  "Number of Application Components per resource": "L-3DCDC079",
+  "Number of applications": "L-CBE304D4",
+  "Number of assessments per application per month": "L-BF1D24DC",
+  "Number of AWS CloudFormation stacks to import": "L-3D296B58",
+  "Number of Compliance Readiness Policies": "L-4EBD1E5A",
+  "Number of EKS clusters to import": "L-013E1BB6",
+  "Number of metric exports per month": "L-3275C9FD",
+  "Number of namespaces to import for an EKS cluster": "L-6BE17D5B",
+  "Number of recommendation templates per application per month": "L-37EF5CB4",
+  "Number of ResilienceHubV2 input sources per service": "L-985E582D",
+  "Number of ResilienceHubV2 resources per service": "L-2652C3BC",
+  "Number of ResilienceHubV2 services per account": "L-FC254984",
+  "Number of ResilienceHubV2 systems per account": "L-6799E097",
+  "Number of Resiliency Policies": "L-F9AC239A",
+  "Number of resources per application": "L-5EC6916A",
+  "Number of Terraform state files to import": "L-CEF638A1",
+  "Template size in bytes": "L-CB78A3C3",
+  "Terraform state file maximum size": "L-D41E7350",
+} as const;
+
+export type ResiliencehubQuotaName = keyof typeof resiliencehubQuotaCodesByName;

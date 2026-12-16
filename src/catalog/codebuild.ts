@@ -250,3 +250,39 @@ export const codebuildQuotas = {
 } as const;
 
 export type CodebuildQuotaCode = keyof typeof codebuildQuotas;
+
+export const codebuildQuotaCodesByName = {
+  "Build projects": "L-ACCF6C0D",
+  "Concurrently running builds for ARM Lambda/10GB environment": "L-36AF3CA5",
+  "Concurrently running builds for ARM Lambda/1GB environment": "L-FD92223D",
+  "Concurrently running builds for ARM Lambda/2GB environment": "L-DE99852F",
+  "Concurrently running builds for ARM Lambda/4GB environment": "L-72045165",
+  "Concurrently running builds for ARM Lambda/8GB environment": "L-546A802A",
+  "Concurrently running builds for ARM/2XLarge environment": "L-1E43FDE0",
+  "Concurrently running builds for ARM/Large environment": "L-596BEAB4",
+  "Concurrently running builds for ARM/Medium environment": "L-DF544FF3",
+  "Concurrently running builds for ARM/Small environment": "L-5ED1D25B",
+  "Concurrently running builds for ARM/XLarge environment": "L-8D06F3EA",
+  "Concurrently running builds for Linux GPU Large environment": "L-D906BEE7",
+  "Concurrently running builds for Linux GPU Small environment": "L-F1FE1B52",
+  "Concurrently running builds for Linux Lambda/10GB environment": "L-E692F494",
+  "Concurrently running builds for Linux Lambda/1GB environment": "L-03FBB1ED",
+  "Concurrently running builds for Linux Lambda/2GB environment": "L-1DFDD5F9",
+  "Concurrently running builds for Linux Lambda/4GB environment": "L-39DB2B0B",
+  "Concurrently running builds for Linux Lambda/8GB environment": "L-049948E0",
+  "Concurrently running builds for Linux/2XLarge environment": "L-0397D009",
+  "Concurrently running builds for Linux/Large environment": "L-4DDC4A99",
+  "Concurrently running builds for Linux/Medium environment": "L-2DC20C30",
+  "Concurrently running builds for Linux/Small environment": "L-9D07B6EF",
+  "Concurrently running builds for Linux/XLarge environment": "L-04E5CA62",
+  "Concurrently running builds for Windows Server 2019/Large environment": "L-2C3490D7",
+  "Concurrently running builds for Windows Server 2019/Medium environment": "L-ECF1B2A0",
+  "Concurrently running builds for Windows Server 2022/2XLarge environment": "L-0DED26C7",
+  "Concurrently running builds for Windows Server 2022/Large environment": "L-C3D92D78",
+  "Concurrently running builds for Windows Server 2022/Medium environment": "L-0544DB6A",
+  "Concurrently running builds for Windows Server 2022/XLarge environment": "L-F2D50796",
+  "Concurrently running builds for Windows/Large environment": "L-4135EDF8",
+  "Concurrently running builds for Windows/Medium environment": "L-B4157408",
+} as const;
+
+export type CodebuildQuotaName = keyof typeof codebuildQuotaCodesByName;

@@ -50,3 +50,14 @@ export const codaQuotas = {
 } as const;
 
 export type CodaQuotaCode = keyof typeof codaQuotas;
+
+export const codaQuotaCodesByName = {
+  "Access groups per account": "L-DF00AC42",
+  "Active delegations per account": "L-0002E31D",
+  "Custom capabilities per account": "L-A6F53C6A",
+  "Delegations sent per target per day": "L-B243FC26",
+  "Packages per account": "L-948F22DF",
+  "Pending delegation requests per account": "L-1CB5A6CE",
+} as const;
+
+export type CodaQuotaName = keyof typeof codaQuotaCodesByName;

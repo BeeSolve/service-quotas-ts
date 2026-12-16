@@ -130,3 +130,24 @@ export const pollyQuotas = {
 } as const;
 
 export type PollyQuotaCode = keyof typeof pollyQuotas;
+
+export const pollyQuotaCodesByName = {
+  "Rate of GetSpeechSynthesisTask and ListSpeechSynthesisTasks requests": "L-5C825113",
+  "Rate of lexicon management requests": "L-F1BE3623",
+  "Rate of StartSpeechSynthesisStream (generative) requests": "L-B22AC499",
+  "Rate of StartSpeechSynthesisTask (generative) requests": "L-F041F337",
+  "Rate of StartSpeechSynthesisTask (long-form) requests": "L-E808FDFC",
+  "Rate of StartSpeechSynthesisTask (neural) requests": "L-8C082E4C",
+  "Rate of StartSpeechSynthesisTask (standard) requests": "L-BE18DBC0",
+  "Rate of SynthesizeSpeech (generative) requests": "L-62670772",
+  "Rate of SynthesizeSpeech (long-form) requests": "L-DA88EC07",
+  "Rate of SynthesizeSpeech (neural) requests": "L-0FE2012E",
+  "Rate of SynthesizeSpeech (standard) requests": "L-9F5C26AE",
+  "Rate of tag management requests": "L-ED1929D0",
+  "StartSpeechSynthesisTask billed characters count": "L-4F5CB3F8",
+  "StartSpeechSynthesisTask total characters limit": "L-4BFD88C9",
+  "SynthesizeSpeech billed character count": "L-E5FC9343",
+  "SynthesizeSpeech total character count": "L-F8D2D09B",
+} as const;
+
+export type PollyQuotaName = keyof typeof pollyQuotaCodesByName;

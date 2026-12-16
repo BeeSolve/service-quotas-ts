@@ -10,3 +10,9 @@ export const opensearchQuotas = {
 } as const;
 
 export type OpensearchQuotaCode = keyof typeof opensearchQuotas;
+
+export const opensearchQuotaCodesByName = {
+  "OpenSearch Applications per region": "L-B9142967",
+} as const;
+
+export type OpensearchQuotaName = keyof typeof opensearchQuotaCodesByName;

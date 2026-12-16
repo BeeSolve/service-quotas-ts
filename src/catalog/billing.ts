@@ -18,3 +18,10 @@ export const billingQuotas = {
 } as const;
 
 export type BillingQuotaCode = keyof typeof billingQuotas;
+
+export const billingQuotaCodesByName = {
+  "Custom billing views": "L-39CA4F49",
+  "Source views per billing view": "L-D32828D9",
+} as const;
+
+export type BillingQuotaName = keyof typeof billingQuotaCodesByName;

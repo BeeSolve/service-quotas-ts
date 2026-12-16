@@ -194,3 +194,32 @@ export const medialiveQuotas = {
 } as const;
 
 export type MedialiveQuotaCode = keyof typeof medialiveQuotas;
+
+export const medialiveQuotaCodesByName = {
+  "Anywhere Inputs": "L-A4814CCC",
+  "CDI Channels": "L-3FDA265B",
+  "Channel Placement Groups per Cluster": "L-FF7E5CAC",
+  "Channels": "L-D1AFAF75",
+  "CloudWatch Alarm Template Groups": "L-759E3395",
+  "CloudWatch Alarm Templates": "L-9E4BC4C0",
+  "Clusters": "L-7BC53EAF",
+  "Device Inputs": "L-BDF24E14",
+  "EventBridge Rule Template Groups": "L-019F695A",
+  "EventBridge Rule Templates": "L-A825B11C",
+  "HEVC Channels": "L-05A796F2",
+  "Input Security Groups": "L-6A0116BB",
+  "MediaConnect Inputs": "L-FBCE2FC3",
+  "MediaLive DescribeThumbnails TPS": "L-63879FB4",
+  "Multiplexes": "L-8B49C5C1",
+  "Networks": "L-3C46E17E",
+  "Nodes per Cluster": "L-22ED1BEF",
+  "Pull Inputs": "L-4D7207DE",
+  "Push Inputs": "L-9E233AF7",
+  "Reservations": "L-1F6E2FAF",
+  "SDI sources": "L-AAFBD428",
+  "Signal Maps": "L-B0CA93DC",
+  "UHD Channels": "L-DDE858F0",
+  "VPC Inputs": "L-68E02936",
+} as const;
+
+export type MedialiveQuotaName = keyof typeof medialiveQuotaCodesByName;

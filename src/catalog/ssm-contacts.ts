@@ -138,3 +138,25 @@ export const ssmContactsQuotas = {
 } as const;
 
 export type SsmContactsQuotaCode = keyof typeof ssmContactsQuotas;
+
+export const ssmContactsQuotaCodesByName = {
+  "AcceptPage API throttle quota": "L-D35B01ED",
+  "All other operations API throttle quota": "L-53EDA07E",
+  "Contact channels per stage": "L-F338226A",
+  "Contacts per account": "L-7DD2017D",
+  "DescribeEngagement API throttle quota": "L-0C2999E2",
+  "DescribePage API throttle quota": "L-977ABCD7",
+  "GetContact API throttle quota": "L-E86843F5",
+  "ListEngagements API throttle quota": "L-8F6873DD",
+  "ListPageReceipts API throttle quota": "L-E25E885A",
+  "ListPagesByContact API throttle quota": "L-05EEDCEB",
+  "ListPagesByEngagement API throttle quota": "L-70D46058",
+  "Non-mutating rotation-related API throttle quota": "L-0ECD1CFA",
+  "Non-mutating SSMContacts-related API throttle quota": "L-DBEB7593",
+  "Rotations per account": "L-4EA3AB3A",
+  "Stages per plan": "L-5AE11799",
+  "StartEngagement API throttle quota": "L-254D300C",
+  "StopEngagement API throttle quota": "L-F890E288",
+} as const;
+
+export type SsmContactsQuotaName = keyof typeof ssmContactsQuotaCodesByName;

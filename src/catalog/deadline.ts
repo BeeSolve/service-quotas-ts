@@ -202,3 +202,33 @@ export const deadlineQuotas = {
 } as const;
 
 export type DeadlineQuotaCode = keyof typeof deadlineQuotas;
+
+export const deadlineQuotaCodesByName = {
+  "Budgets per farm": "L-86C1F13E",
+  "Farms per region": "L-2DEF7E07",
+  "Fleets per farm": "L-55A8E463",
+  "Jobs per farm": "L-5369B22C",
+  "License endpoints per region": "L-F0DF6BC2",
+  "License sessions per license endpoint": "L-EFCAFDCA",
+  "Limits per farm": "L-253A82CE",
+  "OnDemand G instance GPUs per region": "L-5D6BA491",
+  "OnDemand vCPUs per region": "L-3ED8FD3C",
+  "Queue fleet associations per farm": "L-BF011D88",
+  "Queue limit associations per queue": "L-55B7030C",
+  "Queues per farm": "L-5E4FD3A4",
+  "Resource configurations per fleet": "L-9F7AA0C8",
+  "Satellite fleets per region": "L-B0AA2D7C",
+  "Spot G Instance GPUs per region": "L-2CCF07BF",
+  "Spot vCPUs per region": "L-F4A135EC",
+  "Step consumers per step": "L-B38F4796",
+  "Step dependencies per step": "L-3A262554",
+  "Steps per job": "L-BABD8718",
+  "Storage for General Purpose SSD (gp3) volumes, in TiB": "L-711C7611",
+  "Storage for persistent General Purpose SSD (gp3) volumes, in TiB": "L-49CA2379",
+  "Tasks per job": "L-CF66A041",
+  "Tasks per step": "L-3DE82FE6",
+  "Wait-and-save vCPUs per region": "L-B65B621C",
+  "Workers per farm": "L-48CC9B8E",
+} as const;
+
+export type DeadlineQuotaName = keyof typeof deadlineQuotaCodesByName;

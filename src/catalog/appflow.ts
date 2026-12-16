@@ -34,3 +34,12 @@ export const appflowQuotas = {
 } as const;
 
 export type AppflowQuotaCode = keyof typeof appflowQuotas;
+
+export const appflowQuotaCodesByName = {
+  "Concurrent flow runs": "L-B2798F93",
+  "Connector profiles": "L-0F8AA170",
+  "Monthly flow runs": "L-B96D9407",
+  "Total flows": "L-A847D5B6",
+} as const;
+
+export type AppflowQuotaName = keyof typeof appflowQuotaCodesByName;

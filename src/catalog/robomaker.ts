@@ -122,3 +122,23 @@ export const robomakerQuotas = {
 } as const;
 
 export type RobomakerQuotaCode = keyof typeof robomakerQuotas;
+
+export const robomakerQuotaCodesByName = {
+  "Concurrent deployment jobs": "L-15E423AD",
+  "Concurrent GPU simulation jobs": "L-61591119",
+  "Concurrent simulation job batches": "L-6CFB8C09",
+  "Concurrent simulation jobs": "L-FE0C173F",
+  "Concurrent World Export Jobs": "L-B47404F4",
+  "Concurrent World Generation Jobs": "L-7651BB34",
+  "Fleets": "L-19B1F5F2",
+  "Robot applications": "L-E5D0EA7D",
+  "Robots": "L-40FACCBF",
+  "Robots per fleet": "L-275E9052",
+  "Simulation applications": "L-D6554FB1",
+  "Simulation job requests per batch": "L-949954FD",
+  "Versions per robot application": "L-AE5043DD",
+  "Versions per simulation application": "L-4D288B5C",
+  "World Templates Per Account": "L-C2C8236B",
+} as const;
+
+export type RobomakerQuotaName = keyof typeof robomakerQuotaCodesByName;

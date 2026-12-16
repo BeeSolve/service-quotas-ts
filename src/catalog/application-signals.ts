@@ -202,3 +202,33 @@ export const applicationSignalsQuotas = {
 } as const;
 
 export type ApplicationSignalsQuotaCode = keyof typeof applicationSignalsQuotas;
+
+export const applicationSignalsQuotaCodesByName = {
+  "Number of SLOs per Region": "L-3FECAFD0",
+  "Number of SLOs per Service": "L-660777C0",
+  "Rate of BatchGetServiceLevelObjectiveBudgetReport requests": "L-C48E6360",
+  "Rate of BatchUpdateExclusionWindows requests": "L-A755C830",
+  "Rate of CreateServiceLevelObjective requests": "L-BC1D91EF",
+  "Rate of DeleteGroupingConfiguration requests": "L-B7AF0347",
+  "Rate of DeleteServiceLevelObjective requests": "L-EA133927",
+  "Rate of GetService requests": "L-A7EC90F1",
+  "Rate of GetServiceLevelObjective requests": "L-692A17A9",
+  "Rate of ListAuditFindings requests": "L-D898488F",
+  "Rate of ListEntityEvents requests": "L-661F9404",
+  "Rate of ListGroupingAttributeDefinitions requests": "L-7A03F44C",
+  "Rate of ListServiceDependencies requests": "L-A3B40D72",
+  "Rate of ListServiceDependents requests": "L-7F8DB46D",
+  "Rate of ListServiceLevelObjectiveExclusionWindows requests": "L-A1810D82",
+  "Rate of ListServiceLevelObjectives requests": "L-B4EFDB9E",
+  "Rate of ListServiceOperations requests": "L-CD5EC149",
+  "Rate of ListServices requests": "L-6BBF1A92",
+  "Rate of ListServiceStates requests": "L-715DC88B",
+  "Rate of ListTagsForResource requests": "L-E65D4614",
+  "Rate of PutGroupingConfiguration requests": "L-2C8EDAF0",
+  "Rate of StartDiscovery requests": "L-EB837E0B",
+  "Rate of TagResource requests": "L-FCC0FB4B",
+  "Rate of UntagResource requests": "L-7A9D456C",
+  "Rate of UpdateServiceLevelObjective requests": "L-7AB759D6",
+} as const;
+
+export type ApplicationSignalsQuotaName = keyof typeof applicationSignalsQuotaCodesByName;

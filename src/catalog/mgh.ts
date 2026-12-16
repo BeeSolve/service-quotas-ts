@@ -10,3 +10,9 @@ export const mghQuotas = {
 } as const;
 
 export type MghQuotaCode = keyof typeof mghQuotas;
+
+export const mghQuotaCodesByName = {
+  "Account Connections": "L-8EBEF2C1",
+} as const;
+
+export type MghQuotaName = keyof typeof mghQuotaCodesByName;

@@ -34,3 +34,12 @@ export const refactorSpacesQuotas = {
 } as const;
 
 export type RefactorSpacesQuotaCode = keyof typeof refactorSpacesQuotas;
+
+export const refactorSpacesQuotaCodesByName = {
+  "Applications": "L-EACEDE8E",
+  "Environments": "L-DEF84811",
+  "Routes": "L-CE52EEA2",
+  "Services": "L-B19E8A2B",
+} as const;
+
+export type RefactorSpacesQuotaName = keyof typeof refactorSpacesQuotaCodesByName;

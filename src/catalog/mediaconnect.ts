@@ -58,3 +58,15 @@ export const mediaconnectQuotas = {
 } as const;
 
 export type MediaconnectQuotaCode = keyof typeof mediaconnectQuotas;
+
+export const mediaconnectQuotaCodesByName = {
+  "Flows": "L-A99016A8",
+  "MediaConnectRouterTypeMediaLiveChannelInputs": "L-25EA13F4",
+  "RouterInputs": "L-77138741",
+  "RouterNetworkInterfaces": "L-6C50CD26",
+  "RouterOutputs": "L-58DF4801",
+  "StandardTypeDestinationEndpoints": "L-1D9B2049",
+  "StandardTypeSourceEndpoints": "L-FC90A5C2",
+} as const;
+
+export type MediaconnectQuotaName = keyof typeof mediaconnectQuotaCodesByName;

@@ -10,3 +10,9 @@ export const socialMessagingQuotas = {
 } as const;
 
 export type SocialMessagingQuotaCode = keyof typeof socialMessagingQuotas;
+
+export const socialMessagingQuotaCodesByName = {
+  "WhatsApp Business Accounts per account": "L-8479D5F2",
+} as const;
+
+export type SocialMessagingQuotaName = keyof typeof socialMessagingQuotaCodesByName;

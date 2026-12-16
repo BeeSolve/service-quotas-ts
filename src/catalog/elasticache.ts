@@ -90,3 +90,19 @@ export const elasticacheQuotas = {
 } as const;
 
 export type ElasticacheQuotaCode = keyof typeof elasticacheQuotas;
+
+export const elasticacheQuotaCodesByName = {
+  "Nodes per cluster (cluster mode enabled)": "L-AF354865",
+  "Nodes per cluster (Memcached)": "L-8C334AD1",
+  "Nodes per Region": "L-DFE45DF3",
+  "Parameter groups per Region": "L-3F15A733",
+  "Serverless Caches per Region": "L-BBCDAECC",
+  "Serverless snapshots per day per cache": "L-75A7B5A4",
+  "Subnet groups per Region": "L-3E7F7726",
+  "Subnets per subnet group": "L-A87EE522",
+  "User Groups per Region": "L-AD484FC5",
+  "Users per Region": "L-80E085C7",
+  "Users per User Group": "L-943F0F1C",
+} as const;
+
+export type ElasticacheQuotaName = keyof typeof elasticacheQuotaCodesByName;

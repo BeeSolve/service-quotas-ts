@@ -10,3 +10,9 @@ export const codecommitQuotas = {
 } as const;
 
 export type CodecommitQuotaCode = keyof typeof codecommitQuotas;
+
+export const codecommitQuotaCodesByName = {
+  "Allowed repositories": "L-81790602",
+} as const;
+
+export type CodecommitQuotaName = keyof typeof codecommitQuotaCodesByName;

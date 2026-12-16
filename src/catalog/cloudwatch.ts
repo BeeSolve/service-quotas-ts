@@ -98,3 +98,20 @@ export const cloudwatchQuotas = {
 } as const;
 
 export type CloudwatchQuotaCode = keyof typeof cloudwatchQuotas;
+
+export const cloudwatchQuotaCodesByName = {
+  "Rate of CompleteExperimentRun requests": "L-1FF3D5C0",
+  "Rate of CreateExperiment requests": "L-AB93C727",
+  "Rate of DeleteExperiment requests": "L-A2D048F6",
+  "Rate of DeleteExperimentRun requests": "L-4ED83AB0",
+  "Rate of GetExperiment requests": "L-DDC1E31B",
+  "Rate of GetExperimentRun requests": "L-60CE1D78",
+  "Rate of ListExperimentRuns requests": "L-19BEE2FB",
+  "Rate of ListExperiments requests": "L-911ED6CB",
+  "Rate of PutExperimentRunResults requests": "L-FCF3E222",
+  "Rate of StartExperimentRun requests": "L-81BED7C9",
+  "Rate of StopExperimentRun requests": "L-4C978744",
+  "Rate of UpdateExperiment requests": "L-7BB23DD5",
+} as const;
+
+export type CloudwatchQuotaName = keyof typeof cloudwatchQuotaCodesByName;

@@ -34,3 +34,12 @@ export const inspectorQuotas = {
 } as const;
 
 export type InspectorQuotaCode = keyof typeof inspectorQuotas;
+
+export const inspectorQuotaCodesByName = {
+  "Assessment runs": "L-12943E2F",
+  "Assessment Targets": "L-E1AFB5F4",
+  "Assessment Templates": "L-7A3AEC10",
+  "Instances in running assessments": "L-6750F872",
+} as const;
+
+export type InspectorQuotaName = keyof typeof inspectorQuotaCodesByName;

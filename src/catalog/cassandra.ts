@@ -154,3 +154,27 @@ export const cassandraQuotas = {
 } as const;
 
 export type CassandraQuotaCode = keyof typeof cassandraQuotas;
+
+export const cassandraQuotaCodesByName = {
+  "Account-level read throughput quota (Provisioned mode)": "L-E7DB0CFF",
+  "Account-level write throughput quota (Provisioned mode)": "L-2C5B14BD",
+  "Keyspaces per region": "L-677FFD22",
+  "Max amount of data restored using add Region operations": "L-7F2EAE05",
+  "Max amount of data restored using Point-in-time Recovery (PITR)": "L-4C49F3DB",
+  "Max amount of direct child UDTs per UDT": "L-F90953AC",
+  "Max amount of direct parent UDTs per UDT": "L-C63C913D",
+  "Max concurrent imports from Amazon S3": "L-FDBA801F",
+  "Max concurrent table restores using Point-in-time Recovery (PITR)": "L-F41E662B",
+  "Max number of tables per UDT": "L-089904FB",
+  "Max number of UDTs per AWS Region": "L-7A88D508",
+  "Max number of UDTs per table": "L-96FEFC6D",
+  "Max source data size per import from Amazon S3": "L-50DCCF0B",
+  "Max subqueries per IN SELECT statement": "L-2FC1B9A1",
+  "Max UDT name length": "L-964C49BD",
+  "Max write capacity for a table using change-data-capture (CDC)": "L-6632AD49",
+  "Table-level read throughput quota": "L-17766544",
+  "Table-level write throughput quota": "L-3D8ED127",
+  "Tables per region": "L-BF48748A",
+} as const;
+
+export type CassandraQuotaName = keyof typeof cassandraQuotaCodesByName;

@@ -10,3 +10,9 @@ export const autoscalingPlansQuotas = {
 } as const;
 
 export type AutoscalingPlansQuotaCode = keyof typeof autoscalingPlansQuotas;
+
+export const autoscalingPlansQuotaCodesByName = {
+  "Scaling plans": "L-BD401546",
+} as const;
+
+export type AutoscalingPlansQuotaName = keyof typeof autoscalingPlansQuotaCodesByName;

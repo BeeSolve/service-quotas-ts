@@ -66,3 +66,16 @@ export const appconfigQuotas = {
 } as const;
 
 export type AppconfigQuotaCode = keyof typeof appconfigQuotas;
+
+export const appconfigQuotaCodesByName = {
+  "Configuration size limit in AWS AppConfig hosted configuration store": "L-48F9B951",
+  "Deployment size limit": "L-A5FC0339",
+  "Maximum number of applications": "L-EEB0151E",
+  "Maximum number of configuration profiles per application": "L-FA210A1F",
+  "Maximum number of deployment strategies": "L-F59D302B",
+  "Maximum number of environments per application": "L-A52E46BE",
+  "Maximum number of experiment definitions per application": "L-B858C085",
+  "Maximum number of treatments per experiment": "L-08D2C632",
+} as const;
+
+export type AppconfigQuotaName = keyof typeof appconfigQuotaCodesByName;

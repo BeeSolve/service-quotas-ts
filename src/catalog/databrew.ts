@@ -98,3 +98,20 @@ export const databrewQuotas = {
 } as const;
 
 export type DatabrewQuotaCode = keyof typeof databrewQuotas;
+
+export const databrewQuotaCodesByName = {
+  "Concurrent jobs per AWS account": "L-935D4120",
+  "Datasets per AWS account": "L-940C8930",
+  "Jobs per AWS account": "L-0D2C4DFC",
+  "Node capacity per AWS account": "L-B06AE58E",
+  "Open projects per AWS account": "L-5748848E",
+  "Projects per AWS account": "L-CE9E9D8D",
+  "Recipes per AWS account": "L-EE2782A4",
+  "Rules per ruleset": "L-640ABD4F",
+  "Rulesets per AWS account": "L-955A1FA6",
+  "Rulesets per dataset": "L-131D2768",
+  "Schedules per AWS account": "L-BF3E0A94",
+  "Versions per recipe": "L-A386FCB8",
+} as const;
+
+export type DatabrewQuotaName = keyof typeof databrewQuotaCodesByName;

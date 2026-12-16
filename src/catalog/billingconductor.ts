@@ -82,3 +82,18 @@ export const billingconductorQuotas = {
 } as const;
 
 export type BillingconductorQuotaCode = keyof typeof billingconductorQuotas;
+
+export const billingconductorQuotaCodesByName = {
+  "Accounts per billing group": "L-4008823B",
+  "Associations per flat custom line item": "L-3384ACF5",
+  "Billing groups": "L-10E5FE79",
+  "Custom line items": "L-6A7F198B",
+  "Custom line items with line item filters": "L-E4FB5498",
+  "Pricing plans": "L-F16D2B15",
+  "Pricing plans per pricing rule": "L-2DD50B87",
+  "Pricing rules": "L-AA2FA005",
+  "Pricing rules per pricing plan": "L-65F90CBC",
+  "Resource values per percentage custom line item": "L-B185E19E",
+} as const;
+
+export type BillingconductorQuotaName = keyof typeof billingconductorQuotaCodesByName;

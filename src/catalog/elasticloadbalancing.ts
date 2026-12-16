@@ -218,3 +218,35 @@ export const elasticloadbalancingQuotas = {
 } as const;
 
 export type ElasticloadbalancingQuotaCode = keyof typeof elasticloadbalancingQuotas;
+
+export const elasticloadbalancingQuotaCodesByName = {
+  "Application Load Balancers per Region": "L-53DA6B97",
+  "CA certificates per trust store": "L-43FE5A42",
+  "CA certificates subject size per trust store": "L-F31E307C",
+  "Certificates per Application Load Balancer": "L-9365A611",
+  "Certificates per Network Load Balancer": "L-52964454",
+  "Classic Load Balancers per Region": "L-E9E9831D",
+  "Listeners per Application Load Balancer": "L-B6DF7632",
+  "Listeners per Classic Load Balancer": "L-1A491844",
+  "Network Load Balancer ENIs per VPC": "L-23568085",
+  "Network Load Balancers per Region": "L-69A177A2",
+  "Proxies per Region": "L-643C34F9",
+  "Registered Instances per Classic Load Balancer": "L-CE3125E5",
+  "Reserved Application Load Balancer Capacity Units (LCU) per Application Load Balancer": "L-0BB7B635",
+  "Reserved Application Load Balancer Capacity Units (LCU) per Region": "L-8A66D0E6",
+  "Reserved Gateway Load Balancer Capacity Units (LCU) per Gateway Load Balancer, per availability zone": "L-9E6F9012",
+  "Reserved Gateway Load Balancer Capacity Units (LCU) per Region": "L-7A15E3C5",
+  "Reserved Network Load Balancer Capacity Units (LCU) per Region": "L-723DCCB6",
+  "Reserved Network Load Balancer Capacity Units (LCUs) per Network Load Balancer, per availability zone": "L-7C45F98A",
+  "Revocation entries per trust store": "L-37E1617B",
+  "Revocation lists per trust store": "L-332EE142",
+  "Rules per Application Load Balancer": "L-7EED9B64",
+  "Target Groups per Region": "L-B22855CB",
+  "Targets per Application Load Balancer": "L-7E6692B2",
+  "Targets per Availability Zone per Network Load Balancer": "L-B211E961",
+  "Targets per Network Load Balancer": "L-EEF1AD04",
+  "Targets per Target Group per Region": "L-A0D0B863",
+  "Trust stores per account": "L-A8F7060B",
+} as const;
+
+export type ElasticloadbalancingQuotaName = keyof typeof elasticloadbalancingQuotaCodesByName;

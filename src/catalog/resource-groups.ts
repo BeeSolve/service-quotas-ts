@@ -10,3 +10,9 @@ export const resourceGroupsQuotas = {
 } as const;
 
 export type ResourceGroupsQuotaCode = keyof typeof resourceGroupsQuotas;
+
+export const resourceGroupsQuotaCodesByName = {
+  "Resource groups per account": "L-2BAA18A0",
+} as const;
+
+export type ResourceGroupsQuotaName = keyof typeof resourceGroupsQuotaCodesByName;

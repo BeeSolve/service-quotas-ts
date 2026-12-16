@@ -162,3 +162,28 @@ export const apsQuotas = {
 } as const;
 
 export type ApsQuotaCode = keyof typeof apsQuotas;
+
+export const apsQuotaCodesByName = {
+  "Active series per workspace": "L-5A151448",
+  "Alert aggregation group size in alert manager definition file": "L-BDF9895D",
+  "Alerts in Alert Manager": "L-E9CD1A4F",
+  "Ingestion rate per workspace": "L-F4BCE0BA",
+  "Inhibition rules in alert manager definition file": "L-46D5E194",
+  "Labels per metric series": "L-CDA4AB0F",
+  "LabelSet limits per workspace": "L-2C2449DB",
+  "Native Histogram active series per workspace": "L-EDA8C93C",
+  "Native Histogram ingestion rate per workspace": "L-E8D7B0D8",
+  "Nodes in alert manager routing tree": "L-E3E60B3E",
+  "Number of API operations per region in transactions per second": "L-8491EB93",
+  "Number of QueryMetrics API operations per workspace in transactions per second": "L-D5FD0534",
+  "Number of RemoteWrite API operations per workspace in transactions per second": "L-4340E931",
+  "Out of order ingestion rate per workspace": "L-81B61A4A",
+  "Out of order time window per workspace": "L-719BEE64",
+  "Rule evaluation interval": "L-8DEDEE8E",
+  "Rules per workspace": "L-3D15CDB4",
+  "Silences per workspace": "L-C15FCA36",
+  "Templates in alert manager definition file": "L-0F151AA2",
+  "Workspaces per region per account": "L-8873DB23",
+} as const;
+
+export type ApsQuotaName = keyof typeof apsQuotaCodesByName;

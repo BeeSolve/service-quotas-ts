@@ -18,3 +18,10 @@ export const smsQuotas = {
 } as const;
 
 export type SmsQuotaCode = keyof typeof smsQuotas;
+
+export const smsQuotaCodesByName = {
+  "Concurrent VM migrations": "L-AFABDADD",
+  "Duration of service usage per VM in days": "L-3290AB9E",
+} as const;
+
+export type SmsQuotaName = keyof typeof smsQuotaCodesByName;

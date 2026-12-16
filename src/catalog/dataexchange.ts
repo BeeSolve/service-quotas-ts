@@ -186,3 +186,31 @@ export const dataexchangeQuotas = {
 } as const;
 
 export type DataexchangeQuotaCode = keyof typeof dataexchangeQuotas;
+
+export const dataexchangeQuotaCodesByName = {
+  "Amazon API Gateway API assets per revision": "L-4F329808",
+  "Amazon Redshift datashare assets per revision": "L-9961D71E",
+  "Amazon S3 data access assets per revision": "L-60973A49",
+  "Assets per revision": "L-92FCD39C",
+  "Auto export event actions per data set": "L-7053BE85",
+  "AWS Lake Formation data permission assets per revision": "L-D470FF0C",
+  "Bring-Your-Own-Subscription offers per account": "L-40666FB8",
+  "Data dictionaries per product": "L-74F9E0C2",
+  "Data dictionary file size in MB": "L-6CFAE129",
+  "Data sets per account": "L-52E2E63A",
+  "Data sets per product": "L-DE2ACC41",
+  "Event actions per account": "L-8EB7960E",
+  "Pending data grants per consumer": "L-1FA7039C",
+  "Private offers per account": "L-CB9E1125",
+  "Products per account": "L-DFF93383",
+  "Products per data set": "L-D05CF9CD",
+  "Revisions per Amazon API Gateway API data set": "L-237CFF3D",
+  "Revisions per Amazon Redshift datashare data set": "L-A8722A7A",
+  "Revisions per Amazon S3 data access data set": "L-70B0F91E",
+  "Revisions per AWS Lake Formation data permission data set": "L-A15CB065",
+  "Revisions per data set": "L-375806A0",
+  "Sample file size in MB": "L-4621BEF4",
+  "Samples per product": "L-D8673932",
+} as const;
+
+export type DataexchangeQuotaName = keyof typeof dataexchangeQuotaCodesByName;

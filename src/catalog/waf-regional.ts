@@ -34,3 +34,12 @@ export const wafRegionalQuotas = {
 } as const;
 
 export type WafRegionalQuotaCode = keyof typeof wafRegionalQuotas;
+
+export const wafRegionalQuotaCodesByName = {
+  "Rate of requests": "L-28FAE46F",
+  "Rate-based rules": "L-6DA23DDF",
+  "Rules": "L-7BF8015E",
+  "Web ACLs": "L-55785BA2",
+} as const;
+
+export type WafRegionalQuotaName = keyof typeof wafRegionalQuotaCodesByName;

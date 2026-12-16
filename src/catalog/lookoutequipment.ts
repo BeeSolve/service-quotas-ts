@@ -66,3 +66,16 @@ export const lookoutequipmentQuotas = {
 } as const;
 
 export type LookoutequipmentQuotaCode = keyof typeof lookoutequipmentQuotas;
+
+export const lookoutequipmentQuotaCodesByName = {
+  "Datasets": "L-06FBA868",
+  "Label groups": "L-1CCF155B",
+  "Models": "L-E03BD5FA",
+  "Number of import dataset jobs in progress": "L-810626D7",
+  "Number of import model jobs in progress": "L-2B4BB827",
+  "Number of labels per label group": "L-1AF8D174",
+  "Pending data ingestion jobs": "L-B987A6C9",
+  "Pending models": "L-B52F37B8",
+} as const;
+
+export type LookoutequipmentQuotaName = keyof typeof lookoutequipmentQuotaCodesByName;

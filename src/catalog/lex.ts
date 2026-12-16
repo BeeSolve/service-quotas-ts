@@ -26,3 +26,11 @@ export const lexQuotas = {
 } as const;
 
 export type LexQuotaCode = keyof typeof lexQuotas;
+
+export const lexQuotaCodesByName = {
+  "Bots per account (V2)": "L-36FA8BD2",
+  "Sample utterances per intent (V2)": "L-ED50DA7C",
+  "Sample utterances per slot (V2)": "L-77D6C60C",
+} as const;
+
+export type LexQuotaName = keyof typeof lexQuotaCodesByName;

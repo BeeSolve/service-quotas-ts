@@ -34,3 +34,12 @@ export const cloud9Quotas = {
 } as const;
 
 export type Cloud9QuotaCode = keyof typeof cloud9Quotas;
+
+export const cloud9QuotaCodesByName = {
+  "EC2 development environments for this account": "L-8ECD6BDB",
+  "EC2 development environments for this user": "L-C1302C17",
+  "SSH development environments for this account": "L-A29EDECE",
+  "SSH development environments for this user": "L-5D26553C",
+} as const;
+
+export type Cloud9QuotaName = keyof typeof cloud9QuotaCodesByName;
