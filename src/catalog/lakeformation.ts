@@ -1,0 +1,60 @@
+export const lakeformationQuotas = {
+  "L-1343AC0E": {
+    serviceCode: "lakeformation",
+    serviceName: "AWS Lake Formation",
+    name: "Number of subfolders in an Amazon S3 path",
+    unit: "None",
+    global: false,
+    regions: ["eu-central-1","us-east-1"],
+  },
+  "L-3D55E97C": {
+    serviceCode: "lakeformation",
+    serviceName: "AWS Lake Formation",
+    name: "Length of a path that can be registered",
+    unit: "None",
+    global: false,
+    regions: ["eu-central-1","us-east-1"],
+  },
+  "L-3E3798DF": {
+    serviceCode: "lakeformation",
+    serviceName: "AWS Lake Formation",
+    name: "Number of data lake administrators",
+    unit: "None",
+    global: false,
+    regions: ["eu-central-1","us-east-1"],
+  },
+  "L-47097528": {
+    serviceCode: "lakeformation",
+    serviceName: "AWS Lake Formation",
+    name: "Number of tag values per lf tag",
+    unit: "None",
+    global: false,
+    regions: ["eu-central-1","us-east-1"],
+  },
+  "L-9F3EFFAB": {
+    serviceCode: "lakeformation",
+    serviceName: "AWS Lake Formation",
+    name: "Number of lf tag policy per principal per resource type",
+    unit: "None",
+    global: false,
+    regions: ["eu-central-1","us-east-1"],
+  },
+  "L-B0A837CA": {
+    serviceCode: "lakeformation",
+    serviceName: "AWS Lake Formation",
+    name: "Number of registered paths",
+    unit: "None",
+    global: false,
+    regions: ["eu-central-1","us-east-1"],
+  },
+  "L-F165AF61": {
+    serviceCode: "lakeformation",
+    serviceName: "AWS Lake Formation",
+    name: "Number of lf tag per account",
+    unit: "None",
+    global: false,
+    regions: ["eu-central-1","us-east-1"],
+  },
+} as const;
+
+export type LakeformationQuotaCode = keyof typeof lakeformationQuotas;

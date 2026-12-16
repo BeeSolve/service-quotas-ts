@@ -1,0 +1,76 @@
+name: Update & Publish
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  id-token: write
+
+env:
+  AWS_ROLE_ARN: ${{ vars.AWS_ROLE_ARN || 'arn:aws:iam::057122764655:role/ServiceQuotasTsGenerator' }}
+
+jobs:
+  update-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          registry-url: https://registry.npmjs.org
+          package-manager-cache: false
+
+      - run: npm ci
+
+      - uses: aws-actions/configure-aws-credentials@v6
+        with:
+          role-to-assume: ${{ env.AWS_ROLE_ARN }}
+          aws-region: us-east-1
+
+      - run: npm run generate
+
+      - name: Check for catalog changes
+        id: diff
+        run: |
+          if git diff --exit-code --quiet -- src/catalog/ package.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - run: npm test
+
+      - run: npm run typecheck
+
+      - run: npm run build
+
+      - run: npm install -g npm@latest
+
+      - name: Set version
+        run: |
+          VERSION="$(date -u +'%-y.%-m.%-d')"
+          npm version "$VERSION" --no-git-tag-version
+          echo "PUBLISH_VERSION=$VERSION" >> "$GITHUB_ENV"
+
+      - name: Publish
+        if: steps.diff.outputs.changed == 'true' || vars.DEBUG == 'true'
+        run: |
+          if npm view "@beesolve/service-quotas-ts@$PUBLISH_VERSION" version 2>/dev/null; then
+            echo "Version $PUBLISH_VERSION already published - skipping."
+          else
+            npm publish --provenance --access public
+            echo "PUBLISHED=true" >> "$GITHUB_ENV"
+          fi
+
+      - name: Commit and push
+        if: steps.diff.outputs.changed == 'true' || env.PUBLISHED == 'true' || vars.DEBUG == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add src/catalog/ package.json package-lock.json
+          git diff --cached --quiet || git commit -m "v$PUBLISH_VERSION"
+          git push

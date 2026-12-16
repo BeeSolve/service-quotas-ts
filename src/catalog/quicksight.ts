@@ -1,0 +1,68 @@
+export const quicksightQuotas = {
+  "L-04458D9F": {
+    serviceCode: "quicksight",
+    serviceName: "Amazon QuickSight",
+    name: "Maximum applicable groups per approval policy",
+    unit: "None",
+    global: false,
+    regions: ["eu-central-1","us-east-1"],
+  },
+  "L-264703A8": {
+    serviceCode: "quicksight",
+    serviceName: "Amazon QuickSight",
+    name: "Amazon Quick Automate Maximum Concurrent Tests and Deployed Executions",
+    unit: "None",
+    global: false,
+    regions: ["eu-central-1","us-east-1"],
+  },
+  "L-29203CBA": {
+    serviceCode: "quicksight",
+    serviceName: "Amazon QuickSight",
+    name: "Amazon Quick Automate Maximum Credentials",
+    unit: "None",
+    global: false,
+    regions: ["eu-central-1","us-east-1"],
+  },
+  "L-5FE00BED": {
+    serviceCode: "quicksight",
+    serviceName: "Amazon QuickSight",
+    name: "Amazon Quick Automate Maximum Automations",
+    unit: "None",
+    global: false,
+    regions: ["eu-central-1","us-east-1"],
+  },
+  "L-61EC97DA": {
+    serviceCode: "quicksight",
+    serviceName: "Amazon QuickSight",
+    name: "Maximum approver groups per approval policy",
+    unit: "None",
+    global: false,
+    regions: ["eu-central-1","us-east-1"],
+  },
+  "L-681A9699": {
+    serviceCode: "quicksight",
+    serviceName: "Amazon QuickSight",
+    name: "Amazon Quick Automate Maximum Automation Groups",
+    unit: "None",
+    global: false,
+    regions: ["eu-central-1","us-east-1"],
+  },
+  "L-8D8B7044": {
+    serviceCode: "quicksight",
+    serviceName: "Amazon QuickSight",
+    name: "Maximum number of approval policies per asset type",
+    unit: "None",
+    global: false,
+    regions: ["eu-central-1","us-east-1"],
+  },
+  "L-D75C2D48": {
+    serviceCode: "quicksight",
+    serviceName: "Amazon QuickSight",
+    name: "Maximum number of approval policies per account",
+    unit: "None",
+    global: false,
+    regions: ["eu-central-1","us-east-1"],
+  },
+} as const;
+
+export type QuicksightQuotaCode = keyof typeof quicksightQuotas;
