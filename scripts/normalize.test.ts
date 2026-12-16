@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { normalizeCatalog, type RawQuota } from "./normalize.ts";
+import { normalizeCatalog, uniqueQuotaNames, type RawQuota } from "./normalize.ts";
 
 function quota(overrides: Partial<RawQuota>): RawQuota {
   return {
@@ -81,4 +81,28 @@ test("rejects a quota code that belongs to two services", () => {
       }),
     /belongs to both/,
   );
+});
+
+test("uniqueQuotaNames keeps unique names as they are", () => {
+  const catalog = normalizeCatalog({
+    quotas: [quota({ quotaCode: "L-1", quotaName: "A" }), quota({ quotaCode: "L-2", quotaName: "B" })],
+    regions: [],
+  });
+  assert.deepEqual(uniqueQuotaNames(catalog.services.lambda), { "L-1": "A", "L-2": "B" });
+});
+
+test("uniqueQuotaNames appends the code to every quota that shares a name", () => {
+  const catalog = normalizeCatalog({
+    quotas: [
+      quota({ quotaCode: "L-1", quotaName: "Same" }),
+      quota({ quotaCode: "L-2", quotaName: "Same" }),
+      quota({ quotaCode: "L-3", quotaName: "Other" }),
+    ],
+    regions: [],
+  });
+  assert.deepEqual(uniqueQuotaNames(catalog.services.lambda), {
+    "L-1": "Same (L-1)",
+    "L-2": "Same (L-2)",
+    "L-3": "Other",
+  });
 });

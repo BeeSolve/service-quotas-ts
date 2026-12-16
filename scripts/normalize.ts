@@ -77,3 +77,20 @@ export function normalizeCatalog(props: {
     quotaCount: sortedCodes.length,
   };
 }
+
+/**
+ * Returns the name a user selects for each quota of one service. Names are unique within a
+ * service except for rare AWS duplicates; those get their code appended so every name maps
+ * to exactly one code.
+ */
+export function uniqueQuotaNames(quotas: Record<string, CatalogQuota>): Record<string, string> {
+  const counts: Record<string, number> = {};
+  for (const quota of Object.values(quotas)) {
+    counts[quota.name] = (counts[quota.name] ?? 0) + 1;
+  }
+  const names: Record<string, string> = {};
+  for (const [code, quota] of Object.entries(quotas)) {
+    names[code] = (counts[quota.name] ?? 0) > 1 ? `${quota.name} (${code})` : quota.name;
+  }
+  return names;
+}

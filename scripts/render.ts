@@ -1,5 +1,5 @@
 import { slugToCamelCase, slugToPascalCase } from "./naming.ts";
-import type { Catalog, CatalogQuota } from "./normalize.ts";
+import { uniqueQuotaNames, type Catalog, type CatalogQuota } from "./normalize.ts";
 
 export function renderServiceFile(props: {
   slug: string;
@@ -11,11 +11,23 @@ export function renderServiceFile(props: {
     .map(([code, quota]) => `  ${JSON.stringify(code)}: ${renderQuota(quota)},`)
     .join("\n");
 
+  const names = uniqueQuotaNames(props.quotas);
+  const nameEntries = Object.entries(names)
+    .sort(([, left], [, right]) => left.localeCompare(right))
+    .map(([code, name]) => `  ${JSON.stringify(name)}: ${JSON.stringify(code)},`)
+    .join("\n");
+
   return `export const ${camel}Quotas = {
 ${entries}
 } as const;
 
 export type ${pascal}QuotaCode = keyof typeof ${camel}Quotas;
+
+export const ${camel}QuotaCodesByName = {
+${nameEntries}
+} as const;
+
+export type ${pascal}QuotaName = keyof typeof ${camel}QuotaCodesByName;
 `;
 }
 
@@ -28,7 +40,25 @@ export function renderMetaFile(props: {
     left.localeCompare(right),
   );
   const imports = slugs
-    .map((slug) => `import { ${slugToCamelCase(slug)}Quotas } from "./${slug}.js";`)
+    .map(
+      (slug) =>
+        `import { ${slugToCamelCase(slug)}QuotaCodesByName, ${slugToCamelCase(slug)}Quotas } from "./${slug}.js";`,
+    )
+    .join("\n");
+  const serviceEntries = Object.entries(props.slugsByServiceCode).sort(([left], [right]) =>
+    left.localeCompare(right),
+  );
+  const byNameTypeEntries = serviceEntries
+    .map(
+      ([serviceCode, slug]) =>
+        `  readonly ${JSON.stringify(serviceCode)}: typeof ${slugToCamelCase(slug)}QuotaCodesByName;`,
+    )
+    .join("\n");
+  const byNameValueEntries = serviceEntries
+    .map(([serviceCode, slug]) => `  ${JSON.stringify(serviceCode)}: ${slugToCamelCase(slug)}QuotaCodesByName,`)
+    .join("\n");
+  const serviceCodes = serviceEntries
+    .map(([serviceCode]) => `  ${JSON.stringify(serviceCode)},`)
     .join("\n");
   const spreads = slugs.map((slug) => `  ...${slugToCamelCase(slug)}Quotas,`).join("\n");
   const codes = Object.values(props.catalog.services)
@@ -64,6 +94,22 @@ export type ServiceQuotaCode = (typeof serviceQuotaCodes)[number];
 export const serviceQuotaCatalog: Readonly<Record<ServiceQuotaCode, ServiceQuota>> = {
 ${spreads}
 };
+
+export const serviceQuotaServices = [
+${serviceCodes}
+] as const;
+
+export type ServiceQuotaService = (typeof serviceQuotaServices)[number];
+
+export type ServiceQuotaCodesByName = {
+${byNameTypeEntries}
+};
+
+export const serviceQuotaCodesByName: ServiceQuotaCodesByName = {
+${byNameValueEntries}
+};
+
+export type ServiceQuotaName<S extends ServiceQuotaService> = keyof ServiceQuotaCodesByName[S];
 
 export const serviceQuotaCatalogRegions = ${JSON.stringify(props.catalog.regions)} as const;
 export const serviceQuotaCatalogSha256 = ${JSON.stringify(props.sourceSha256)};

@@ -27,6 +27,8 @@ test("renders a service file with a const object and a code type", () => {
   assert.match(content, /"L-B99A9384": \{/);
   assert.match(content, /name: "Concurrent executions"/);
   assert.match(content, /export type LambdaQuotaCode = keyof typeof lambdaQuotas;/);
+  assert.match(content, /export const lambdaQuotaCodesByName = \{\n {2}"Concurrent executions": "L-B99A9384",\n\} as const;/);
+  assert.match(content, /export type LambdaQuotaName = keyof typeof lambdaQuotaCodesByName;/);
 });
 
 test("renders the meta file with the aggregate catalog and sorted codes", () => {
@@ -35,7 +37,11 @@ test("renders the meta file with the aggregate catalog and sorted codes", () => 
     slugsByServiceCode: { lambda: "lambda" },
     sourceSha256: "abc",
   });
-  assert.match(content, /import \{ lambdaQuotas \} from "\.\/lambda\.js";/);
+  assert.match(content, /import \{ lambdaQuotaCodesByName, lambdaQuotas \} from "\.\/lambda\.js";/);
+  assert.match(content, /export const serviceQuotaServices = \[\n {2}"lambda",\n\] as const;/);
+  assert.match(content, /readonly "lambda": typeof lambdaQuotaCodesByName;/);
+  assert.match(content, /serviceQuotaCodesByName: ServiceQuotaCodesByName = \{\n {2}"lambda": lambdaQuotaCodesByName,/);
+  assert.match(content, /export type ServiceQuotaName<S extends ServiceQuotaService> = keyof ServiceQuotaCodesByName\[S\];/);
   assert.match(content, /\.\.\.lambdaQuotas,/);
   assert.match(content, /export const serviceQuotaCodes = \[\n {2}"L-B99A9384",\n\] as const;/);
   assert.match(content, /export type ServiceQuotaCode = \(typeof serviceQuotaCodes\)\[number\];/);

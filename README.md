@@ -21,6 +21,19 @@ const code: LambdaQuotaCode = "L-B99A9384";
 lambdaQuotas[code].name; // "Concurrent executions"
 ```
 
+Select a quota by its name instead of its code:
+
+```ts
+import { lambdaQuotaCodesByName, type LambdaQuotaName } from "@beesolve/service-quotas-ts/lambda";
+import { serviceQuotaCodesByName, type ServiceQuotaName } from "@beesolve/service-quotas-ts";
+
+lambdaQuotaCodesByName["Concurrent executions"]; // "L-B99A9384"
+serviceQuotaCodesByName.lambda["Concurrent executions"]; // "L-B99A9384"
+const name: ServiceQuotaName<"lambda"> = "Concurrent executions";
+```
+
+Quota names are unique within a service. When AWS gives two quotas of one service the same name, both names get their code appended, for example `"Replenishment rate of SetKeepJobFlowAliveWhenNoSteps calls (L-BC4C3BE9)"`. AWS can rename a quota, the code never changes.
+
 The whole catalog:
 
 ```ts
@@ -32,6 +45,8 @@ import {
 
 serviceQuotaCatalog["L-B99A9384"].serviceCode; // "lambda"
 ```
+
+`serviceQuotaServices` lists every service code, and `ServiceQuotaService` is its union type.
 
 Every entry has:
 
