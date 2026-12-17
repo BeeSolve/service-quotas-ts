@@ -1,6 +1,6 @@
 {
   "name": "@beesolve/service-quotas-ts",
-  "version": "26.12.16",
+  "version": "26.12.17",
   "description": "Typed catalog of adjustable AWS Service Quotas, generated nightly from the Service Quotas API",
   "type": "module",
   "files": [
@@ -178,6 +178,10 @@
     "./backup": {
       "import": "./dist/catalog/backup.js",
       "types": "./dist/catalog/backup.d.ts"
+    },
+    "./batch": {
+      "import": "./dist/catalog/batch.js",
+      "types": "./dist/catalog/batch.d.ts"
     },
     "./bedrock": {
       "import": "./dist/catalog/bedrock.js",

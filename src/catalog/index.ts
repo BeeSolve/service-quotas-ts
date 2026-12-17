@@ -31,6 +31,7 @@ export * from "./aws-mcp.js";
 export * from "./awscloudmap.js";
 export * from "./b2bi.js";
 export * from "./backup.js";
+export * from "./batch.js";
 export * from "./bedrock.js";
 export * from "./bedrock-agentcore.js";
 export * from "./bedrock-websearch.js";

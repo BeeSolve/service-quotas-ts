@@ -415,14 +415,6 @@ export const braketQuotas = {
     global: false,
     regions: ["us-east-1"],
   },
-  "L-A41DADC7": {
-    serviceCode: "braket",
-    serviceName: "Amazon Braket",
-    name: "Number of concurrent TN1 tasks",
-    unit: "None",
-    global: false,
-    regions: ["us-east-1"],
-  },
   "L-A767DCB5": {
     serviceCode: "braket",
     serviceName: "Amazon Braket",
@@ -654,7 +646,6 @@ export const braketQuotaCodesByName = {
   "Maximum number of instances of ml.t3.large for jobs": "L-51585B99",
   "Maximum number of instances of ml.t3.xlarge for jobs": "L-A767DCB5",
   "Number of concurrent jobs": "L-65BEB721",
-  "Number of concurrent TN1 tasks": "L-A41DADC7",
   "Rate of API requests": "L-C9622EC0",
   "Rate of CancelJob requests": "L-9F76E1C6",
   "Rate of CancelQuantumTask requests": "L-4ADC64FC",

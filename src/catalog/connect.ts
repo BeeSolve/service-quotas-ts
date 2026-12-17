@@ -45,7 +45,7 @@ export const connectQuotas = {
     name: "Rules per instance for real-time call analytics",
     unit: "None",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-0648C74A": {
     serviceCode: "connect",
@@ -101,7 +101,7 @@ export const connectQuotas = {
     name: "Rules per instance for real-time chat analytics",
     unit: "None",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-0D791E12": {
     serviceCode: "connect",
@@ -157,7 +157,7 @@ export const connectQuotas = {
     name: "Semantic match rules per instance for ai agent log",
     unit: "None",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-125AA33D": {
     serviceCode: "connect",
@@ -341,7 +341,7 @@ export const connectQuotas = {
     name: "Rules per instance for case create",
     unit: "None",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-1D093DE6": {
     serviceCode: "connect",
@@ -597,7 +597,7 @@ export const connectQuotas = {
     name: "Rules per instance for SLA breach",
     unit: "None",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-3324D6A9": {
     serviceCode: "connect",
@@ -813,7 +813,7 @@ export const connectQuotas = {
     name: "Rules per instance for ai agent log",
     unit: "None",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-44B5DA37": {
     serviceCode: "connect",
@@ -1045,7 +1045,7 @@ export const connectQuotas = {
     name: "Extraction_Definitions",
     unit: "None",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-5AB302E1": {
     serviceCode: "connect",
@@ -1141,7 +1141,7 @@ export const connectQuotas = {
     name: "Rules per instance for Salesforce case create",
     unit: "None",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-601C68F6": {
     serviceCode: "connect",
@@ -1165,7 +1165,7 @@ export const connectQuotas = {
     name: "Rules per instance for post-chat analytics",
     unit: "None",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-61D76BC7": {
     serviceCode: "connect",
@@ -1173,7 +1173,7 @@ export const connectQuotas = {
     name: "Rules per instance for after chat work",
     unit: "None",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-6271E27A": {
     serviceCode: "connect",
@@ -1197,7 +1197,7 @@ export const connectQuotas = {
     name: "Rules per instance for after call work",
     unit: "None",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-6402A996": {
     serviceCode: "connect",
@@ -1309,7 +1309,7 @@ export const connectQuotas = {
     name: "Rules per instance for schedule publish",
     unit: "None",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-731F613E": {
     serviceCode: "connect",
@@ -1581,7 +1581,7 @@ export const connectQuotas = {
     name: "Rules per instance for case update",
     unit: "None",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-89B2A386": {
     serviceCode: "connect",
@@ -1605,7 +1605,7 @@ export const connectQuotas = {
     name: "Rules per instance for Zendesk ticket create",
     unit: "None",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-8BFD043A": {
     serviceCode: "connect",
@@ -1653,7 +1653,7 @@ export const connectQuotas = {
     name: "Semantic match rules per instance for post-chat analytics",
     unit: "None",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-91A40F24": {
     serviceCode: "connect",
@@ -1909,7 +1909,7 @@ export const connectQuotas = {
     name: "Rules per instance for schedule update",
     unit: "None",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-AE6CF6CD": {
     serviceCode: "connect",
@@ -2005,7 +2005,7 @@ export const connectQuotas = {
     name: "Semantic match rules per instance for email analytics",
     unit: "None",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-B52A644D": {
     serviceCode: "connect",
@@ -2029,7 +2029,7 @@ export const connectQuotas = {
     name: "Rules per instance for post-call analytics",
     unit: "None",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-B9220F3B": {
     serviceCode: "connect",
@@ -2205,7 +2205,7 @@ export const connectQuotas = {
     name: "Rules per instance for email analytics",
     unit: "None",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-CCC38177": {
     serviceCode: "connect",
@@ -2237,7 +2237,7 @@ export const connectQuotas = {
     name: "Rules per instance for contact evaluation",
     unit: "None",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-CEDB17C8": {
     serviceCode: "connect",
@@ -2253,7 +2253,7 @@ export const connectQuotas = {
     name: "Rules per instance for Zendesk ticket status update",
     unit: "None",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-D04B6FBE": {
     serviceCode: "connect",
@@ -2445,7 +2445,7 @@ export const connectQuotas = {
     name: "Rules per instance for schedule time-off request",
     unit: "None",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-E2244126": {
     serviceCode: "connect",
@@ -2757,7 +2757,7 @@ export const connectQuotas = {
     name: "Semantic match rules per instance for post-call analytics",
     unit: "None",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-FFF609B4": {
     serviceCode: "connect",

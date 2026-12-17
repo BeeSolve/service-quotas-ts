@@ -55,6 +55,14 @@ export const route53Quotas = {
     global: true,
     regions: ["us-east-1"],
   },
+  "L-BA638068": {
+    serviceCode: "route53",
+    serviceName: "Amazon Route 53",
+    name: "Health check sources",
+    unit: "None",
+    global: true,
+    regions: ["us-east-1"],
+  },
   "L-E209CC9F": {
     serviceCode: "route53",
     serviceName: "Amazon Route 53",
@@ -96,6 +104,7 @@ export const route53QuotaCodesByName = {
   "CIDR blocks per collection": "L-945D15E5",
   "CIDR collections": "L-AD61772F",
   "Domain count limit": "L-F767CB15",
+  "Health check sources": "L-BA638068",
   "Health checks": "L-ACB674F3",
   "Hosted zones": "L-4EA4796A",
   "Hosted zones that can use the same reusable delegation set": "L-FF06D527",

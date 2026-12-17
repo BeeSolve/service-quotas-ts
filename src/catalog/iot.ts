@@ -167,14 +167,6 @@ export const iotQuotas = {
     global: false,
     regions: ["eu-central-1","us-east-1"],
   },
-  "L-4E068A30": {
-    serviceCode: "iot",
-    serviceName: "AWS IoT",
-    name: "Active continuous jobs",
-    unit: "None",
-    global: false,
-    regions: ["us-east-1"],
-  },
   "L-4F362163": {
     serviceCode: "iot",
     serviceName: "AWS IoT",
@@ -628,7 +620,6 @@ export const iotQuotas = {
 export type IotQuotaCode = keyof typeof iotQuotas;
 
 export const iotQuotaCodesByName = {
-  "Active continuous jobs": "L-4E068A30",
   "Active jobs": "L-D80B05DB",
   "AssociateTargetsWithJob throttle limit": "L-D7A534B0",
   "CancelJob throttle limit": "L-DEC656C5",
