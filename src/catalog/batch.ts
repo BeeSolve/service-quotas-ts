@@ -5,7 +5,7 @@ export const batchQuotas = {
     name: "Compute environment limit",
     unit: "None",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-4CEA37AD": {
     serviceCode: "batch",
@@ -13,7 +13,7 @@ export const batchQuotas = {
     name: "Job queue limit",
     unit: "None",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-AD075A76": {
     serviceCode: "batch",
@@ -21,7 +21,7 @@ export const batchQuotas = {
     name: "Job dependencies limit",
     unit: "None",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-F9381E33": {
     serviceCode: "batch",
@@ -29,7 +29,7 @@ export const batchQuotas = {
     name: "Maximum array size limit",
     unit: "None",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
 } as const;
 

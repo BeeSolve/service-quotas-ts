@@ -693,7 +693,7 @@ export const bedrockAgentcoreQuotas = {
     name: "Rate of Web Search Tool queries",
     unit: "Count/Second",
     global: false,
-    regions: ["us-east-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-876938BB": {
     serviceCode: "bedrock-agentcore",

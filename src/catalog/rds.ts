@@ -151,6 +151,14 @@ export const rdsQuotas = {
     global: false,
     regions: ["eu-central-1","us-east-1"],
   },
+  "L-FDB1D466": {
+    serviceCode: "rds",
+    serviceName: "Amazon Relational Database Service (Amazon RDS)",
+    name: "Manual DB cluster group snapshots",
+    unit: "None",
+    global: false,
+    regions: ["us-east-1"],
+  },
 } as const;
 
 export type RdsQuotaCode = keyof typeof rdsQuotas;
@@ -166,6 +174,7 @@ export const rdsQuotaCodesByName = {
   "Event subscriptions": "L-A59F4C87",
   "IAM roles per DB cluster": "L-E094F43D",
   "IAM roles per DB instance": "L-DD2301CA",
+  "Manual DB cluster group snapshots": "L-FDB1D466",
   "Manual DB cluster snapshots": "L-9B510759",
   "Manual DB instance snapshots": "L-272F1212",
   "Option groups": "L-9FA33840",
