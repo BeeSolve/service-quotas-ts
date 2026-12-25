@@ -21,7 +21,7 @@ export const agentRegistryQuotas = {
     name: "GetRegistry requests per second",
     unit: "Count/Second",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-181BC0B0": {
     serviceCode: "agent-registry",
@@ -53,7 +53,7 @@ export const agentRegistryQuotas = {
     name: "ListRegistryRecords requests per second",
     unit: "Count/Second",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-30EB644B": {
     serviceCode: "agent-registry",
@@ -69,7 +69,7 @@ export const agentRegistryQuotas = {
     name: "DeleteRegistry requests per second",
     unit: "Count/Second",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-4BB62FF5": {
     serviceCode: "agent-registry",
@@ -77,7 +77,7 @@ export const agentRegistryQuotas = {
     name: "DeleteRegistryRecord requests per second",
     unit: "Count/Second",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-54A26A66": {
     serviceCode: "agent-registry",
@@ -85,7 +85,7 @@ export const agentRegistryQuotas = {
     name: "ListRegistries requests per second",
     unit: "Count/Second",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-67DB47D8": {
     serviceCode: "agent-registry",
@@ -93,7 +93,7 @@ export const agentRegistryQuotas = {
     name: "GetRegistryRecord requests per second",
     unit: "Count/Second",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-6E19E834": {
     serviceCode: "agent-registry",
@@ -101,7 +101,7 @@ export const agentRegistryQuotas = {
     name: "SubmitRegistryRecordForApproval requests per second",
     unit: "Count/Second",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-7AB80D39": {
     serviceCode: "agent-registry",
@@ -125,7 +125,7 @@ export const agentRegistryQuotas = {
     name: "CreateRegistry requests per second",
     unit: "Count/Second",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-85B05706": {
     serviceCode: "agent-registry",
@@ -133,7 +133,7 @@ export const agentRegistryQuotas = {
     name: "CreateRegistryRecord requests per second",
     unit: "Count/Second",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-98282C16": {
     serviceCode: "agent-registry",
@@ -141,7 +141,7 @@ export const agentRegistryQuotas = {
     name: "UpdateRegistryRecord requests per second",
     unit: "Count/Second",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-BDB6B2DC": {
     serviceCode: "agent-registry",
@@ -173,7 +173,7 @@ export const agentRegistryQuotas = {
     name: "UpdateRegistryRecordStatus requests per second",
     unit: "Count/Second",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-FA4ADD41": {
     serviceCode: "agent-registry",
@@ -181,7 +181,7 @@ export const agentRegistryQuotas = {
     name: "UpdateRegistry requests per second",
     unit: "Count/Second",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
 } as const;
 
