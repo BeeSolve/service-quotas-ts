@@ -175,6 +175,14 @@ export const cleanroomsQuotas = {
     global: false,
     regions: ["eu-central-1","us-east-1"],
   },
+  "L-3A370C7C": {
+    serviceCode: "cleanrooms",
+    serviceName: "AWS Clean Rooms",
+    name: "CR.8X workers per PySpark job",
+    unit: "None",
+    global: false,
+    regions: ["eu-central-1"],
+  },
   "L-3CFEE53C": {
     serviceCode: "cleanrooms",
     serviceName: "AWS Clean Rooms",
@@ -915,6 +923,7 @@ export const cleanroomsQuotaCodesByName = {
   "Configured tables per protected query": "L-08F7F01C",
   "CR.1X workers per PySpark job": "L-2222C6AC",
   "CR.4X workers per PySpark job": "L-D04BF025",
+  "CR.8X workers per PySpark job": "L-3A370C7C",
   "ID mapping tables per membership": "L-DBDCEC0D",
   "ID namespace associations per membership": "L-6359BE00",
   "Intermediate tables per membership": "L-F40A73B7",

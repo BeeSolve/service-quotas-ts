@@ -157,7 +157,7 @@ export const connectQuotas = {
     name: "Semantic match rules per instance for ai agent log",
     unit: "None",
     global: false,
-    regions: ["eu-central-1","us-east-1"],
+    regions: ["us-east-1"],
   },
   "L-125AA33D": {
     serviceCode: "connect",

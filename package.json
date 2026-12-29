@@ -1,6 +1,6 @@
 {
   "name": "@beesolve/service-quotas-ts",
-  "version": "26.12.25",
+  "version": "26.12.29",
   "description": "Typed catalog of adjustable AWS Service Quotas, generated nightly from the Service Quotas API",
   "type": "module",
   "files": [

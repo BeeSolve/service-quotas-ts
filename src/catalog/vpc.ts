@@ -95,6 +95,14 @@ export const vpcQuotas = {
     global: false,
     regions: ["eu-central-1","us-east-1"],
   },
+  "L-47CDD2C2": {
+    serviceCode: "vpc",
+    serviceName: "Amazon Virtual Private Cloud (Amazon VPC)",
+    name: "Security group rules per network interface",
+    unit: "None",
+    global: false,
+    regions: ["eu-central-1"],
+  },
   "L-589F43AA": {
     serviceCode: "vpc",
     serviceName: "Amazon Virtual Private Cloud (Amazon VPC)",
@@ -257,6 +265,7 @@ export const vpcQuotaCodesByName = {
   "Route tables per VPC": "L-589F43AA",
   "Routes per route table": "L-93826ACB",
   "Rules per network ACL": "L-2AEEBF1A",
+  "Security group rules per network interface": "L-47CDD2C2",
   "Security groups per network interface": "L-2AFB9258",
   "Subnets per VPC": "L-407747CB",
   "Subnets that can be shared with an account": "L-44499CD2",

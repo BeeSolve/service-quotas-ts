@@ -7,6 +7,22 @@ export const aossQuotas = {
     global: false,
     regions: ["eu-central-1","us-east-1"],
   },
+  "L-B0736F4C": {
+    serviceCode: "aoss",
+    serviceName: "Amazon OpenSearch Serverless",
+    name: "Maximum search capacity (OCUs)",
+    unit: "None",
+    global: false,
+    regions: ["eu-central-1"],
+  },
+  "L-B813BFF3": {
+    serviceCode: "aoss",
+    serviceName: "Amazon OpenSearch Serverless",
+    name: "Maximum indexing capacity (OCUs)",
+    unit: "None",
+    global: false,
+    regions: ["eu-central-1"],
+  },
   "L-E04A9F70": {
     serviceCode: "aoss",
     serviceName: "Amazon OpenSearch Serverless",
@@ -31,6 +47,8 @@ export const aossQuotaCodesByName = {
   "Collections per Collection Group (NextGen)": "L-E04A9F70",
   "Default indexing MAX Collection Group OCU setting": "L-FBAA6E20",
   "Default search MAX Collection Group OCU setting": "L-1F7A5B5B",
+  "Maximum indexing capacity (OCUs)": "L-B813BFF3",
+  "Maximum search capacity (OCUs)": "L-B0736F4C",
 } as const;
 
 export type AossQuotaName = keyof typeof aossQuotaCodesByName;
