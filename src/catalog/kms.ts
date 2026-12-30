@@ -399,6 +399,14 @@ export const kmsQuotas = {
     global: false,
     regions: ["eu-central-1","us-east-1"],
   },
+  "L-EC5DC278": {
+    serviceCode: "kms",
+    serviceName: "AWS Key Management Service (AWS KMS)",
+    name: "GenerateDataKeyPair (ML_DSA_44, ML_DSA_65, ML_DSA_87) request rate",
+    unit: "None",
+    global: false,
+    regions: ["eu-central-1"],
+  },
   "L-F20EBCB7": {
     serviceCode: "kms",
     serviceName: "AWS Key Management Service (AWS KMS)",
@@ -489,6 +497,7 @@ export const kmsQuotaCodesByName = {
   "GenerateDataKeyPair (ECC_NIST_P384) request rate": "L-16B46EF0",
   "GenerateDataKeyPair (ECC_NIST_P521) request rate": "L-1D966DA0",
   "GenerateDataKeyPair (ECC_SECG_P256K1) request rate": "L-3B372FA9",
+  "GenerateDataKeyPair (ML_DSA_44, ML_DSA_65, ML_DSA_87) request rate": "L-EC5DC278",
   "GenerateDataKeyPair (ML_KEM_512, ML_KEM_768, ML_KEM_1024) request rate": "L-9D770618",
   "GenerateDataKeyPair (RSA_2048) request rate": "L-77042783",
   "GenerateDataKeyPair (RSA_3072) request rate": "L-AE57B391",

@@ -181,7 +181,7 @@ export const cleanroomsQuotas = {
     name: "CR.8X workers per PySpark job",
     unit: "None",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-3CFEE53C": {
     serviceCode: "cleanrooms",

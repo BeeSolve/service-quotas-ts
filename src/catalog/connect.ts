@@ -151,14 +151,6 @@ export const connectQuotas = {
     global: false,
     regions: ["eu-central-1","us-east-1"],
   },
-  "L-1248BED6": {
-    serviceCode: "connect",
-    serviceName: "Amazon Connect",
-    name: "Semantic match rules per instance for ai agent log",
-    unit: "None",
-    global: false,
-    regions: ["us-east-1"],
-  },
   "L-125AA33D": {
     serviceCode: "connect",
     serviceName: "Amazon Connect",
@@ -3109,7 +3101,6 @@ export const connectQuotaCodesByName = {
   "Rules per instance for Zendesk ticket status update": "L-CFB804CA",
   "Scheduled reports per instance": "L-986AE5E3",
   "Security profiles per instance": "L-F325A715",
-  "Semantic match rules per instance for ai agent log": "L-1248BED6",
   "Semantic match rules per instance for email analytics": "L-B4BFD2F0",
   "Semantic match rules per instance for post-call analytics": "L-FF54D677",
   "Semantic match rules per instance for post-chat analytics": "L-90983A37",

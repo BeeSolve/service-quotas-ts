@@ -15,6 +15,14 @@ export const firehoseQuotas = {
     global: false,
     regions: ["eu-central-1","us-east-1"],
   },
+  "L-23F03908": {
+    serviceCode: "firehose",
+    serviceName: "Amazon Kinesis Data Firehose",
+    name: "Dynamic Partitions",
+    unit: "None",
+    global: false,
+    regions: ["eu-central-1"],
+  },
   "L-7681C790": {
     serviceCode: "firehose",
     serviceName: "Amazon Kinesis Data Firehose",
@@ -37,6 +45,7 @@ export type FirehoseQuotaCode = keyof typeof firehoseQuotas;
 
 export const firehoseQuotaCodesByName = {
   "Delivery streams": "L-14BB0BE7",
+  "Dynamic Partitions": "L-23F03908",
   "Rate of data": "L-937C879B",
   "Rate of Put requests": "L-7681C790",
   "Rate of records": "L-17D4EADE",

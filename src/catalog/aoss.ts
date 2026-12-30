@@ -13,7 +13,7 @@ export const aossQuotas = {
     name: "Maximum search capacity (OCUs)",
     unit: "None",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-B813BFF3": {
     serviceCode: "aoss",
@@ -21,7 +21,7 @@ export const aossQuotas = {
     name: "Maximum indexing capacity (OCUs)",
     unit: "None",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-E04A9F70": {
     serviceCode: "aoss",

@@ -101,7 +101,7 @@ export const vpcQuotas = {
     name: "Security group rules per network interface",
     unit: "None",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-589F43AA": {
     serviceCode: "vpc",
