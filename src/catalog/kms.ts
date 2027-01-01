@@ -405,7 +405,7 @@ export const kmsQuotas = {
     name: "GenerateDataKeyPair (ML_DSA_44, ML_DSA_65, ML_DSA_87) request rate",
     unit: "None",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-F20EBCB7": {
     serviceCode: "kms",

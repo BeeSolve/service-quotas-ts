@@ -21,7 +21,7 @@ export const firehoseQuotas = {
     name: "Dynamic Partitions",
     unit: "None",
     global: false,
-    regions: ["eu-central-1"],
+    regions: ["eu-central-1","us-east-1"],
   },
   "L-7681C790": {
     serviceCode: "firehose",
